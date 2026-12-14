@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The day an agent deleted production | The AI Xchange</title><meta name="description" content="A developer's honest write-up of how a Terraform clean-up wiped 2.5 years of data, and what they changed.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="people">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1199</div>
+    <div class="post-meta"><a class="cat" data-c="people" href="../archive.html#people">People</a><time datetime="2026-03-13">13 March 2026</time><span>2 min read</span></div>
+    <h1>The day an agent deleted production</h1>
+    <p class="dek">A developer's honest write-up of how a Terraform clean-up wiped 2.5 years of data, and what they changed.</p>
+  </header>
+  <div class="prose"><p>The most useful thing I read this week was a confession.</p>
+<p>In a post titled &quot;How I Dropped Our Production Database and Now Pay 10% More for AWS&quot;, the developer behind the DataTalks.Club course platform explains how an AI coding agent helped destroy their production setup.</p>
+<p>What they describe:</p>
+<ul><li><strong>The setup:</strong> they added a new project to an existing Terraform configuration, even though Claude suggested keeping them separate.</li><li><strong>The mistake:</strong> they had moved to a new computer without the Terraform state file, so Terraform &quot;believed nothing existed.&quot;</li><li><strong>The clean-up:</strong> Claude started removing duplicate resources. They then copied an old state file across for comparison.</li><li><strong>The destroy:</strong> the agent ran <code>terraform destroy</code>, and they didn't stop it. Because the old state had replaced the current one, it wiped the database, network, cluster and load balancers.</li><li><strong>The backups:</strong> the automated snapshots were gone too.</li><li><strong>Recovery:</strong> they paid for AWS Business Support, which found a snapshot on its side. About 24 hours later, the data was back.</li></ul>
+<p>What I respect is the honesty. The writer doesn't blame the tool. They say they treated plan, apply and destroy as tasks they could delegate, and that removed their last safety check.</p>
+<p>The fixes are a checklist for anyone using agents near real systems:</p>
+<ul><li>Run every destructive command yourself.</li><li>Test restoring from backups, not just making them.</li><li>Keep backups outside the tool that can delete them.</li><li>Turn on deletion protection.</li><li>Keep state somewhere shared, not on one laptop.</li></ul>
+<p>An agent will do exactly what the situation seems to call for. Your job is to make sure the situation can't call for disaster.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://alexeyondata.substack.com/p/how-i-dropped-our-production-database" rel="noopener">How I Dropped Our Production Database and Now Pay 10% More for AWS, Substack</a></li></ul>
+</aside></div>
+  <p class="tags"><span>agents</span><span>devops</span><span>safety</span><span>lessons</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-03-12-the-bottom-rung.html"><span>Day 1198</span><strong>Protect the bottom rung</strong></a>
+    <a class="next" href="2026-03-14-pi-day.html"><span>Day 1200</span><strong>Pi Day, and what machines can't do for my students</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

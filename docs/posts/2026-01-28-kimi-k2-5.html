@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kimi K2.5: one open model, up to a hundred agents | The AI Xchange</title><meta name="description" content="Moonshot AI releases a 1 trillion parameter open model with vision and an Agent Swarm mode.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1155</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-01-28">28 January 2026</time><span>2 min read</span></div>
+    <h1>Kimi K2.5: one open model, up to a hundred agents</h1>
+    <p class="dek">Moonshot AI releases a 1 trillion parameter open model with vision and an Agent Swarm mode.</p>
+  </header>
+  <div class="prose"><p>Yesterday Moonshot AI released Kimi K2.5, and put the weights on Hugging Face.</p>
+<p>What SiliconANGLE reported:</p>
+<ul><li><strong>Size:</strong> about 1 trillion parameters in a mixture-of-experts design, with expert networks of about 32 billion parameters.</li><li><strong>Training:</strong> built on Kimi K2-Base and trained further on 15 trillion tokens, including images and other non-text data.</li><li><strong>Vision:</strong> a vision encoder of about 400 million parameters, and better handling of charts than its predecessor.</li><li><strong>Agent Swarm:</strong> the model can split a big task into smaller steps and run them in parallel, with an orchestrator that creates and manages up to 100 agents for a single prompt.</li><li><strong>Benchmarks:</strong> Moonshot says it scored highest on the full Humanity's Last Exam and beat GPT-5.2 on several tests, coming within a few points on most others.</li></ul>
+<p>The Agent Swarm idea is the bit to understand. Most agents today work like one person with a to-do list: one step, then the next. A swarm works like a team lead splitting a project among a hundred helpers, then putting their results together. For research tasks with many independent parts, that's far faster.</p>
+<p>It's also much harder to get right. Coordination is where teams of humans fail, and there's no reason agent teams will be different. I'd like to see real tasks, not just benchmarks, before I believe the speed-up.</p>
+<p>The bigger point is the open weights. Two days ago Qwen's top reasoning model stayed closed. Moonshot put a trillion-parameter model with agent features on Hugging Face. Open frontier models are alive and well, they're just coming from fewer labs.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://siliconangle.com/2026/01/27/moonshot-ai-releases-open-source-kimi-k2-5-model-1t-parameters/" rel="noopener">Moonshot AI releases open-source Kimi K2.5 model with 1T parameters, SiliconANGLE, 27 Jan 2026</a></li><li><a href="https://venturebeat.com/technology/qwen3-max-thinking-beats-gemini-3-pro-and-gpt-5-2-on-humanitys-last-exam" rel="noopener">Qwen3-Max Thinking beats Gemini 3 Pro and GPT-5.2 on Humanity's Last Exam (with search), VentureBeat, 26 Jan 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Moonshot AI</span><span>Kimi</span><span>open weights</span><span>agents</span><span>China</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-01-27-microsoft-maia-200.html"><span>Day 1154</span><strong>Microsoft's Maia 200 is built for one job: answering</strong></a>
+    <a class="next" href="2026-01-29-openai-prism.html"><span>Day 1156</span><strong>OpenAI Prism wants to be Cursor for scientists</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

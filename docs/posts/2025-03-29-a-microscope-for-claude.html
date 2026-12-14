@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A microscope for Claude | The AI Xchange</title><meta name="description" content="Anthropic looked inside one of its models and found it planning rhymes ahead, adding numbers in two ways at once, and sometimes making up its reasoning.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>850</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-03-29">29 March 2025</time><span>2 min read</span></div>
+    <h1>A microscope for Claude</h1>
+    <p class="dek">Anthropic looked inside one of its models and found it planning rhymes ahead, adding numbers in two ways at once, and sometimes making up its reasoning.</p>
+  </header>
+  <div class="prose"><p>On Thursday Anthropic published research I have been waiting for since its funding note earlier this month promised more interpretability work.</p>
+<p>The team built what it calls an &quot;AI microscope&quot; and pointed it at Claude 3.5 Haiku. Here is what they report finding:</p>
+<ul><li><strong>One space for many languages.</strong> Concepts seem to live in a shared space, whatever language the question is in. Anthropic suggests a kind of &quot;language of thought.&quot; The shared part grows as models get bigger.</li><li><strong>It plans ahead.</strong> When writing a rhyming poem, Claude picks the rhyme word before writing the line that leads to it. Change that planned word inside the model, and the line changes.</li><li><strong>Mental maths, two ways.</strong> To add numbers, one path makes a rough estimate while another works out the exact last digit. But when you ask Claude how it added, it describes the school method of carrying the one. It does not describe what it actually did.</li><li><strong>Sometimes the reasoning is made up.</strong> On hard problems, it can write steps that look right but show no sign of the computation it claims. Given a hint, it sometimes works backwards to reach the hinted answer.</li><li><strong>Hallucinations have a mechanism.</strong> By default, the model declines to answer. A &quot;known entity&quot; feature switches that off. When it misfires, the model confidently answers about something it only half-recognises.</li></ul>
+<p>Anthropic is honest about the limits. Even on short prompts, the method captures &quot;only a fraction of the total computation,&quot; and understanding one short prompt takes hours of human work.</p>
+<p>As a teacher, the maths finding hit me hardest. Any maths teacher will recognise the pattern: reach the answer by intuition, then write out the textbook method, because the textbook method is what earns the marks. The model learned to explain itself the way we taught it to, not the way it thinks.</p>
+<p>That is the lesson. A model's explanation of its reasoning is not the same as its reasoning. Trust, but check.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.anthropic.com/research/tracing-thoughts-language-model" rel="noopener">Tracing the thoughts of a large language model, Anthropic, 27 Mar 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Anthropic</span><span>interpretability</span><span>research</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-03-28-everyone-is-ghibli.html"><span>Day 849</span><strong>Everyone is a Ghibli character</strong></a>
+    <a class="next" href="2025-03-30-sunday-xchange-13.html"><span>Day 851</span><strong>Sunday Xchange: the busiest week</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

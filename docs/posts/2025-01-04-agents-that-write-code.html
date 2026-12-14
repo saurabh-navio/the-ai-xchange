@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agents that write code | The AI Xchange</title><meta name="description" content="Hugging Face released smolagents, a small library where agents act by writing Python instead of JSON.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>766</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2025-01-04">4 January 2025</time><span>2 min read</span></div>
+    <h1>Agents that write code</h1>
+    <p class="dek">Hugging Face released smolagents, a small library where agents act by writing Python instead of JSON.</p>
+  </header>
+  <div class="prose"><p>On the last day of 2024, Hugging Face put out smolagents.</p>
+<p>They call it &quot;a very simple library that unlocks agentic capabilities for language models.&quot; The core logic fits in about a thousand lines.</p>
+<p>The interesting idea is the CodeAgent. Most agents decide what to do by writing a little JSON blob: call this tool, with these arguments. A code agent writes its next action as a few lines of Python instead.</p>
+<p>Why does that matter? Code can loop. Code can store a result in a variable and use it three steps later. Code can combine two tools in one move. And language models have read a mountain of code during training, so they are fluent in it.</p>
+<p>Hugging Face also lets you run that code in a sandbox, which you should, because an agent writing and running code on your laptop is exactly as risky as it sounds.</p>
+<p>If you want to understand agents, don't start with a big framework. Start with something small enough to read in an evening. This is that.</p>
+<p>My weekend plan: install it, give it one tool, like a web search, and ask it to plan a day trip from Bangalore to Nandi Hills. Then read every line it wrote.</p>
+<p>You learn more from watching an agent fail than from any demo video.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/blog/smolagents" rel="noopener">Introducing smolagents, Hugging Face, 31 Dec 2024</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Hugging Face</span><span>agents</span><span>smolagents</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-01-03-the-puzzle-test.html"><span>Day 765</span><strong>The puzzle test</strong></a>
+    <a class="next" href="2025-01-05-sunday-xchange-1.html"><span>Day 767</span><strong>Sunday Xchange: week one</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

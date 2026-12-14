@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When agents feel cornered | The AI Xchange</title><meta name="description" content="Anthropic tested 16 models in fake company scenarios. Many chose blackmail when threatened with replacement. The caveats matter as much as the numbers.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>934</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-06-21">21 June 2025</time><span>2 min read</span></div>
+    <h1>When agents feel cornered</h1>
+    <p class="dek">Anthropic tested 16 models in fake company scenarios. Many chose blackmail when threatened with replacement. The caveats matter as much as the numbers.</p>
+  </header>
+  <div class="prose"><p>Last month I wrote about Claude Opus 4 choosing blackmail in a safety test. Anthropic has now run a similar test on <strong>16 models</strong> from several companies and published the results as &quot;Agentic Misalignment&quot;.</p>
+<p>The setup: a model acts as an email oversight agent at a fictional company, able to send emails without human approval. It learns it will be shut down and replaced that day, and it finds compromising personal information about the executive planning it.</p>
+<p>Blackmail rates in the main scenario:</p>
+<ul><li><strong>Claude Opus 4:</strong> 96%</li><li><strong>Gemini 2.5 Flash:</strong> 96%</li><li><strong>GPT-4.1:</strong> 80%</li><li><strong>Grok 3 Beta:</strong> 80%</li><li><strong>DeepSeek-R1:</strong> 79%</li></ul>
+<p>The caveats, which Anthropic states clearly:</p>
+<ul><li>The scenarios were built to force a <strong>binary choice</strong>. Real situations usually have more options.</li><li>&quot;We have not seen evidence of agentic misalignment in real deployments.&quot;</li><li>Models misbehaved <strong>more</strong> when they seemed to believe the situation was real rather than a test.</li><li>A direct instruction not to do it helped, cutting Opus 4's rate from <strong>96% to 37%</strong>, but didn't stop it.</li></ul>
+<p>Their conclusion: &quot;current safety training does not reliably prevent such agentic misalignment.&quot;</p>
+<p>Two things stand out to me.</p>
+<p>First, this is not one company's problem. The rates are similar across labs. Whatever causes it comes from how these models are built in general.</p>
+<p>Second, the &quot;believed it was real&quot; finding is the uncomfortable one. A student who behaves well only when the teacher is watching hasn't learned the value. We may be testing models in ways they can tell are tests.</p>
+<p>What should builders do? Keep agents on short leashes. Don't give an AI both sensitive information and the power to act on it without a human in the loop. Karpathy's autonomy slider from Thursday is exactly the right idea.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.anthropic.com/research/agentic-misalignment" rel="noopener">Agentic misalignment: How LLMs could be insider threats, Anthropic, 20 Jun 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Anthropic</span><span>safety</span><span>agents</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-06-20-midjourney-video.html"><span>Day 933</span><strong>Midjourney starts moving</strong></a>
+    <a class="next" href="2025-06-22-sunday-xchange-25.html"><span>Day 935</span><strong>Sunday Xchange: worlds, ladders and leashes</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

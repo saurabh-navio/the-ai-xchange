@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Build your own ChatGPT for about $100 | The AI Xchange</title><meta name="description" content="Andrej Karpathy's nanochat trains a small chat model from scratch in under four hours, in code you can read in a weekend.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1049</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2025-10-14">14 October 2025</time><span>2 min read</span></div>
+    <h1>Build your own ChatGPT for about $100</h1>
+    <p class="dek">Andrej Karpathy's nanochat trains a small chat model from scratch in under four hours, in code you can read in a weekend.</p>
+  </header>
+  <div class="prose"><p>Andrej Karpathy released <strong>nanochat</strong>, which he calls &quot;the best ChatGPT that $100 can buy.&quot; From his announcement:</p>
+<ul><li>It trains a small ChatGPT-style model <strong>end to end</strong>: tokenizer, pretraining, mid-training on conversations, fine-tuning, and optional reinforcement learning.</li><li>His run used a cloud machine with <strong>8 H100 GPUs</strong> at about $24 an hour. It took <strong>3 hours 51 minutes</strong>, about <strong>$92</strong>.</li><li>The whole thing is about <strong>8,300 lines</strong> of code across 44 files.</li><li>The model has roughly <strong>560 million parameters</strong>, trained on educational web text.</li></ul>
+<p>How good is it? Karpathy is honest: it &quot;won't win any physics or poem competitions anytime soon.&quot; It knows the capital of France and the chemical symbol for gold. It struggles with simple maths.</p>
+<p>That's fine. The point isn't the model. The point is that you can see every step.</p>
+<p>For most people, ChatGPT is a magic box. You type, it answers. nanochat opens the box and shows you the parts: how text becomes numbers, how the model learns to predict the next word, how it learns to chat, how it learns to answer questions. All in one readable project.</p>
+<p>I think of it like a school science kit. Nobody builds a radio in class because the world needs another radio. You build one so you understand how radios work.</p>
+<p>For anyone in India wanting to move into AI research, including me, this is a gift. Read it slowly. Run the smallest version you can afford. Change one thing and see what breaks. You'll learn more in a month than in a year of reading headlines.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://github.com/karpathy/nanochat/discussions/1" rel="noopener">Introducing nanochat: The best ChatGPT that $100 can buy., Andrej Karpathy on GitHub, 13 Oct 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Karpathy</span><span>nanochat</span><span>LLMs</span><span>education</span><span>open source</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-10-13-openai-broadcom.html"><span>Day 1048</span><strong>OpenAI will design its own chips, with Broadcom</strong></a>
+    <a class="next" href="2025-10-15-google-ai-hub-vizag.html"><span>Day 1050</span><strong>Google bets $15 billion on Visakhapatnam</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

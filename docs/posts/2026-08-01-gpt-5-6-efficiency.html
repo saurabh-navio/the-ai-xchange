@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenAI explains how GPT-5.6 got cheaper | The AI Xchange</title><meta name="description" content="Three tiers, faster kernels and a harness built for cache hits. The cost story is now an engineering story.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="business">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1340</div>
+    <div class="post-meta"><a class="cat" data-c="business" href="../archive.html#business">Business</a><time datetime="2026-08-01">1 August 2026</time><span>2 min read</span></div>
+    <h1>OpenAI explains how GPT-5.6 got cheaper</h1>
+    <p class="dek">Three tiers, faster kernels and a harness built for cache hits. The cost story is now an engineering story.</p>
+  </header>
+  <div class="prose"><p>As this blog has covered, OpenAI previewed GPT-5.6 Sol at the end of June. On Wednesday it published a long piece on how the GPT-5.6 family is served so cheaply.</p>
+<p>What OpenAI says:</p>
+<ul><li><strong>Three tiers:</strong> Sol is the flagship. Terra matches GPT-5.5 on intelligence benchmarks at half the price. Luna is the fastest and cheapest, priced 80% below Sol.</li><li><strong>Sol against the competition:</strong> with maximum reasoning, OpenAI says Sol beats Claude Fable 5 on the Artificial Analysis Coding Agent Index at less than half the cost.</li><li><strong>Serving:</strong> kernel work cut end-to-end serving costs by 20%. Speculative decoding improved token generation efficiency by more than 15%.</li><li><strong>Harness:</strong> tool output is capped at 10,000 tokens by default, and context is append-only with tools in a fixed order, so the prompt cache gets hit more often.</li></ul>
+<p>The page doesn't give absolute prices, so I won't guess at them.</p>
+<p>What I find interesting is where the savings come from. A year ago &quot;cheaper&quot; usually meant a smaller model. Here a good part of it is plumbing: kernels, caching and how the agent's working memory is laid out.</p>
+<p>I ran kitchens for ten years. Margins were never won on the menu. They were won in the prep room, in how you stored things and how little you threw away. This is the same idea. The model is the menu. The harness is the prep room.</p>
+<p>For builders, one practical lesson stands out. If your prompts change their order on every call, you're paying for that. Keep the stable parts stable and put new information at the end.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency/" rel="noopener">How GPT-5.6 fuses frontier intelligence with frontier efficiency, OpenAI, 29 Jul 2026</a></li><li><a href="https://openai.com/index/previewing-gpt-5-6-sol/" rel="noopener">Previewing GPT-5.6 Sol: a next-generation model, OpenAI, 26 Jun 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>openai</span><span>gpt</span><span>pricing</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-07-31-july-in-review.html"><span>Day 1339</span><strong>July in review: capability spreads, and tests get harder to contain</strong></a>
+    <a class="next" href="2026-08-02-sunday-xchange-83.html"><span>Day 1341</span><strong>Sunday Xchange: cheaper serving, a new protocol and ten proofs</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

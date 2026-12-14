@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How do you slow AI down fairly? Anthropic's Jared Kaplan says don't just count loss | The AI Xchange</title><meta name="description" content="A reply to OpenAI's idea of pacing frontier AI by pretraining loss, with Anthropic's own curve published.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1466</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-12-05">5 December 2026</time><span>2 min read</span></div>
+    <h1>How do you slow AI down fairly? Anthropic's Jared Kaplan says don't just count loss</h1>
+    <p class="dek">A reply to OpenAI's idea of pacing frontier AI by pretraining loss, with Anthropic's own curve published.</p>
+  </header>
+  <div class="prose"><p>Something unusual is happening: rival labs are publicly discussing how to pace the most advanced AI. On 4 December, Anthropic co-founder Jared Kaplan published &quot;Measuring model capabilities for pacing the frontier,&quot; replying to a proposal from OpenAI's Jakub Pachocki to use pretraining loss as the yardstick.</p>
+<p><strong>First, what &quot;loss&quot; is.</strong> During training, a model guesses the next piece of text. Loss measures how wrong those guesses are. Lower is better. It's like a student's error rate on practice questions.</p>
+<p><strong>Kaplan's view:</strong> loss is useful but not enough on its own, for three reasons.</p>
+<ol><li><strong>It misses a lot.</strong> Much of today's progress comes from reinforcement learning after pretraining, which loss doesn't capture.</li><li><strong>It can be gamed.</strong> He writes that making loss look worse is effectively free, because customers don't benefit from loss itself.</li><li><strong>It shifts the race.</strong> &quot;If only pretraining is limited, labs will scale up RL instead.&quot;</li></ol>
+<p><strong>His evidence:</strong> OpenAI's GPT-4.5 had lower loss than o3 but scored lower on Anthropic's capability index (137 against 149). So a loss limit would have held back the weaker model first.</p>
+<p><strong>What he proposes instead:</strong> a mix of measures, including an overall capability index, tests of whether models can evade monitors, tracking how much AI speeds up AI research, and embedded evaluators with employee-like access. And one line I'd underline: &quot;we must avoid recursive self-improvement without human oversight.&quot;</p>
+<p>The teacher in me agrees with the core point. If you grade students only on how neatly they copy notes, they'll get very neat at copying. Any single number becomes the target. You need several measures, and someone independent checking them.</p>
+<p>What makes this hopeful is the tone. Two competitors arguing in public about how to slow down responsibly is new.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" rel="noopener">Measuring model capabilities for pacing the frontier, Anthropic, 4 Dec 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>anthropic</span><span>openai</span><span>policy</span><span>safety</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-12-04-dots-worldwide.html"><span>Day 1465</span><strong>OpenAI's dots go worldwide on ChatGPT Plus, and learn to shop</strong></a>
+    <a class="next" href="2026-12-06-sunday-xchange-101.html"><span>Day 1467</span><strong>Sunday Xchange: encryption on notice, open models get bigger, and labs debate the brakes</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

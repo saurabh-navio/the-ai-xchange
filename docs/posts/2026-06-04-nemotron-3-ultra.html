@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nemotron 3 Ultra: NVIDIA's biggest open model, built for long-running agents | The AI Xchange</title><meta name="description" content="550 billion parameters, 55 billion active, and a one million token context.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1282</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-06-04">4 June 2026</time><span>2 min read</span></div>
+    <h1>Nemotron 3 Ultra: NVIDIA's biggest open model, built for long-running agents</h1>
+    <p class="dek">550 billion parameters, 55 billion active, and a one million token context.</p>
+  </header>
+  <div class="prose"><p>Today NVIDIA released Nemotron 3 Ultra on Hugging Face.</p>
+<p>What the model page says:</p>
+<ul><li><strong>Size:</strong> 550 billion parameters in total, 55 billion active at a time.</li><li><strong>Design:</strong> a hybrid that mixes Mamba-2 layers, mixture-of-experts layers and attention, plus multi-token prediction for faster output.</li><li><strong>Context:</strong> up to one million tokens.</li><li><strong>Licence:</strong> the OpenMDW License, which allows commercial and non-commercial use.</li><li><strong>Languages:</strong> includes English, Hindi, Japanese, Korean, Chinese and several European languages.</li><li><strong>Reported scores:</strong> 70.7 on SWE-Bench Verified, 87.0 on GPQA without tools, and 94.7 on the RULER long-context test at one million tokens.</li><li><strong>Purpose:</strong> complex agent workflows, long documents and retrieval systems. Reasoning can be switched on or off.</li></ul>
+<p>Two things stand out.</p>
+<p>First, the hybrid design. Mamba-style layers handle very long sequences more cheaply than attention alone. Mixing them in is one of the more interesting engineering bets of the year, and NVIDIA is releasing a very large model built that way, openly.</p>
+<p>Second, Hindi is on the list. It's good to see an Indian language in the core set of a frontier-scale open model, not added later.</p>
+<p>NVIDIA has a clear reason to release strong open models: every one of them runs best on NVIDIA hardware. That doesn't make the gift less useful. Researchers and companies get a serious model they can study, adapt and run themselves.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16" rel="noopener">NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16, NVIDIA on Hugging Face, 4 Jun 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>nvidia</span><span>nemotron</span><span>open-weights</span><span>agents</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-06-03-too-many-models.html"><span>Day 1281</span><strong>Seven models in a day: how I keep up without drowning</strong></a>
+    <a class="next" href="2026-06-05-gemma-4-12b.html"><span>Day 1283</span><strong>Gemma 4 12B drops the encoders</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

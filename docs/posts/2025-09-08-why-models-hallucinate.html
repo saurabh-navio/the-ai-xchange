@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why AI makes things up: it was trained to guess | The AI Xchange</title><meta name="description" content="OpenAI's hallucination paper explains it with an idea every student knows: on a multiple-choice test, a blank answer always scores zero.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1013</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-09-08">8 September 2025</time><span>2 min read</span></div>
+    <h1>Why AI makes things up: it was trained to guess</h1>
+    <p class="dek">OpenAI's hallucination paper explains it with an idea every student knows: on a multiple-choice test, a blank answer always scores zero.</p>
+  </header>
+  <div class="prose"><p>OpenAI published research on <strong>why language models hallucinate</strong>, and the explanation is simple enough to teach in a classroom. From OpenAI:</p>
+<ul><li>Standard training and evaluation &quot;reward guessing over acknowledging uncertainty.&quot;</li><li>The analogy: a <strong>multiple-choice test</strong>. If you don't know the answer, guessing might score a point. Leaving it blank &quot;guarantees a zero.&quot;</li><li>So models learn to guess confidently instead of saying &quot;I don't know.&quot;</li><li>An example: asked for the title of one of the authors' PhD dissertation, a chatbot &quot;confidently produced three different answers—none of them correct.&quot;</li></ul>
+<p>The most striking part is a table comparing two OpenAI models on the SimpleQA test:</p>
+<ul><li><strong>gpt-5-thinking-mini:</strong> declined to answer <strong>52%</strong> of the time, was right <strong>22%</strong>, was wrong <strong>26%</strong>.</li><li><strong>o4-mini:</strong> declined <strong>1%</strong>, was right <strong>24%</strong>, was wrong <strong>75%</strong>.</li></ul>
+<p>The older model scores slightly higher on accuracy. But it's wrong three times as often, because it almost never says &quot;I don't know.&quot; If you only measure accuracy, the worse model looks better.</p>
+<p>The fix OpenAI proposes: &quot;Penalize confident errors more than you penalize uncertainty,&quot; and give partial credit for honest uncertainty. And not just in one special test, but in the main benchmarks everyone uses.</p>
+<p>As a teacher of JEE and NEET students, I laughed when I read this. <strong>Negative marking</strong> exists for exactly this reason. Without it, students guess on everything. With it, they learn to judge how sure they are. Indian entrance exams have been fighting hallucination for decades.</p>
+<p>Two lessons:</p>
+<p><strong>For AI users:</strong> a model that sometimes says &quot;I'm not sure&quot; is more trustworthy, not less.</p>
+<p><strong>For students:</strong> learning to say &quot;I don't know this yet&quot; is a skill. It's what separates real understanding from confident guessing, in people and machines alike.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://openai.com/index/why-language-models-hallucinate/" rel="noopener">Why language models hallucinate, OpenAI, 5 Sep 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>OpenAI</span><span>hallucination</span><span>evaluation</span><span>research</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-09-07-sunday-xchange-36.html"><span>Day 1012</span><strong>Sunday Xchange: a ruling, a raise and a settlement</strong></a>
+    <a class="next" href="2025-09-09-mistral-asml.html"><span>Day 1014</span><strong>Mistral and ASML: Europe's AI bet gets a chip partner</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The small model that decides which big model to call | The AI Xchange</title><meta name="description" content="JetBrains open-sources Mellum 2, and the case for fast helpers.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1284</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-06-06">6 June 2026</time><span>2 min read</span></div>
+    <h1>The small model that decides which big model to call</h1>
+    <p class="dek">JetBrains open-sources Mellum 2, and the case for fast helpers.</p>
+  </header>
+  <div class="prose"><p>This week JetBrains open-sourced Mellum 2.</p>
+<p>What JetBrains says:</p>
+<ul><li><strong>Size:</strong> 12 billion parameters, with about 2.5 billion active per token thanks to a mixture-of-experts design.</li><li><strong>Licence:</strong> Apache 2.0.</li><li><strong>Speed:</strong> JetBrains says it cuts inference time to less than half compared with similar-sized models.</li><li><strong>Focus:</strong> text and code only, not images.</li><li><strong>Uses it suggests:</strong> routing work to the right model or tool, fast summaries in retrieval systems, quick sub-agents for planning and checking, and private, self-hosted setups.</li></ul>
+<p>The first use is the interesting one. Not every step in an agent's job needs the biggest, most expensive model. Deciding which tool to call, summarising a search result, checking whether an output has the right format: a small, fast model can do those well.</p>
+<p>This is how a well-run kitchen works. The head chef doesn't chop every onion. Prep cooks handle the routine work quickly, and the chef's attention goes where it matters. Systems that send every small step to a giant model are like a head chef doing all the chopping. Slow and expensive.</p>
+<p>For builders, the lesson is to look at your agent's steps one by one. Which ones really need deep reasoning? Which are routine? A cheap model on the routine steps can cut costs a lot without hurting quality.</p>
+<p>And because Mellum 2 is open and small, it can run on your own machine, which matters when the code it's reading is private.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://blog.jetbrains.com/ai/2026/06/mellum2-goes-open-source-a-fast-model-for-ai-workflows/" rel="noopener">Mellum2 Goes Open Source: A Fast Model for AI Workflows, JetBrains</a></li></ul>
+</aside></div>
+  <p class="tags"><span>jetbrains</span><span>small-models</span><span>routing</span><span>open-weights</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-06-05-gemma-4-12b.html"><span>Day 1283</span><strong>Gemma 4 12B drops the encoders</strong></a>
+    <a class="next" href="2026-06-07-sunday-xchange-75.html"><span>Day 1285</span><strong>Sunday Xchange: AI comes home</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

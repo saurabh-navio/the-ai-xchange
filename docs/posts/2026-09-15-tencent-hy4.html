@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tencent's Hy4 preview: a 770B open model under Apache 2.0 | The AI Xchange</title><meta name="description" content="49B active parameters, a million-token context, and a plain permissive licence.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1385</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-09-15">15 September 2026</time><span>2 min read</span></div>
+    <h1>Tencent's Hy4 preview: a 770B open model under Apache 2.0</h1>
+    <p class="dek">49B active parameters, a million-token context, and a plain permissive licence.</p>
+  </header>
+  <div class="prose"><p>Earlier this month Tencent released Hy4-preview on Hugging Face. As this blog has covered, Tencent released a small Hy translation model in May. This is the other end of the scale.</p>
+<p>From the model page:</p>
+<ul><li><strong>Size:</strong> 770B parameters, plus a 10B multi-token prediction layer.</li><li><strong>Active:</strong> 49B per token, from 256 routed experts across 78 layers.</li><li><strong>Context:</strong> one million tokens.</li><li><strong>Licence:</strong> Apache 2.0.</li><li><strong>Tencent's numbers:</strong> GPQA Diamond 92.3, SWE-bench Pro 65.7 and DeepSWE 64.3. Terminal-Bench 4.1 is lower at 19.1.</li></ul>
+<p>The licence is what stands out. Many large open models this year came with custom licences that add conditions. Apache 2.0 is the simplest common licence there is: use it, change it, sell products built on it, keep the notices.</p>
+<p>Tencent also published a weak score next to the strong ones. Terminal-Bench 4.1 at 19.1 tells you this model is less ready for long agent work in a terminal than its coding scores suggest. I'll keep praising labs that show their weak spots.</p>
+<p>Tencent, DeepSeek, Qwen, Z.ai and Moonshot have all released large open models this year. For Indian builders that's a real resource. I'd love to see an Indian lab release one at this scale too.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/tencent/Hy4-preview" rel="noopener">Hy4-preview, Tencent on Hugging Face</a></li><li><a href="https://thursdai.news/releases/2026-09" rel="noopener">September 2026 AI Releases, ThursdAI</a></li><li><a href="https://huggingface.co/tencent/Hy-MT2-1.8B" rel="noopener">Hy-MT2-1.8B, Tencent on Hugging Face, 21 May 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>tencent</span><span>open-weights</span><span>models</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-09-14-deepseek-v4-1-flash.html"><span>Day 1384</span><strong>DeepSeek V4.1 Flash sees images and adds a separate memory</strong></a>
+    <a class="next" href="2026-09-16-gemini-3-8-live.html"><span>Day 1386</span><strong>Gemini 3.8 Live switches between 97 languages mid-conversation</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

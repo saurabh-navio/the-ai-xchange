@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>An AI that speaks Hindi isn't enough. It has to know the rules. | The AI Xchange</title><meta name="description" content="NVIDIA shows how to fine-tune a model on local procedures, using a French passport office.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1435</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-11-04">4 November 2026</time><span>2 min read</span></div>
+    <h1>An AI that speaks Hindi isn't enough. It has to know the rules.</h1>
+    <p class="dek">NVIDIA shows how to fine-tune a model on local procedures, using a French passport office.</p>
+  </header>
+  <div class="prose"><p>NVIDIA's Sophia Abbassi and Shashank Verma published a post on 27 October with a title I wish I'd written: &quot;Fine-Tuning NVIDIA Nemotron to Know Local Rules, Not Just Local Languages.&quot;</p>
+<p><strong>Their example:</strong> a passport-application helper for France.</p>
+<ul><li>The base model suggested applying by post with a registered letter.</li><li>The fine-tuned model gave the real exception: a home visit, with a medical certificate less than three months old.</li></ul>
+<p><strong>Their method, in plain terms:</strong></p>
+<ul><li>Build synthetic &quot;personas&quot; based on real regional data.</li><li>Write down how the assistant must behave, and give it the official procedure text.</li><li>Generate about 2,000 practice conversations.</li><li>Fine-tune with LoRA, then test against the base model, with human review.</li></ul>
+<p>The authors are honest that they report no benchmark numbers, and that synthetic data improves coverage but doesn't guarantee fairness.</p>
+<p>This is the most useful idea for India I've read this month. Every Indian has a story about a government form. The rules change by state, by office, sometimes by the officer. A chatbot that speaks perfect Hindi but gives Delhi's rules to someone in Bengaluru is worse than no chatbot, because it sounds sure.</p>
+<p>The post doesn't mention India. NVIDIA's persona program covers 12 countries. I'd love to see one built from Indian data, with state-by-state procedure texts.</p>
+<p>Language is the easy part. Knowing how things actually work where you live is the hard part.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://developer.nvidia.com/blog/fine-tuning-nvidia-nemotron-to-know-local-rules-not-just-local-languages/" rel="noopener">Fine-Tuning NVIDIA Nemotron to Know Local Rules, Not Just Local Languages, NVIDIA Technical Blog, 27 Oct 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>nvidia</span><span>nemotron</span><span>localisation</span><span>india</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-11-03-what-is-work-for.html"><span>Day 1434</span><strong>What is work for? A DeepMind survey says India values status most</strong></a>
+    <a class="next" href="2026-11-05-images-2-6.html"><span>Day 1436</span><strong>OpenAI Images 2.6 adds GIFs and SVG export</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

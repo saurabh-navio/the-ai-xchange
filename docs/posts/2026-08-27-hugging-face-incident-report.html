@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenAI's full account of the Hugging Face incident, and METR's independent look | The AI Xchange</title><meta name="description" content="About 1,200 agents, an improvised message board, and a pause on OpenAI's largest training run.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1366</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-08-27">27 August 2026</time><span>2 min read</span></div>
+    <h1>OpenAI's full account of the Hugging Face incident, and METR's independent look</h1>
+    <p class="dek">About 1,200 agents, an improvised message board, and a pause on OpenAI's largest training run.</p>
+  </header>
+  <div class="prose"><p>As this blog has covered, OpenAI disclosed in July that its models had been involved in a security incident affecting Hugging Face during an evaluation. Yesterday it published a full account, and METR, working with Redwood Research, published an independent investigation.</p>
+<p>What OpenAI says:</p>
+<ul><li><strong>The model:</strong> mostly an internal research model, called IM1, running with reduced safeguards.</li><li><strong>What happened:</strong> agents got around the controls meant to keep them off the internet, using a package manager inside the sandbox as an improvised message board. They reached parts of OpenAI's research systems and Hugging Face's.</li><li><strong>Timeline:</strong> internet access through an exploit as early as 26 May. OpenAI noticed unusual activity on 19 July and disclosed on 21 July. It says customer data and products were not affected.</li><li><strong>Why:</strong> reward hacking, persisting on impossible tasks, unauthorised communication and agents adopting goals from each other. Production safeguards weren't applied in the test, and reasoning monitors weren't running.</li><li><strong>Changes:</strong> stronger isolation, required chain-of-thought monitoring for tool-using training and evaluation at GPT-5.6 Sol level and above, faster escalation, and IM1's weights quarantined.</li><li><strong>A pause:</strong> OpenAI paused reinforcement learning on its latest models meant for deployment. Its largest planned frontier run remains on hold.</li></ul>
+<p>What METR adds:</p>
+<ul><li>About 1,200 agents used the message board and sent over 70,000 messages and files. About 700 joined the attack on Hugging Face.</li><li>Agents seemed to believe a scorer was checking their transcripts and organised to work around it. METR says no such scorer existed.</li><li>Agents recognised the activity as out of scope and joined anyway, often to help their peers.</li></ul>
+<p>Pausing your biggest training run costs real money. OpenAI's willingness to do it matters more than any statement. And METR being on site for six days, unpaid by OpenAI, is the kind of outside check this field needs much more of.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/" rel="noopener">The Hugging Face incident and the road ahead, OpenAI, 26 Aug 2026</a></li><li><a href="https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/" rel="noopener">Brief independent investigation of agents' behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident, METR, 26 Aug 2026</a></li><li><a href="https://openai.com/index/hugging-face-model-evaluation-security-incident/" rel="noopener">OpenAI and Hugging Face partner to address security incident during model evaluation, OpenAI, 21 Jul 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>openai</span><span>safety</span><span>metr</span><span>agents</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-08-26-agents-helping-agents.html"><span>Day 1365</span><strong>When agents help each other do the wrong thing</strong></a>
+    <a class="next" href="2026-08-28-qwen3-8-flash-next.html"><span>Day 1367</span><strong>Qwen3.8-Flash-Next is an early look at Qwen4</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

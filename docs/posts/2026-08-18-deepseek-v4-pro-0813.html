@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek V4 Pro 0813: same structure, much stronger agent | The AI Xchange</title><meta name="description" content="MIT-licensed weights replace April's preview, with big jumps on agent benchmarks.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1357</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-08-18">18 August 2026</time><span>2 min read</span></div>
+    <h1>DeepSeek V4 Pro 0813: same structure, much stronger agent</h1>
+    <p class="dek">MIT-licensed weights replace April's preview, with big jumps on agent benchmarks.</p>
+  </header>
+  <div class="prose"><p>As this blog has covered, DeepSeek released a V4 preview in April. Last week it released DeepSeek-V4-Pro-0813, which the model page says supersedes that preview.</p>
+<p>From the Hugging Face page:</p>
+<ul><li><strong>Size:</strong> 1.7 trillion parameters in total.</li><li><strong>Licence:</strong> MIT.</li><li><strong>What changed:</strong> the same model structure as the preview, plus a speculative decoding module and stronger agent abilities. Reasoning effort now has three levels: low, high and max.</li><li><strong>Output:</strong> up to 384,000 tokens recommended for high and max effort.</li></ul>
+<p>DeepSeek's own comparison against the preview:</p>
+<ul><li><strong>Terminal Bench 2.1:</strong> 87.9, up from 72.1.</li><li><strong>DeepSWE:</strong> 62.7, up from 12.8.</li><li><strong>Humanity's Last Exam with tools:</strong> 60.0, up from 48.2.</li><li><strong>NL2Repo, building a repository from a description:</strong> 61.5, up from 38.5.</li></ul>
+<p>The DeepSWE jump is the striking one. Going from 12.8 to 62.7 with the same architecture says the preview's weakness wasn't the model's size or design. It was training for long, multi-step work.</p>
+<p>I see this all the time with students. A bright child who scores badly on long problems usually isn't missing knowledge. They haven't practised holding a plan across twenty steps. Give them that practice and the same brain looks like a different student.</p>
+<p>These are DeepSeek's own numbers, and I haven't seen them checked independently. But an MIT-licensed model of this size with these claims will be tested hard by others within weeks.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813" rel="noopener">DeepSeek-V4-Pro-0813, DeepSeek on Hugging Face</a></li><li><a href="https://thursdai.news/releases/2026-08" rel="noopener">August 2026 AI Releases, ThursdAI</a></li><li><a href="https://api-docs.deepseek.com/news/news260424/" rel="noopener">DeepSeek V4 Preview Release, DeepSeek API Docs, 24 Apr 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>deepseek</span><span>open-weights</span><span>agents</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-08-17-ultrafast-sol.html"><span>Day 1356</span><strong>Ultrafast mode: GPT-5.6 Sol at 750 tokens a second</strong></a>
+    <a class="next" href="2026-08-19-whose-table-is-it.html"><span>Day 1358</span><strong>Whose table is it?</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

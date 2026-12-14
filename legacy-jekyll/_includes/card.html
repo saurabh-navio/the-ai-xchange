@@ -1,0 +1,9 @@
+{% assign p = include.post %}{% assign words = p.content | number_of_words %}{% assign mins = words | divided_by: 200 | plus: 1 %}
+<a class="card" href="{{ p.url | relative_url }}">
+  <span class="tile"><span>{{ p.date | date: "%b" }}</span><b>{{ p.date | date: "%-d" }}</b><span>{{ p.date | date: "%Y" }}</span></span>
+  <span class="card-body">
+    <span class="card-title">{{ p.title }}</span>
+    <span class="card-sub">{{ p.subtitle }}</span>
+    <span class="meta">{{ p.categories | first }} <i>/</i> {{ mins }} min read</span>
+  </span>
+</a>

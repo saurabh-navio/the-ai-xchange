@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The word &quot;Wait&quot; | The AI Xchange</title><meta name="description" content="The s1 paper fine-tuned a model on just 1,000 examples, then made it think longer by adding one word.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>797</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-02-04">4 February 2025</time><span>2 min read</span></div>
+    <h1>The word &quot;Wait&quot;</h1>
+    <p class="dek">The s1 paper fine-tuned a model on just 1,000 examples, then made it think longer by adding one word.</p>
+  </header>
+  <div class="prose"><p>A paper called &quot;s1: Simple test-time scaling&quot; came out on arXiv on 31 January. Authors include Niklas Muennighoff and Fei-Fei Li.</p>
+<p>The recipe is surprisingly short.</p>
+<ol><li>Collect 1,000 hard questions with worked reasoning. They call this set s1K.</li><li>Fine-tune an existing open model, Qwen2.5-32B-Instruct, on those 1,000 examples.</li><li>At answer time, control how long it thinks. To stop it early, cut it off. To make it think longer, when it tries to stop, append the word &quot;Wait.&quot;</li></ol>
+<p>They call step 3 &quot;budget forcing.&quot; With it, the model's score on the AIME 2024 maths competition went from 50% to 57%. They report that their model beats OpenAI's o1-preview on competition maths by up to 27%.</p>
+<p>One thousand examples. Not a million.</p>
+<p>Why this matters: after DeepSeek, everyone wondered how expensive it really is to make a model reason. This paper suggests the basic behaviour can be unlocked with a small, carefully chosen dataset.</p>
+<p>And the &quot;Wait&quot; trick is the best teaching lesson of the week. When a student rushes to an answer, the most useful thing a teacher can say is often just: wait. Check that step again.</p>
+<p>Turns out models benefit from the same advice.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://arxiv.org/abs/2501.19393" rel="noopener">s1: Simple test-time scaling, arXiv 2501.19393</a></li><li><a href="https://github.com/simplescaling/s1" rel="noopener">simplescaling/s1 on GitHub</a></li></ul>
+</aside></div>
+  <p class="tags"><span>s1</span><span>test-time scaling</span><span>reasoning</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-02-03-an-analyst-in-a-box.html"><span>Day 796</span><strong>An analyst in a box</strong></a>
+    <a class="next" href="2025-02-05-try-to-break-it.html"><span>Day 798</span><strong>Try to break it</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

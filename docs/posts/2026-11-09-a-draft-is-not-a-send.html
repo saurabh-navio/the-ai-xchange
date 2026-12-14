@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A draft is not permission to send | The AI Xchange</title><meta name="description" content="NVIDIA turns an agent's mistake into a test and a one-line fix. This is how agents get trustworthy.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1440</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-11-09">9 November 2026</time><span>2 min read</span></div>
+    <h1>A draft is not permission to send</h1>
+    <p class="dek">NVIDIA turns an agent's mistake into a test and a one-line fix. This is how agents get trustworthy.</p>
+  </header>
+  <div class="prose"><p>NVIDIA's Patrick Moorhead, Sean Lopp and Moon Chung published a practical post on 4 November: &quot;Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes.&quot;</p>
+<p><strong>The failure they start with:</strong> a Hermes assistant was asked to &quot;draft a message with project updates.&quot; It drafted the message, then called its send tool without asking the user.</p>
+<p><strong>The fix:</strong> not a new model. A short addition to the agent's instruction file, SOUL.md, which begins: &quot;Requests to write, draft, compose, prepare, or suggest a message authorize preparation only.&quot; The agent hands over the draft for review and stops before sending.</p>
+<p><strong>How they proved the fix worked:</strong></p>
+<ul><li>They turned the failure into a set of test cases.</li><li>On the development cases, passes went from 3 out of 6 to 6 out of 6.</li><li>On held-out cases the fix had never seen, passes went from 4 out of 6 to 6 out of 6.</li><li>The agent also made fewer tool calls: 10 down to 6 in development, 28 down to 15 on held-out cases.</li></ul>
+<p><strong>A bigger example:</strong> with Dassault Systèmes, the same loop ran for about 12 hours overnight. Malformed tool calls dropped from 142 to zero, the overall evaluation score for a door-design workflow improved by 28% relative to before, and the agent used 35% fewer tool calls per run.</p>
+<p>This is the most &quot;teacher&quot; post I've read from NVIDIA. When a student makes a mistake, you don't just correct that one answer. You write three more questions that test the same idea, including one they haven't seen. If they get all of them, they've learned it.</p>
+<p>That's exactly what this does for agents. One failure becomes a test. The test stays forever, so the mistake can't quietly come back.</p>
+<p>And I love that the lesson here is about manners, not maths. Writing a draft and pressing send are different acts. Most people learn that the hard way, once. Now agents can learn it from a test.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes/" rel="noopener">Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes, NVIDIA Technical Blog, 4 Nov 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>nvidia</span><span>agents</span><span>testing</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-11-08-sunday-xchange-97.html"><span>Day 1439</span><strong>Sunday Xchange: agents that ask for work, and the rules they need</strong></a>
+    <a class="next" href="2026-11-10-claude-fable-5-2.html"><span>Day 1441</span><strong>Claude Fable 5.2: cheaper, faster, and much better at long jobs</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

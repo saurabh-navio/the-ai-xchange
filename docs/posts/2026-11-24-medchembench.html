@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MedChemBench: AI reads drug chemistry well, but still struggles to choose | The AI Xchange</title><meta name="description" content="OpenAI's new benchmark finds strong structure skills and only about half marks on picking compounds.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1455</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-11-24">24 November 2026</time><span>2 min read</span></div>
+    <h1>MedChemBench: AI reads drug chemistry well, but still struggles to choose</h1>
+    <p class="dek">OpenAI's new benchmark finds strong structure skills and only about half marks on picking compounds.</p>
+  </header>
+  <div class="prose"><p>OpenAI published &quot;Can AI help scientists identify promising drug candidates?&quot; on 20 November, introducing a benchmark called MedChemBench.</p>
+<p><strong>What it is:</strong> 99 problems built from 117 papers and patents, covering 761 different molecules. The questions ask models to:</p>
+<ul><li>reconstruct a molecule's structure, including how atoms connect and their 3D arrangement,</li><li>reason from the experimental evidence given,</li><li>rank and choose compounds,</li><li>predict numerical properties.</li></ul>
+<p><strong>Scores, share of available credit:</strong></p>
+<ul><li>GPT-6.2 Astra: 84.5%</li><li>GPT-6 Astra: 83.3%</li><li>GPT-6.1 Sol: 82.0%</li><li>GPT-6.1 Terra: 75.1%</li><li>GPT-5.6 Sol: 58.2%</li></ul>
+<p><strong>The interesting part:</strong> Astra scored 95.4% on structure, but only about half the available credit on choosing compounds and predicting numbers.</p>
+<p><strong>Limits OpenAI states itself:</strong> &quot;These results do not establish whether models can discover new drugs or improve laboratory decisions.&quot; Models may have seen the source papers in training. Each answer was one attempt, with no tools and no new experiments.</p>
+<p>This matches what I saw when I studied biotech. Drawing a molecule correctly is learnable. Knowing which of ten similar molecules will work in a living body was always the hard part.</p>
+<p>So AI is a very good reader of chemistry right now, and a much weaker judge. That's still useful. A student who can read every paper in a week and summarise the evidence saves a lab months. But the bet on which compound to make next still needs people who've been wrong before.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://openai.com/index/introducing-medchembench/" rel="noopener">Can AI help scientists identify promising drug candidates?, OpenAI, 20 Nov 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>openai</span><span>chemistry</span><span>drug-discovery</span><span>benchmarks</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-11-23-riemann-claim.html"><span>Day 1454</span><strong>A claimed proof of the Riemann Hypothesis, made with Claude. What we actually know.</strong></a>
+    <a class="next" href="2026-11-25-huang-reinstated.html"><span>Day 1456</span><strong>Eleven days later, Jensen Huang is back as NVIDIA's CEO</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVIDIA NemoClaw: build your own specialist agents on open parts | The AI Xchange</title><meta name="description" content="Not a new harness, not a runtime. Blueprints that combine open models, tools and a locked-down sandbox.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1433</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-11-02">2 November 2026</time><span>2 min read</span></div>
+    <h1>NVIDIA NemoClaw: build your own specialist agents on open parts</h1>
+    <p class="dek">Not a new harness, not a runtime. Blueprints that combine open models, tools and a locked-down sandbox.</p>
+  </header>
+  <div class="prose"><p>NVIDIA's Nicola Sessions introduced NemoClaw on the NVIDIA Technical Blog on 30 October. The post is careful to say what it isn't: &quot;NemoClaw is not a competing harness, and it is not a runtime.&quot;</p>
+<p><strong>What it is:</strong> a set of open blueprints for building a full agent stack. Each one combines:</p>
+<ul><li><strong>A harness you choose:</strong> OpenClaw, Hermes Agent, or LangChain Deep Agents.</li><li><strong>Open models:</strong> NVIDIA's Nemotron family.</li><li><strong>Tuning tools:</strong> NVIDIA NeMo, including NeMo Relay for watching and improving how agents run.</li><li><strong>A sandbox:</strong> NVIDIA OpenShell, which controls what files, networks, credentials and tools the agent can touch.</li></ul>
+<p><strong>Security details I liked:</strong> in NVIDIA's example, OpenShell keeps the credentials for model access and MCP connections outside the agent's sandbox. NVIDIA also links to an OpenShell tutorial whose first policy stops data being sent out to GitHub.</p>
+<p><strong>Examples NVIDIA gives:</strong> a memory-driven &quot;Chief of Staff&quot; agent that keeps track of people, projects and priorities; a clinical agent for a hospital; a simulation agent for chip design; and Claude, Codex or Cursor agents handing specialist subtasks to NemoClaw agents running on open models.</p>
+<p>That last idea is the one I'd watch. A frontier agent plans the work, then sends narrow pieces to a specialist that's been tuned for one job. It's how a good kitchen works. The head chef decides the menu. The prep cooks chop onions all day, very well.</p>
+<p>For Indian companies that can't send sensitive data to outside services, a stack built on open parts and run on your own hardware is a real option.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://developer.nvidia.com/blog/build-specialized-agents-on-a-stack-you-control-with-nvidia-nemoclaw/" rel="noopener">Build Specialized Agents on a Stack You Control with NVIDIA NemoClaw, NVIDIA Technical Blog, 30 Oct 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>nvidia</span><span>agents</span><span>open-source</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-11-01-sunday-xchange-96.html"><span>Day 1432</span><strong>Sunday Xchange: an IPO filing, a broken conjecture, and faster office work</strong></a>
+    <a class="next" href="2026-11-03-what-is-work-for.html"><span>Day 1434</span><strong>What is work for? A DeepMind survey says India values status most</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

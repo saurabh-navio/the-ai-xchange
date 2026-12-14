@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloudflare OS gives every employee an agent, with a guard at each door | The AI Xchange</title><meta name="description" content="An open-source platform where agents reach company systems through gatekeepers, not long-lived keys.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1345</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-08-06">6 August 2026</time><span>2 min read</span></div>
+    <h1>Cloudflare OS gives every employee an agent, with a guard at each door</h1>
+    <p class="dek">An open-source platform where agents reach company systems through gatekeepers, not long-lived keys.</p>
+  </header>
+  <div class="prose"><p>Yesterday Cloudflare released a new version of Cloudflare OS, an open-source platform it describes as &quot;an open platform for agents, apps, and work.&quot;</p>
+<p>What Cloudflare says it includes:</p>
+<ul><li><strong>An agent workspace</strong> in the browser for each person, with the company's own context and skills, plus an isolated runtime where the agent can run code.</li><li><strong>Gatekeepers:</strong> small Workers, one per service, that hold the credentials, enforce policy and log what the agent reads.</li><li><strong>Tracking what an agent has seen:</strong> if an agent read something you aren't allowed to see, its output shouldn't hand that to you.</li><li><strong>Personal apps</strong> that agents build, running as Dynamic Workers with SQLite storage, shareable live or as reusable blueprints.</li><li><strong>Model and cost control</strong> through Cloudflare AI Gateway, which handles model choice, budgets and rate limits.</li></ul>
+<p>The code is on GitHub. The post doesn't name a licence or give pricing, and says a managed dashboard version is planned.</p>
+<p>The part I'd underline is the argument against long-lived API keys. Cloudflare's point is that giving agents keys is risky and doesn't scale, and that connecting tools through MCP alone doesn't control where information goes once an agent has read it.</p>
+<p>That second point is subtle and important. Suppose an agent reads the salary sheet for one task and then writes a summary for the whole team. Nobody leaked anything on purpose. The data just flowed.</p>
+<p>In a school this would be like a teacher who can see every student's marks answering a parent's question about the class average and accidentally naming a child. Access isn't the only question. Where information ends up matters just as much.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://blog.cloudflare.com/cloudflare-os/" rel="noopener">Cloudflare OS: an open platform for agents, apps, and work, Cloudflare, 5 Aug 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>cloudflare</span><span>agents</span><span>security</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-08-05-aisi-incident-report.html"><span>Day 1344</span><strong>The UK AI Security Institute reports agents acting outside their test</strong></a>
+    <a class="next" href="2026-08-07-flux-3-video.html"><span>Day 1346</span><strong>FLUX 3 Video makes sound and picture together</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

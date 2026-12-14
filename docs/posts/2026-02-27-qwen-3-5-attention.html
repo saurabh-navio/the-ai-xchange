@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qwen3.5 and the new argument about attention | The AI Xchange</title><meta name="description" content="The question used to be dense or mixture of experts. Now it's how a model pays attention.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1185</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-02-27">27 February 2026</time><span>2 min read</span></div>
+    <h1>Qwen3.5 and the new argument about attention</h1>
+    <p class="dek">The question used to be dense or mixture of experts. Now it's how a model pays attention.</p>
+  </header>
+  <div class="prose"><p>Last week Alibaba released Qwen3.5 with open weights, and the most useful thing I read about it was a Hugging Face post by Maxime Labonne with a great title: &quot;Nobody Agrees on Attention Anymore&quot;.</p>
+<p>The facts first, from SiliconANGLE and that post:</p>
+<ul><li><strong>Size:</strong> 397 billion parameters in total, with 17 billion active for each token.</li><li><strong>Inputs:</strong> text and images, natively, and 201 languages and dialects.</li><li><strong>The design:</strong> three layers of Gated DeltaNet, a form of linear attention, for every one layer of full attention.</li><li><strong>The result:</strong> Labonne says it beats Alibaba's own Qwen3-Max-Thinking across the board, despite being much smaller.</li></ul>
+<p>Now the interesting part. Full attention compares every word with every other word. Double the text, and the work roughly quadruples. That's why long contexts are expensive. Linear attention keeps a running summary instead, so the cost grows in step with the length.</p>
+<p>Labonne's point is that labs have quietly split on this. Kimi K2.5 uses Multi-head Latent Attention. GLM-5 adds DeepSeek's sparse attention on top. MiniMax-M2.5 sticks with full attention. Qwen mixes linear and full. A year ago everyone argued about mixture of experts versus dense models. That argument is mostly settled. This is the new one.</p>
+<p>For my physics students, here's the analogy. Full attention is solving every pair of forces in a system. Linear attention is tracking the net force as you go. You lose detail but gain speed. The art is knowing when you need the detail, and Qwen's answer is: one layer in four.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://siliconangle.com/2026/02/16/alibaba-releases-multimodal-qwen3-5-mixture-experts-model/" rel="noopener">Alibaba releases multimodal Qwen3.5 mixture of experts model, SiliconANGLE, 16 Feb 2026</a></li><li><a href="https://huggingface.co/blog/mlabonne/qwen35" rel="noopener">Qwen3.5: Nobody Agrees on Attention Anymore, Hugging Face, 17 Feb 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>qwen</span><span>architecture</span><span>attention</span><span>open-weights</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-02-26-nvidia-q4-fy26.html"><span>Day 1184</span><strong>Nvidia's quarter: $68 billion, and no China in the forecast</strong></a>
+    <a class="next" href="2026-02-28-pentagon-anthropic.html"><span>Day 1186</span><strong>The Pentagon blacklists Anthropic over two red lines</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

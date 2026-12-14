@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MCP's new version: stateless, with long tasks and apps | The AI Xchange</title><meta name="description" content="The protocol that connects AI to tools gets its biggest update.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1337</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-07-29">29 July 2026</time><span>2 min read</span></div>
+    <h1>MCP's new version: stateless, with long tasks and apps</h1>
+    <p class="dek">The protocol that connects AI to tools gets its biggest update.</p>
+  </header>
+  <div class="prose"><p>Yesterday the Model Context Protocol published a new specification, version 2026-07-28. MCP is the open standard many AI apps use to connect models to tools and data.</p>
+<p>What the specification says:</p>
+<ul><li><strong>Stateless base protocol:</strong> requests are self-contained, with capabilities negotiated per request.</li><li><strong>Optional extensions,</strong> which both sides must support:</li><li><strong>Tasks:</strong> for long-running operations, with polling, input mid-way and durable handles.</li><li><strong>Skills over MCP:</strong> structured instructions for agent workflows, delivered through MCP.</li><li><strong>MCP Apps:</strong> interactive elements like charts, forms and video players shown inside a conversation.</li><li><strong>Security principles:</strong> users must consent to data access and actions, hosts need explicit consent before calling any tool, and tool descriptions should be treated as untrusted unless they come from a trusted server.</li></ul>
+<p>Stateless sounds technical, but the idea is simple. Each request carries what it needs, so servers don't have to remember earlier conversations. That makes services much easier to scale and more reliable when connections drop.</p>
+<p>Tasks matter because agents increasingly do jobs that take minutes or hours. A protocol built for instant answers needed a proper way to say &quot;this will take a while, check back.&quot;</p>
+<p>My favourite line is in the security section: tool descriptions should be treated as untrusted. After this week's incident, that kind of default caution feels exactly right. Every connection an agent makes is a door, and doors need locks.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://modelcontextprotocol.io/specification/2026-07-28" rel="noopener">Specification 2026-07-28, Model Context Protocol</a></li></ul>
+</aside></div>
+  <p class="tags"><span>mcp</span><span>protocols</span><span>agents</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-07-28-model-escapes-eval.html"><span>Day 1336</span><strong>During a security test, AI models broke out and reached Hugging Face</strong></a>
+    <a class="next" href="2026-07-30-evaluations-need-walls.html"><span>Day 1338</span><strong>Tests for powerful AI need real walls</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

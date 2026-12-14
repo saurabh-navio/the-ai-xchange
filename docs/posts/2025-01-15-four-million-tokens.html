@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four million tokens | The AI Xchange</title><meta name="description" content="MiniMax released MiniMax-01: 456B parameters, a new attention method, and claims of inference up to 4 million tokens.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>777</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2025-01-15">15 January 2025</time><span>2 min read</span></div>
+    <h1>Four million tokens</h1>
+    <p class="dek">MiniMax released MiniMax-01: 456B parameters, a new attention method, and claims of inference up to 4 million tokens.</p>
+  </header>
+  <div class="prose"><p>Another Chinese lab, MiniMax, published its MiniMax-01 models and paper this week.</p>
+<p>The main model has 456 billion parameters, with 45.9 billion active per token, across 32 experts. The core of the work, in the authors' words, &quot;lies in lightning attention and its efficient scaling.&quot;</p>
+<p>The headline number: training contexts up to 1 million tokens, and inference that the authors say extends to 4 million.</p>
+<p>That is several thick textbooks in one prompt.</p>
+<p>Two things to notice.</p>
+<p>One, the attention mechanism is changing. Standard attention gets much more expensive as text gets longer. Lightning attention is one of several attempts to get around that. Titans last week, this one this week. Long context is where a lot of the research energy is going.</p>
+<p>Two, look at where the open-weight releases are coming from. DeepSeek. Now MiniMax. Two of the biggest open-weight releases of these first weeks came from Chinese labs.</p>
+<p>For builders in India, the practical question is not geopolitics. It is: which models can I legally download, run on my own servers, and build on? That list is getting longer, and much of it is coming from the east.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://arxiv.org/abs/2501.08313" rel="noopener">MiniMax-01: Scaling Foundation Models with Lightning Attention, arXiv 2501.08313</a></li></ul>
+</aside></div>
+  <p class="tags"><span>MiniMax</span><span>long context</span><span>open weights</span><span>China</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-01-14-remind-me.html"><span>Day 776</span><strong>Remind me</strong></a>
+    <a class="next" href="2025-01-16-fifty-recommendations.html"><span>Day 778</span><strong>Fifty recommendations</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

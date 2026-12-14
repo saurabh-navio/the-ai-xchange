@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What is a mixture of experts? | The AI Xchange</title><meta name="description" content="Why a model with a trillion parameters can run like a much smaller one. A plain explainer.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="xchange">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>951</div>
+    <div class="post-meta"><a class="cat" data-c="xchange" href="../archive.html#xchange">Xchange</a><time datetime="2025-07-08">8 July 2025</time><span>2 min read</span></div>
+    <h1>What is a mixture of experts?</h1>
+    <p class="dek">Why a model with a trillion parameters can run like a much smaller one. A plain explainer.</p>
+  </header>
+  <div class="prose"><p>This is an opinion post, and an explainer.</p>
+<p>You'll see &quot;MoE&quot; or &quot;mixture of experts&quot; in almost every big model release now. Here's how I explain it to my students.</p>
+<p>Imagine a big coaching centre with many teachers. One is great at optics, another at organic chemistry, another at calculus. When a student walks in with a doubt, a receptionist reads the question and sends it to the two or three teachers best suited to it. The rest of the staff stay free.</p>
+<p>That's a mixture of experts.</p>
+<ul><li>The <strong>experts</strong> are separate parts of the model.</li><li>The <strong>router</strong> (the receptionist) decides, for each small piece of text, which few experts should handle it.</li><li>Only those experts do any work for that piece.</li></ul>
+<p>This is why you see two numbers in releases now: <strong>total parameters</strong> and <strong>active parameters</strong>. Total is the size of the whole staff. Active is how many are actually working on any one piece of text. A model can be very large in total but cost much less to run, because most of it is idle at any moment.</p>
+<p>The trade-offs:</p>
+<ul><li><strong>Good:</strong> more knowledge stored, at a lower running cost per answer.</li><li><strong>Not so good:</strong> you still need enough memory to hold the whole staff, even if most are idle. So big MoE models remain hard to run at home.</li><li><strong>Tricky:</strong> training the router well is hard. A bad receptionist sends questions to the wrong teacher.</li></ul>
+<p>Next time you read &quot;1 trillion total, 32 billion active&quot;, you'll know what it means: a huge staff, a small team on each question.</p></div>
+  <p class="tags"><span>opinion</span><span>explainer</span><span>basics</span><span>MoE</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-07-07-who-trains-the-juniors.html"><span>Day 950</span><strong>Who trains the juniors?</strong></a>
+    <a class="next" href="2025-07-09-nvidia-four-trillion.html"><span>Day 952</span><strong>Nvidia, the first $4 trillion company</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

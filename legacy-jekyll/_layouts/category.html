@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{% assign c = site.categories_list | where: "name", page.category | first %}
+<section class="page">
+  <h1>{{ c.name }}</h1>
+  <p class="lede">{{ c.blurb }}</p>
+  <div class="list">{% for post in site.categories[c.name] %}{% include card.html post=post %}{% endfor %}</div>
+</section>

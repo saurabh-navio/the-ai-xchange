@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Running a 753-billion-parameter open model on two desk-side machines | The AI Xchange</title><meta name="description" content="NVIDIA serves GLM-5.3 across two DGX Stations with vLLM. No cloud, no per-token bill.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1445</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-11-14">14 November 2026</time><span>2 min read</span></div>
+    <h1>Running a 753-billion-parameter open model on two desk-side machines</h1>
+    <p class="dek">NVIDIA serves GLM-5.3 across two DGX Stations with vLLM. No cloud, no per-token bill.</p>
+  </header>
+  <div class="prose"><p>As this blog covered in August, Z.ai released GLM-5.3 as open weights. It's a 753-billion-parameter model. NVIDIA's Fatima Fall showed yesterday how to run it on two DGX Station machines that sit beside a desk.</p>
+<p><strong>The setup:</strong></p>
+<ul><li><strong>Model:</strong> GLM-5.3, 753 billion parameters in total, 40 billion active for each token.</li><li><strong>Format:</strong> an NVFP4 version of about 464 GB.</li><li><strong>Hardware:</strong> two DGX Stations, each with a GB300 chip and 252 GB of GPU memory, splitting the model between them.</li><li><strong>Software:</strong> vLLM, the popular open-source serving engine.</li></ul>
+<p><strong>The speed:</strong></p>
+<ul><li>About 107.4 tokens per second for a single user.</li><li>A peak of 607.8 tokens per second in total with 16 users at once.</li></ul>
+<p><strong>Why do this?</strong> The post's argument is that local hosting lets you keep sensitive data in your own building and pay no per-token costs.</p>
+<p>Think about who in India might want this. A hospital group with patient records. A law firm. A bank's internal tools team. A university lab that runs experiments all night. For them, a frontier-class open model that never leaves the building can be worth more than a faster model in someone else's data centre.</p>
+<p>The lesson I take: &quot;open model&quot; and &quot;runs locally&quot; are getting closer together. Not on a laptop yet, at this size. But on two boxes under a desk, yes.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/" rel="noopener">When One GPU Isn't Enough: Serving GLM-5.3 Across Two NVIDIA DGX Stations with vLLM, NVIDIA Technical Blog, 13 Nov 2026</a></li><li><a href="https://huggingface.co/zai-org/GLM-5.3" rel="noopener">GLM-5.3, Z.ai on Hugging Face</a></li></ul>
+</aside></div>
+  <p class="tags"><span>nvidia</span><span>open-models</span><span>glm</span><span>local-ai</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-11-13-nvidia-ceo-transition.html"><span>Day 1444</span><strong>Jensen Huang steps down as NVIDIA's CEO, effective immediately</strong></a>
+    <a class="next" href="2026-11-15-sunday-xchange-98.html"><span>Day 1446</span><strong>Sunday Xchange: a new Claude, an IPO price range, and a shock at NVIDIA</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

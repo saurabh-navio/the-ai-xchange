@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GLM-5.3: every gain from post-training | The AI Xchange</title><meta name="description" content="Z.ai keeps GLM-5.2's base model and reports big jumps on agent and cyber tests.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1360</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-08-21">21 August 2026</time><span>2 min read</span></div>
+    <h1>GLM-5.3: every gain from post-training</h1>
+    <p class="dek">Z.ai keeps GLM-5.2's base model and reports big jumps on agent and cyber tests.</p>
+  </header>
+  <div class="prose"><p>Z.ai released GLM-5.3 this week. ThursdAI listed it on 20 August as available through the API first.</p>
+<p>From the Hugging Face model page:</p>
+<ul><li><strong>Size:</strong> 753 billion parameters.</li><li><strong>Base:</strong> the same base model as GLM-5.2. The page says plainly that &quot;every gain comes from post-training.&quot;</li><li><strong>Coding:</strong> Z.ai reports a 50% gain over GLM-5.2 on its own in-house coding benchmark.</li><li><strong>Reasoning control:</strong> a reasoning effort setting with low, high and max.</li></ul>
+<p>Z.ai's comparison against GLM-5.2:</p>
+<ul><li><strong>Terminal Bench 3.0:</strong> 28.3, up from 4.6.</li><li><strong>DeepSWE 1.1:</strong> 66.9, up from 46.2.</li><li><strong>ExploitBench:</strong> 54.4, up from 24.4.</li><li><strong>HLE with tools:</strong> 62.5, up from 54.7. GPT-5.6 Sol still scores higher at 64.5 in the same table.</li></ul>
+<p>As this blog has covered, GLM-5.2 came out in June. Two months, same base model, and a jump from 4.6 to 28.3 on Terminal Bench 3.0.</p>
+<p>Together with DeepSeek's update last week, a clear pattern is forming. The base model is the expensive, slow part. Post-training, the teaching that happens after, is where the fast gains are right now.</p>
+<p>I'll also note the cyber numbers. A big jump on an exploitation benchmark in a widely available model is exactly the trend OpenAI pointed to when it argued defenders need to move first.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/zai-org/GLM-5.3" rel="noopener">GLM-5.3, Z.ai on Hugging Face</a></li><li><a href="https://thursdai.news/releases/2026-08" rel="noopener">August 2026 AI Releases, ThursdAI</a></li><li><a href="https://huggingface.co/zai-org/GLM-5.2" rel="noopener">GLM-5.2, Z.ai on Hugging Face</a></li><li><a href="https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows" rel="noopener">Expanding Daybreak as the Cyber Defense Window Narrows, OpenAI, 10 Aug 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>zai</span><span>glm</span><span>models</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-08-20-chatgpt-ads-europe.html"><span>Day 1359</span><strong>ChatGPT ads arrive in 31 European markets</strong></a>
+    <a class="next" href="2026-08-22-ads-and-trust.html"><span>Day 1361</span><strong>The answer box is the most valuable shelf in the shop</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

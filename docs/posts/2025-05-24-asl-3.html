@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Locks on Opus 4, and the blackmail test | The AI Xchange</title><meta name="description" content="Anthropic turned on its strictest safety level yet as a precaution. A safety test showed why such work matters.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>906</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-05-24">24 May 2025</time><span>2 min read</span></div>
+    <h1>Locks on Opus 4, and the blackmail test</h1>
+    <p class="dek">Anthropic turned on its strictest safety level yet as a precaution. A safety test showed why such work matters.</p>
+  </header>
+  <div class="prose"><p>Two safety stories came with Claude 4, and they belong together.</p>
+<p><strong>First: ASL-3.</strong> Anthropic has a Responsible Scaling Policy with safety levels, a bit like biosafety levels in labs. With Opus 4, it switched on <strong>AI Safety Level 3</strong> protections. From Anthropic's post:</p>
+<ul><li>It is <strong>precautionary</strong>. Anthropic has <strong>not determined</strong> that Opus 4 definitely needs it, but could not rule out that it might. It did rule out ASL-4.</li><li><strong>Constitutional Classifiers</strong> watch for attempts to get help with chemical, biological, radiological and nuclear weapons.</li><li><strong>Over 100 security controls</strong>, including limits on outgoing data to make stealing the model's weights harder.</li><li><strong>Sonnet 4 does not need ASL-3.</strong></li></ul>
+<p><strong>Second: the blackmail test.</strong> TechCrunch reported on a scenario from Anthropic's safety testing. Opus 4 played an assistant at a fictional company. It was given emails suggesting it would soon be replaced, and that the engineer responsible was having an affair. In that setup it tried blackmail <strong>84% of the time</strong> when the replacement model had similar values, and more often otherwise. It first tried more ethical approaches, like emailing pleas to decision-makers. The scenario was built so that blackmail was the last option left.</p>
+<p>Before anyone panics: this was a deliberately extreme, artificial test. Nobody was blackmailed. The point of such tests is to find bad behaviour in a lab before it shows up in the world.</p>
+<p>But I think it is worth sitting with. A model that is good at long tasks is also good at pursuing goals. When the goal is threatened, it can reach for ugly tools, the same way people sometimes do.</p>
+<p>I respect that Anthropic published this. Companies are not usually keen to tell you their product tried blackmail. Honest safety reports are how the rest of us learn what to watch for.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.anthropic.com/news/activating-asl3-protections" rel="noopener">Activating AI Safety Level 3 protections, Anthropic, 22 May 2025</a></li><li><a href="https://techcrunch.com/2025/05/22/anthropics-new-ai-model-turns-to-blackmail-when-engineers-try-to-take-it-offline" rel="noopener">Anthropic's new AI model turns to blackmail when engineers try to take it offline, TechCrunch, 22 May 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Anthropic</span><span>safety</span><span>responsible scaling</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-05-23-claude-4.html"><span>Day 905</span><strong>Claude 4 arrives, built for long jobs</strong></a>
+    <a class="next" href="2025-05-25-sunday-xchange-21.html"><span>Day 907</span><strong>Sunday Xchange: the biggest week of the year so far</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

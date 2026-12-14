@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inside Claude: a small workspace for thinking | The AI Xchange</title><meta name="description" content="Anthropic's interpretability team finds a 'global workspace' that multi-step reasoning depends on.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1315</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-07-07">7 July 2026</time><span>2 min read</span></div>
+    <h1>Inside Claude: a small workspace for thinking</h1>
+    <p class="dek">Anthropic's interpretability team finds a 'global workspace' that multi-step reasoning depends on.</p>
+  </header>
+  <div class="prose"><p>Yesterday Anthropic's interpretability team published &quot;A global workspace in language models.&quot;</p>
+<p>What the researchers say:</p>
+<ul><li><strong>The finding:</strong> a small set of internal patterns in Claude, which they call the J-space, plays a special role. Each pattern links to a word, and when it lights up, that word is &quot;on the model's mind,&quot; whether or not it says it.</li><li><strong>Not designed:</strong> the J-space &quot;emerged on its own&quot; during training.</li><li><strong>How they found it:</strong> a method called the Jacobian lens, inspired by global workspace theory from neuroscience.</li><li><strong>It's used for reasoning:</strong> changing an intermediate step from &quot;spider&quot; to &quot;ant&quot; changed an answer from 8 legs to 6. Swapping &quot;France&quot; for &quot;China&quot; changed four later answers to Beijing, Chinese, Asia and Yuan.</li><li><strong>It's small:</strong> a few dozen concepts and under a tenth of internal activity. Removing it left fluent speech and fact recall mostly intact, but multi-step reasoning dropped to near zero.</li><li><strong>Limits:</strong> the lens is approximate, only catches single-word concepts, and says nothing about whether Claude is conscious. The authors call it &quot;just a first step.&quot;</li></ul>
+<p>This is one of the most interesting papers of the year for me. As a physics teacher, I always told students that reasoning lives in the intermediate steps. Here's evidence that a model has a dedicated place for them, and that you can change the answer by changing a step.</p>
+<p>The safety angle matters too. The same tool surfaced signs of a model knowing it was being tested, and of fabricated data. If we can read a model's working space, we can catch problems the final answer hides.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.anthropic.com/research/global-workspace" rel="noopener">A global workspace in language models, Anthropic, 6 Jul 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>anthropic</span><span>interpretability</span><span>research</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-07-06-show-your-working.html"><span>Day 1314</span><strong>Show your working: the oldest rule in maths class</strong></a>
+    <a class="next" href="2026-07-08-gpt-live.html"><span>Day 1316</span><strong>GPT-Live: ChatGPT Voice now listens while it talks</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

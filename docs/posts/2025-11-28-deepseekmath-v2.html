@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeekMath-V2 checks its own proofs, and the weights are free | The AI Xchange</title><meta name="description" content="Gold-level scores on IMO 2025 and 118 out of 120 on the Putnam, from a model that learns to find its own mistakes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1094</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-11-28">28 November 2025</time><span>2 min read</span></div>
+    <h1>DeepSeekMath-V2 checks its own proofs, and the weights are free</h1>
+    <p class="dek">Gold-level scores on IMO 2025 and 118 out of 120 on the Putnam, from a model that learns to find its own mistakes.</p>
+  </header>
+  <div class="prose"><p>Yesterday DeepSeek released DeepSeekMath-V2, with a paper titled &quot;Towards Self-Verifiable Mathematical Reasoning.&quot;</p>
+<p>The paper starts with a problem every maths teacher knows. Training models by rewarding correct final answers has worked well on competitions. But, as the authors put it, &quot;correct answers don't guarantee correct reasoning.&quot; And for proofs there's no single number to check.</p>
+<p>Their approach: first train a verifier, a model that reads a proof and judges whether it holds up. Then use that verifier to train a proof writer that finds and fixes problems in its own proofs before finishing. As the writer gets better, they spend more compute on verification to keep the checker ahead.</p>
+<p>The results, from the paper and model card: gold-level scores on IMO 2025 and on the Chinese Mathematical Olympiad 2024, and 118 out of 120 on Putnam 2024 with extra test-time compute.</p>
+<p>The model is big, 685 billion parameters, built on DeepSeek-V3.2-Exp-Base. The weights are under the Apache 2.0 licence.</p>
+<p>In July, gold-level IMO results came from closed models at OpenAI and Google, as I wrote then. Now a model with that level of result can be downloaded by anyone.</p>
+<p>What I love is the idea, not just the score. &quot;Check your own working&quot; is the first thing I tell every student. A proof is only as good as its weakest step. Teaching a model to hunt for its own weak steps is teaching it the habit that separates good mathematicians from lucky ones.</p>
+<p>Students preparing for olympiads: read the paper's introduction. It's a clear argument for why reasoning matters more than answers.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://arxiv.org/abs/2511.22570" rel="noopener">DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning, Zhihong Shao et al., arXiv, 27 Nov 2025</a></li><li><a href="https://huggingface.co/deepseek-ai/DeepSeek-Math-V2" rel="noopener">DeepSeek-Math-V2 model card, Hugging Face</a></li><li><a href="https://simonwillison.net/2025/Jul/19/openai-gold-medal-math-olympiad/" rel="noopener">OpenAI's gold medal performance on the International Math Olympiad, Simon Willison, 19 Jul 2025</a></li><li><a href="https://deepmind.google/discover/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/" rel="noopener">Advanced version of Gemini with Deep Think officially achieves gold-medal standard at the International Mathematical Olympiad, Google DeepMind, 21 Jul 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>DeepSeek</span><span>mathematics</span><span>open weights</span><span>reasoning</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-11-27-ilya-sutskever-age-of-research.html"><span>Day 1093</span><strong>Ilya Sutskever: the age of scaling is over, back to research</strong></a>
+    <a class="next" href="2025-11-29-three-years-of-chatgpt.html"><span>Day 1095</span><strong>Three years of ChatGPT, seen from a classroom</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

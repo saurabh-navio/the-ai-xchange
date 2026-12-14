@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open source week | The AI Xchange</title><meta name="description" content="DeepSeek is releasing one piece of its internal infrastructure each day this week. Alibaba also open-sourced its Wan 2.1 video models.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>819</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2025-02-26">26 February 2025</time><span>2 min read</span></div>
+    <h1>Open source week</h1>
+    <p class="dek">DeepSeek is releasing one piece of its internal infrastructure each day this week. Alibaba also open-sourced its Wan 2.1 video models.</p>
+  </header>
+  <div class="prose"><p>Last Friday DeepSeek announced it would open-source five code repositories, one a day, starting this week. Three are out:</p>
+<ul><li><strong>FlashMLA (Monday):</strong> a decoding kernel for NVIDIA's Hopper GPUs. In simple terms, faster code for the step where a model generates text.</li><li><strong>DeepEP (Tuesday):</strong> a communication library for mixture-of-experts models, the kind that only switch on part of the model for each word.</li><li><strong>DeepGEMM (today):</strong> a library for fast FP8 matrix multiplication, which DeepSeek says it uses in V3 and R1. It claims over 1,350 FP8 TFLOPS on Hopper GPUs.</li></ul>
+<p>This is not a new model. It is the plumbing behind their models. And that is the point. Remember Open-R1, rebuilding R1 because its training code was missing? DeepSeek is now releasing some of how it actually runs things.</p>
+<p>Also today, Alibaba Cloud open-sourced Wan 2.1, a set of video generation models in 14B and 1.3B sizes, for text-to-video and image-to-video. Alibaba says the small one can make a 5-second 480p clip on a normal laptop in about four minutes.</p>
+<p>My view: when companies give away their infrastructure, it is a bet that the community will build on it, and that their name will become the standard. It is generous and strategic at the same time.</p>
+<p>For engineering students: these repositories are a real education in how to make models fast. You will not find this in a textbook yet.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.gigazine.net/gsc_news/en/20250226-deepseek-open-source" rel="noopener">DeepSeek open-sources its technology one after another, GIGAZINE, 26 Feb 2025</a></li><li><a href="https://www.alibabagroup.com/document-1831486012178563072" rel="noopener">Alibaba Cloud open sources its AI models for video generation, Alibaba Group</a></li></ul>
+</aside></div>
+  <p class="tags"><span>DeepSeek</span><span>open source</span><span>Alibaba</span><span>Wan</span><span>video</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-02-25-think-as-long-as-you-want.html"><span>Day 818</span><strong>Think as long as you want</strong></a>
+    <a class="next" href="2025-02-27-alexa-grows-up.html"><span>Day 820</span><strong>Alexa grows up</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

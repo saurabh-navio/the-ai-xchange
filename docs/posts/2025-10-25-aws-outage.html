@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How one empty DNS record broke a corner of the cloud | The AI Xchange</title><meta name="description" content="Amazon explained Monday's AWS outage. It started with two automated systems stepping on each other's toes.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="business">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1060</div>
+    <div class="post-meta"><a class="cat" data-c="business" href="../archive.html#business">Business</a><time datetime="2025-10-25">25 October 2025</time><span>2 min read</span></div>
+    <h1>How one empty DNS record broke a corner of the cloud</h1>
+    <p class="dek">Amazon explained Monday's AWS outage. It started with two automated systems stepping on each other's toes.</p>
+  </header>
+  <div class="prose"><p>On Monday, Amazon Web Services had a long outage in its Northern Virginia region, known as US-EAST-1. Amazon has now published its explanation.</p>
+<p>From AWS's summary:</p>
+<ul><li>The trouble ran from <strong>11:48 PM on 19 October to 2:20 PM on 20 October</strong>, US Pacific time.</li><li>It started with a <strong>race condition</strong> in the system that manages DNS for <strong>DynamoDB</strong>, Amazon's database service.</li><li>Two automated workers interacted badly. One was delayed and applied an old plan after a newer one. A clean-up process then deleted that old plan, which <strong>removed all the IP addresses</strong> for DynamoDB's main address in the region.</li><li>With DynamoDB unreachable, other services that depend on it failed too, including launching new <strong>EC2</strong> servers and some <strong>load balancers</strong>.</li><li>AWS has <strong>turned off that automation worldwide</strong> until it fixes the bug and adds safeguards.</li></ul>
+<p>Let me translate. DNS is the internet's phone book. It turns a name like a website address into a number computers can connect to. For a few hours, the phone book entry for one of Amazon's core services was blank. Everything that needed to call it couldn't.</p>
+<p>A race condition is when two processes run at the same time and the result depends on which one finishes first. Usually they finish in the right order. Once in a long while, they don't.</p>
+<p>The lesson for anyone building with AI: so much of it runs on a few giant clouds. When one breaks, a lot breaks together. If your business depends on one region of one cloud, it's worth asking what you'd do on a day like Monday.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://aws.amazon.com/message/101925/" rel="noopener">Summary of the Amazon DynamoDB Service Disruption in the Northern Virginia (US-EAST-1) Region, AWS, Oct 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>AWS</span><span>cloud</span><span>outages</span><span>infrastructure</span><span>DNS</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-10-24-anthropic-google-tpus.html"><span>Day 1059</span><strong>Anthropic signs up for up to a million Google TPUs</strong></a>
+    <a class="next" href="2025-10-26-sunday-xchange-43.html"><span>Day 1061</span><strong>Sunday Xchange: browsers, echoes and outages</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

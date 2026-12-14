@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek V4.1 Flash sees images and adds a separate memory | The AI Xchange</title><meta name="description" content="A 552B backbone, 196B of conditional memory, and only 8B to 16B parameters active per token.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1384</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-09-14">14 September 2026</time><span>2 min read</span></div>
+    <h1>DeepSeek V4.1 Flash sees images and adds a separate memory</h1>
+    <p class="dek">A 552B backbone, 196B of conditional memory, and only 8B to 16B parameters active per token.</p>
+  </header>
+  <div class="prose"><p>DeepSeek released V4.1 Flash last week. ThursdAI covered it on 10 September.</p>
+<p>From the Hugging Face page:</p>
+<ul><li><strong>Size:</strong> a 552B backbone plus 196B of what DeepSeek calls Engram conditional memory, 763B in all.</li><li><strong>Active:</strong> 8B parameters per token while reading the prompt and 16B while writing, with 6 of 384 experts chosen per token.</li><li><strong>Multimodal:</strong> it reads images and text natively and writes text.</li><li><strong>Context:</strong> up to one million tokens.</li><li><strong>Licence:</strong> MIT.</li><li><strong>DeepSeek's numbers:</strong> GPQA Diamond 90.9, Terminal-Bench 2.1 at 90.6, DeepSWE 74.2 and HLE with tools 63.9.</li></ul>
+<p>As this blog has covered, DeepSeek's V4 Pro 0813 jumped on agent tests last month. This Flash model posts even higher DeepSWE and Terminal-Bench numbers than that one while activating far fewer parameters per token.</p>
+<p>The separate memory is the idea to watch. Two weeks ago Qwen's Flash-Next preview added n-gram embeddings. Now DeepSeek adds a conditional memory. Both point the same way: store common knowledge in a cheap lookup and save the expensive thinking parts of the model for reasoning.</p>
+<p>Humans do this too. A good student doesn't derive the value of g every time. They remember it and spend their effort on the problem.</p>
+<p>An MIT-licensed model that sees images, reads a million tokens and runs with 8B to 16B active parameters is very attractive for Indian startups building document tools. The hardware to hold all 763B parameters is still the catch.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash" rel="noopener">DeepSeek-V4.1-Flash, DeepSeek on Hugging Face</a></li><li><a href="https://thursdai.news/releases/2026-09" rel="noopener">September 2026 AI Releases, ThursdAI</a></li><li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813" rel="noopener">DeepSeek-V4-Pro-0813, DeepSeek on Hugging Face</a></li><li><a href="https://huggingface.co/Qwen/Qwen3.8-Flash-Next" rel="noopener">Qwen3.8-Flash-Next, Qwen on Hugging Face</a></li></ul>
+</aside></div>
+  <p class="tags"><span>deepseek</span><span>open-weights</span><span>multimodal</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-09-13-sunday-xchange-89.html"><span>Day 1383</span><strong>Sunday Xchange: a Millennium Prize claim and an AI research intern</strong></a>
+    <a class="next" href="2026-09-15-tencent-hy4.html"><span>Day 1385</span><strong>Tencent's Hy4 preview: a 770B open model under Apache 2.0</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

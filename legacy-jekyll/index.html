@@ -1,0 +1,32 @@
+---
+layout: default
+---
+<section class="home">
+  <div class="intro">
+    <span class="avatar big" aria-hidden="true">S</span>
+    <h1>Hey, I'm Saurabh.<br>I write one short note on AI, every day.</h1>
+    <p>I teach physics and maths in Bangalore and build food and software businesses. Since 2025 I have been moving into AI research. This is where I think out loud: what shipped, what it means, and what a student, a teacher or a small shop should do about it.</p>
+    <div class="follow">
+      <p>New post every morning. Follow along in any feed reader.</p>
+      <a class="btn" href="{{ '/feed.xml' | relative_url }}">Subscribe by RSS</a>
+    </div>
+  </div>
+  <div class="stories">
+    {% assign featured = site.posts | where: "featured", true %}
+    {% if featured.size > 0 %}
+    <div class="block-head"><h2>Featured</h2><a class="pill" href="{{ '/archive/' | relative_url }}">Archive</a></div>
+    <div class="list">{% for post in featured limit:4 %}{% include card.html post=post %}{% endfor %}</div>
+    {% endif %}
+    <div class="block-head"><h2>Latest</h2></div>
+    <div class="list">{% for post in site.posts limit:8 %}{% include card.html post=post %}{% endfor %}</div>
+    <a class="more" href="{{ '/archive/' | relative_url }}">See every post, month by month</a>
+  </div>
+</section>
+<section class="cats">
+  <h2>Categories</h2>
+  <div class="cat-grid">
+  {% for c in site.categories_list %}{% assign n = site.categories[c.name] | size %}
+    <a href="{{ '/category/' | append: c.slug | append: '/' | relative_url }}"><h3>{{ c.name }}</h3><p>{{ c.blurb }}</p><span class="meta">{{ n }} posts</span></a>
+  {% endfor %}
+  </div>
+</section>

@@ -1,0 +1,14 @@
+---
+layout: default
+title: Categories
+permalink: /categories/
+---
+<section class="page">
+  <h1>Categories</h1>
+  <p class="lede">Six shelves. Every post sits on one.</p>
+  <div class="cat-grid">
+  {% for c in site.categories_list %}{% assign n = site.categories[c.name] | size %}
+    <a href="{{ '/category/' | append: c.slug | append: '/' | relative_url }}"><h3>{{ c.name }}</h3><p>{{ c.blurb }}</p><span class="meta">{{ n }} posts</span></a>
+  {% endfor %}
+  </div>
+</section>

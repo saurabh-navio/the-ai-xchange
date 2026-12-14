@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemma 4 12B drops the encoders | The AI Xchange</title><meta name="description" content="One model reads text, images and audio directly, and fits a consumer GPU.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1283</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-06-05">5 June 2026</time><span>2 min read</span></div>
+    <h1>Gemma 4 12B drops the encoders</h1>
+    <p class="dek">One model reads text, images and audio directly, and fits a consumer GPU.</p>
+  </header>
+  <div class="prose"><p>This week Google DeepMind released Gemma 4 12B, a new member of the Gemma 4 family that arrived in April.</p>
+<p>What the Hugging Face page says:</p>
+<ul><li><strong>Encoder-free:</strong> most multimodal models use separate encoders to turn images and audio into something the language model understands. Gemma 4 12B &quot;eliminates these encoders entirely,&quot; feeding raw image patches and audio straight into one decoder through light linear layers.</li><li><strong>Inputs:</strong> text, images, audio (up to 30 seconds) and video as frames (up to 60 seconds). Output is text.</li><li><strong>Context:</strong> up to 256,000 tokens.</li><li><strong>Licence:</strong> Apache 2.0.</li><li><strong>Languages:</strong> support for more than 35 languages out of the box, pre-trained on more than 140.</li><li><strong>Scores Google reports:</strong> 77.2% on MMLU Pro and 78.8% on GPQA Diamond, compared with 85.2% and 84.3% for the larger 31B model.</li></ul>
+<p>Why does dropping encoders matter? Simplicity. One model, one set of weights, one way in for every kind of input. That's easier to run, easier to fine-tune and easier to understand.</p>
+<p>The size matters too. Around 12 billion parameters is a model a student with a good gaming GPU can run at home. Combined with the open licence, it's a serious multimodal model you can actually own.</p>
+<p>I'd like to try it as a lab assistant: show it a photo of a student's circuit and a recording of their question, and ask what went wrong. That used to need two or three different tools glued together.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/google/gemma-4-12b-it" rel="noopener">gemma-4-12B-it, Google on Hugging Face</a></li><li><a href="https://thursdai.news/releases/2026-06" rel="noopener">June 2026 AI Releases, ThursdAI</a></li><li><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/" rel="noopener">Gemma 4: Byte for byte, the most capable open models, Google, 2 Apr 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>google</span><span>gemma</span><span>open-weights</span><span>multimodal</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-06-04-nemotron-3-ultra.html"><span>Day 1282</span><strong>Nemotron 3 Ultra: NVIDIA's biggest open model, built for long-running agents</strong></a>
+    <a class="next" href="2026-06-06-small-models-as-routers.html"><span>Day 1284</span><strong>The small model that decides which big model to call</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

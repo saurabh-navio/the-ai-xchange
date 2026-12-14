@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One file doubled in size and a big chunk of the web went down | The AI Xchange</title><meta name="description" content="Cloudflare's worst outage since 2019 wasn't an attack. It was a permissions change and a hard limit.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="business">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1084</div>
+    <div class="post-meta"><a class="cat" data-c="business" href="../archive.html#business">Business</a><time datetime="2025-11-18">18 November 2025</time><span>2 min read</span></div>
+    <h1>One file doubled in size and a big chunk of the web went down</h1>
+    <p class="dek">Cloudflare's worst outage since 2019 wasn't an attack. It was a permissions change and a hard limit.</p>
+  </header>
+  <div class="prose"><p>For several hours today, many websites behind Cloudflare showed error pages instead of content. By evening, CEO Matthew Prince had published a detailed explanation. It's worth reading because it's honest and very clear.</p>
+<p>Here's the chain of events, in Cloudflare's own account:</p>
+<ul><li>At 11:05 UTC, a change to database permissions went out.</li><li>That change made a query return duplicate rows. The query builds a &quot;feature file&quot; used by Cloudflare's Bot Management system.</li><li>The file roughly doubled in size.</li><li>The software that routes traffic had a fixed limit of 200 features. Normally about 60 were used. The bigger file went over the limit, and the software crashed with errors.</li><li>At first the team &quot;initially wrongly suspected&quot; a huge DDoS attack. It wasn't an attack at all.</li><li>Core traffic was mostly flowing again by 14:30 UTC, after an older version of the file was put back. Everything was normal by 17:06 UTC.</li></ul>
+<p>Prince wrote: &quot;Today was Cloudflare's worst outage since 2019.&quot; And: &quot;On behalf of the entire team at Cloudflare, I would like to apologize for the pain we caused the Internet today.&quot;</p>
+<p>A month ago it was one empty DNS record at AWS. Today it's one oversized file at Cloudflare. The lesson is the same: the biggest systems fail through small, ordinary mistakes in places nobody was watching.</p>
+<p>Cloudflare's fixes include treating internal config files with the same suspicion as user input. I love that rule. In a classroom, it's &quot;check your own working as carefully as you'd check a classmate's.&quot; Most errors I mark are in the steps students were sure about.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://blog.cloudflare.com/18-november-2025-outage/" rel="noopener">Cloudflare outage on November 18, 2025, Cloudflare, 18 Nov 2025</a></li><li><a href="https://aws.amazon.com/message/101925/" rel="noopener">Summary of the Amazon DynamoDB Service Disruption in the Northern Virginia (US-EAST-1) Region, AWS, Oct 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Cloudflare</span><span>outages</span><span>infrastructure</span><span>reliability</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-11-17-bezos-project-prometheus.html"><span>Day 1083</span><strong>Jeff Bezos becomes a CEO again, for an AI startup</strong></a>
+    <a class="next" href="2025-11-19-gemini-3.html"><span>Day 1085</span><strong>Gemini 3 arrives, and Google ships its own coding tool</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

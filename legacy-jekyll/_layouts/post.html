@@ -1,0 +1,29 @@
+---
+layout: default
+---
+{% assign cat = page.categories | first %}{% assign catinfo = site.categories_list | where: "name", cat | first %}
+{% assign words = content | number_of_words %}{% assign mins = words | divided_by: 200 | plus: 1 %}
+<article class="post">
+  <aside class="post-side">
+    <div class="cover">
+      <span class="cover-day">{% include era.html date=page.date %}</span>
+      <span class="cover-date">{{ page.date | date: "%-d %B %Y" }}</span>
+      <a class="cover-cat" href="{{ '/category/' | append: catinfo.slug | append: '/' | relative_url }}">{{ cat }}</a>
+    </div>
+    <div class="author">
+      <span class="avatar" aria-hidden="true">S</span>
+      <span><b>Saurabh</b><br>Teacher, founder, AI learner in Bangalore</span>
+    </div>
+  </aside>
+  <div class="post-main">
+    <h1>{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="lede">{{ page.subtitle }}</p>{% endif %}
+    <p class="meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time> <i>/</i> <a href="{{ '/category/' | append: catinfo.slug | append: '/' | relative_url }}">{{ cat }}</a> <i>/</i> {{ mins }} min read</p>
+    <div class="prose">{{ content }}</div>
+    {% if page.tags.size > 0 %}<p class="tags">{% for t in page.tags %}<span>{{ t }}</span>{% endfor %}</p>{% endif %}
+    <nav class="pager">
+      {% if page.previous %}<a href="{{ page.previous.url | relative_url }}"><small>Day before</small>{{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+      {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><small>Next day</small>{{ page.next.title }}</a>{% endif %}
+    </nav>
+  </div>
+</article>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memory at test time | The AI Xchange</title><meta name="description" content="A new paper, Titans, adds a long-term memory module that keeps learning while the model is being used.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>773</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-01-11">11 January 2025</time><span>2 min read</span></div>
+    <h1>Memory at test time</h1>
+    <p class="dek">A new paper, Titans, adds a long-term memory module that keeps learning while the model is being used.</p>
+  </header>
+  <div class="prose"><p>A paper called &quot;Titans: Learning to Memorize at Test Time&quot; came out on arXiv on the last day of 2024, by Ali Behrouz, Peilin Zhong and Vahab Mirrokni.</p>
+<p>Here is the idea in plain words.</p>
+<p>A transformer's attention is like short-term memory. It is very precise, but it only covers what is in the current window. Push too much in and it gets slow and expensive.</p>
+<p>Titans adds a second kind of memory: a small neural network whose job is to remember the past. It keeps updating while the model is in use, not only during training. The authors frame attention as short-term memory and this new module as long-term memory.</p>
+<p>They report that Titans can scale past a 2 million token context and do better than baselines at &quot;needle in a haystack&quot; tests, where the model must find one fact buried in a huge document.</p>
+<p>Why I find this beautiful: it is how good students actually study. You do not hold the whole textbook in your head while solving a question. You hold the question in focus, and you pull from what you have learned over months.</p>
+<p>Today's chatbots mostly forget you the moment the window closes. A model that learns as it reads is a different kind of tool. One that might remember the mistakes your class made last term.</p>
+<p>This is research, not a product. But watch for the word &quot;memory&quot; this year.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://arxiv.org/abs/2501.00663" rel="noopener">Titans: Learning to Memorize at Test Time, arXiv 2501.00663</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Titans</span><span>memory</span><span>long context</span><span>Google Research</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-01-10-one-link-per-claim.html"><span>Day 772</span><strong>One link per claim</strong></a>
+    <a class="next" href="2025-01-12-sunday-xchange-2.html"><span>Day 774</span><strong>Sunday Xchange: week two</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

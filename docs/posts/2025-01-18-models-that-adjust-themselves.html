@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Models that adjust themselves | The AI Xchange</title><meta name="description" content="Transformer-Squared proposes a model that looks at a task first, then tunes a few of its own weights for it.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>780</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-01-18">18 January 2025</time><span>2 min read</span></div>
+    <h1>Models that adjust themselves</h1>
+    <p class="dek">Transformer-Squared proposes a model that looks at a task first, then tunes a few of its own weights for it.</p>
+  </header>
+  <div class="prose"><p>A paper this month, &quot;Transformer-Squared: Self-adaptive LLMs&quot; by Qi Sun, Edoardo Cetin and Yujin Tang, asks a simple question. Why should one fixed set of weights handle every kind of task?</p>
+<p>Their answer works in two passes.</p>
+<p>First pass: the model looks at the incoming prompt and works out what kind of task it is. Maths? Code? Reasoning about an image?</p>
+<p>Second pass: it mixes a few &quot;expert vectors&quot; trained for those kinds of tasks, and uses them to adjust its own weights before answering.</p>
+<p>The adjustment is tiny. Instead of retraining the model, they only tweak the singular values of the weight matrices, a much smaller set of numbers than methods like LoRA touch. The expert vectors are trained with reinforcement learning. The authors report better results than LoRA, across several model families and even vision-language tasks.</p>
+<p>A teacher's way to picture it: before answering a question, a good student first asks, &quot;Is this a mechanics problem or an electrostatics problem?&quot; Then they switch into the right mode. The facts did not change. The approach did.</p>
+<p>Most of 2025's news will be about giant models. Papers like this are about making the models we already have more flexible, cheaply. That is the kind of idea that ends up in your phone.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://arxiv.org/abs/2501.06252" rel="noopener">Transformer-Squared: Self-adaptive LLMs, arXiv 2501.06252</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Transformer-Squared</span><span>fine-tuning</span><span>reinforcement learning</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-01-17-ai-is-now-included.html"><span>Day 779</span><strong>AI is now included</strong></a>
+    <a class="next" href="2025-01-19-sunday-xchange-3.html"><span>Day 781</span><strong>Sunday Xchange: week three</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

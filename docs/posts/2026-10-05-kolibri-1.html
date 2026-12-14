@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aleph Alpha's Kolibri-1: a German-English open model that fits on one GPU | The AI Xchange</title><meta name="description" content="78 billion parameters, 3.46 billion active, Apache 2.0, built for a person to review the output.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1405</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-10-05">5 October 2026</time><span>2 min read</span></div>
+    <h1>Aleph Alpha's Kolibri-1: a German-English open model that fits on one GPU</h1>
+    <p class="dek">78 billion parameters, 3.46 billion active, Apache 2.0, built for a person to review the output.</p>
+  </header>
+  <div class="prose"><p>Germany's Aleph Alpha released an open model on Hugging Face on 3 October. The repository is named kolibri-1, though the model card itself calls it Bienenelfe-1. Whatever the name, the design is worth a look.</p>
+<p><strong>What the model card says:</strong></p>
+<ul><li><strong>Size:</strong> 78 billion parameters, with 3.46 billion active per token. It's a mixture-of-experts model.</li><li><strong>Languages:</strong> German and English.</li><li><strong>Context:</strong> 262,144 tokens natively, tested up to about a million, though the card recommends staying at the lower figure.</li><li><strong>Hardware:</strong> about 78 GB in FP8, so it fits on a single H200, B200 or B300.</li><li><strong>Licence:</strong> Apache 2.0.</li></ul>
+<p>The line I liked most is about intended use. The card says it's built for assistants and workflows &quot;where a person reviews the output before it is acted on,&quot; not for systems that act on their own without review.</p>
+<p>I wish more model cards said this so plainly. Every model has a right way to use it. Most companies leave you to guess.</p>
+<p>There's also a lesson for India here. This is a model built around two languages and one region's needs, small enough for one server. That's exactly the kind of model I'd love to see for Hindi and English, or Kannada and English. It doesn't need to beat the frontier. It needs to serve the people who'll use it, on hardware a university or a mid-size company can afford.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/Aleph-Alpha/kolibri-1" rel="noopener">Kolibri-1, Aleph Alpha on Hugging Face</a></li></ul>
+</aside></div>
+  <p class="tags"><span>aleph-alpha</span><span>open-weights</span><span>europe</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-10-04-sunday-xchange-92.html"><span>Day 1404</span><strong>Sunday Xchange: Argon, dots, and agents that wait for you</strong></a>
+    <a class="next" href="2026-10-06-reflection-beam.html"><span>Day 1406</span><strong>Reflection's Beam: a 501B open model, with weights promised this month</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

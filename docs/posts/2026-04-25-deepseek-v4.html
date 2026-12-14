@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek V4: a 1.6 trillion parameter open model with a million-token memory | The AI Xchange</title><meta name="description" content="Two preview models, Pro and Flash, and 1M context as the default.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1242</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-04-25">25 April 2026</time><span>2 min read</span></div>
+    <h1>DeepSeek V4: a 1.6 trillion parameter open model with a million-token memory</h1>
+    <p class="dek">Two preview models, Pro and Flash, and 1M context as the default.</p>
+  </header>
+  <div class="prose"><p>Yesterday DeepSeek released a preview of V4, in two sizes.</p>
+<p>What DeepSeek's release note says:</p>
+<ul><li><strong>DeepSeek-V4-Pro:</strong> 1.6 trillion parameters in total, with 49 billion active at a time.</li><li><strong>DeepSeek-V4-Flash:</strong> 284 billion in total, 13 billion active, faster and cheaper.</li><li><strong>Context:</strong> both handle 1 million tokens, and DeepSeek says that's now the default across its official services.</li><li><strong>Open:</strong> the weights are published on Hugging Face.</li><li><strong>Architecture:</strong> compression of tokens plus DeepSeek Sparse Attention, which DeepSeek says lowers the compute and memory cost of long context.</li><li><strong>Claims:</strong> V4-Pro is the best open model at agentic coding and trails only Gemini 3.1 Pro on world knowledge among the models DeepSeek compares. Flash is said to come close to Pro on reasoning.</li><li><strong>For developers:</strong> it works with both OpenAI-style and Anthropic-style APIs. The old deepseek-chat and deepseek-reasoner names retire after 24 July.</li></ul>
+<p>As this blog covered last year, DeepSeek released its R1 reasoning model openly in January 2025, and the market reaction that followed was historic. V4 continues the open path at a much larger scale.</p>
+<p>Two numbers tell the story. 1.6 trillion parameters, but only 49 billion working on any one token. That's the mixture-of-experts trick: a huge library, but you only open the books you need.</p>
+<p>The million-token default is the practical headline. That's enough to load a big codebase, or several textbooks, in one go.</p>
+<p>Supporting Anthropic-style API calls is a clever business move too. It means developers can switch to DeepSeek by changing a line or two of code. In a crowded market, making it easy to try you is half the battle.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://api-docs.deepseek.com/news/news260424/" rel="noopener">DeepSeek V4 Preview Release, DeepSeek API Docs, 24 Apr 2026</a></li><li><a href="https://api-docs.deepseek.com/news/news250120" rel="noopener">DeepSeek-R1 release, DeepSeek API docs, 20 Jan 2025</a></li><li><a href="https://theprint.in/tech/deepseek-sparks-ai-stock-selloff-nvidia-posts-record-market-cap-loss/2466180" rel="noopener">DeepSeek sparks AI stock sell-off; Nvidia posts record market-cap loss, Reuters via ThePrint, 28 Jan 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>deepseek</span><span>open-weights</span><span>china</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-04-24-gpt-5-5.html"><span>Day 1241</span><strong>GPT-5.5 arrives, with a 1 million token context in the API</strong></a>
+    <a class="next" href="2026-04-26-sunday-xchange-69.html"><span>Day 1243</span><strong>Sunday Xchange: the busiest model week of the year</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

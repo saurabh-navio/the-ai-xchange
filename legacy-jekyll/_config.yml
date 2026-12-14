@@ -1,0 +1,33 @@
+title: The AI Xchange
+tagline: One short note on AI and tech, every day.
+description: A daily, first-person diary of the AI era by Saurabh, a teacher and founder in Bangalore. What happened, and what it means for classrooms, small businesses and Indian builders.
+author: Saurabh
+url: ""        # set to https://<username>.github.io when publishing
+baseurl: ""    # set to /<repo-name> if the repo is not <username>.github.io
+timezone: Asia/Kolkata
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+feed:
+  path: feed.xml
+categories_list:
+  - name: Launches
+    slug: launches
+    blurb: New models, products and features, and what they change.
+  - name: Research
+    slug: research
+    blurb: Papers worth knowing, explained in plain words.
+  - name: Open Source
+    slug: open-source
+    blurb: Trending repos, open-weight models and tools you can run today.
+  - name: People
+    slug: people
+    blurb: What the people building tech said, built or decided.
+  - name: Business
+    slug: business
+    blurb: Money, chips, deals, policy and regulation.
+  - name: Xchange
+    slug: xchange
+    blurb: My own takes on AI in classrooms, small shops and India, plus the Sunday roundup.
+exclude: [README.md, Gemfile, Gemfile.lock, .task-notes]

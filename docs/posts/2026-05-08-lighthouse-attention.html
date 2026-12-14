@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lighthouse Attention: a cheaper way to train on long text | The AI Xchange</title><meta name="description" content="A new paper compresses attention during training, then switches back to normal at the end.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1255</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-05-08">8 May 2026</time><span>2 min read</span></div>
+    <h1>Lighthouse Attention: a cheaper way to train on long text</h1>
+    <p class="dek">A new paper compresses attention during training, then switches back to normal at the end.</p>
+  </header>
+  <div class="prose"><p>A paper posted to arXiv yesterday, &quot;Long Context Pre-Training with Lighthouse Attention,&quot; by Bowen Peng, Subho Ghosh and Jeffrey Quesnelle, tackles one of the oldest problems in language models.</p>
+<p>The problem: attention, the mechanism that lets each word look at every other word, gets slow and memory-hungry as text gets longer. Double the length, and the work roughly quadruples.</p>
+<p>What the paper proposes:</p>
+<ul><li><strong>Compress, attend, expand:</strong> squeeze the sequence into a smaller hierarchy, run ordinary attention on that, then expand it back.</li><li><strong>Keep the order:</strong> the compression respects left-to-right order, which language models need.</li><li><strong>Simple training:</strong> the selection step doesn't need gradients, so there's no complicated custom backward pass.</li><li><strong>Training only:</strong> most of training uses Lighthouse Attention, then a short final phase switches to full attention, so you end up with a standard model.</li><li><strong>Results:</strong> in early, small-scale experiments, the authors report faster total training and a lower final loss than training with full attention throughout.</li></ul>
+<p>The &quot;training only&quot; part is the clever bit. Many speed-up tricks change the final model, which then needs special software to run. This one is scaffolding. You use it while building, then take it down.</p>
+<p>That reminds me of how I teach long derivations. First we work with a simplified picture to see the shape of the argument. Then, at the end, we put back the full detail and check that nothing broke.</p>
+<p>The authors are clear that these are preliminary, small experiments. Big claims need big runs. But cheaper long-context training is exactly what this year's million-token models need.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://arxiv.org/abs/2605.06554" rel="noopener">Long Context Pre-Training with Lighthouse Attention, arXiv, 7 May 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>papers</span><span>attention</span><span>long-context</span><span>training</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-05-07-capacity-is-the-product.html"><span>Day 1254</span><strong>Capacity is the product</strong></a>
+    <a class="next" href="2026-05-09-accountants-and-agents.html"><span>Day 1256</span><strong>Why accountants might love agents first</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

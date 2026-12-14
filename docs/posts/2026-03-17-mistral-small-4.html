@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mistral Small 4 rolls three models into one | The AI Xchange</title><meta name="description" content="Reasoning, vision and coding in a 119B open model under Apache 2.0.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1203</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-03-17">17 March 2026</time><span>2 min read</span></div>
+    <h1>Mistral Small 4 rolls three models into one</h1>
+    <p class="dek">Reasoning, vision and coding in a 119B open model under Apache 2.0.</p>
+  </header>
+  <div class="prose"><p>Yesterday Mistral released Mistral Small 4, and Simon Willison was quick to try it.</p>
+<p>What Simon's post covers:</p>
+<ul><li><strong>Size:</strong> 119 billion parameters, mixture-of-experts, with 6 billion active at a time.</li><li><strong>Licence:</strong> Apache 2.0, so you can use it commercially.</li><li><strong>The pitch:</strong> Mistral calls it &quot;the first Mistral model to unify the capabilities of our flagship models&quot;: Magistral for reasoning, Pixtral for images and Devstral for agentic coding.</li><li><strong>Reasoning switch:</strong> a reasoning effort setting of &quot;none&quot; or &quot;high&quot;.</li><li><strong>Download size:</strong> about 242GB on Hugging Face.</li><li><strong>Simon's pelican test:</strong> his favourite prompt, an SVG of a pelican riding a bicycle, came out with an upside-down, mangled bike.</li><li><strong>Also released:</strong> Leanstral, an open model tuned for Lean 4, a language for writing mathematical proofs that a computer can check.</li></ul>
+<p>The &quot;small&quot; name is relative. 119 billion parameters won't run on a laptop. But with only 6 billion active for each token, it runs fast for its size.</p>
+<p>The bigger idea is consolidation. For two years, labs have released a separate model for every job: one for chat, one for code, one for images, one for thinking. Developers had to juggle them. Now the trend is one model with a dial. Mistral, like others, is saying: pick the effort, not the model.</p>
+<p>That's good design. In a kitchen, you don't want five knives for five vegetables. You want one good knife and the skill to use it differently.</p>
+<p>Europe's leading lab keeping its models open under a permissive licence also matters. It means a real choice for anyone who doesn't want to depend on the US or China.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://simonwillison.net/2026/Mar/16/mistral-small-4/" rel="noopener">Introducing Mistral Small 4, Simon Willison, 16 Mar 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>mistral</span><span>open-weights</span><span>europe</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-03-16-give-your-agent-a-job-description.html"><span>Day 1202</span><strong>Give your agent a job description</strong></a>
+    <a class="next" href="2026-03-18-gpt-5-4-mini-nano.html"><span>Day 1204</span><strong>GPT-5.4 mini and nano: the helpers behind the big model</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

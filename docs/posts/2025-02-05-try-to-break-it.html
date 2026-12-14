@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Try to break it | The AI Xchange</title><meta name="description" content="Anthropic published Constitutional Classifiers, a jailbreak defence, and invited the public to try to break it.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>798</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-02-05">5 February 2025</time><span>2 min read</span></div>
+    <h1>Try to break it</h1>
+    <p class="dek">Anthropic published Constitutional Classifiers, a jailbreak defence, and invited the public to try to break it.</p>
+  </header>
+  <div class="prose"><p>Anthropic published research this week on Constitutional Classifiers: filters that check both what goes into a model and what comes out, trained on synthetic data generated from a written &quot;constitution&quot; of what is allowed and what is not.</p>
+<p>The numbers they report:</p>
+<ul><li>In automated tests with 10,000 jailbreak prompts, the attacks worked 86% of the time on an unguarded model, and 4.4% of the time with the classifiers.</li><li>Refusals of harmless requests went up by 0.38%.</li><li>Running the classifiers added 23.7% to compute costs.</li><li>An earlier prototype faced 183 people in a bug bounty, who spent over 3,000 hours over two months. No universal jailbreak was found.</li></ul>
+<p>Then they did something I respect. They put up a public demo from 3 to 10 February and asked anyone to try to break it.</p>
+<p>A jailbreak, if you have not met the word, is a trick prompt that gets a model to do something its makers tried to block.</p>
+<p>My view: this is how trust gets built. Not by claiming a system is safe, but by publishing the numbers, including the costs, and inviting people to prove you wrong.</p>
+<p>Note the trade-off in that list. Safer meant slightly more refusals and noticeably more compute. Safety is never free. Anyone who tells you otherwise is selling something.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.anthropic.com/news/constitutional-classifiers" rel="noopener">Constitutional Classifiers: Defending against universal jailbreaks, Anthropic</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Anthropic</span><span>safety</span><span>jailbreaks</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-02-04-the-word-wait.html"><span>Day 797</span><strong>The word &quot;Wait&quot;</strong></a>
+    <a class="next" href="2025-02-06-gemini-for-everyone.html"><span>Day 799</span><strong>Gemini for everyone</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

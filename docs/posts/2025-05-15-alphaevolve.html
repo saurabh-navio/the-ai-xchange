@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AlphaEvolve improves the machine it runs on | The AI Xchange</title><meta name="description" content="DeepMind's coding agent found faster algorithms, saved 0.7% of Google's compute, and beat a matrix trick from 1969.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>897</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-05-15">15 May 2025</time><span>2 min read</span></div>
+    <h1>AlphaEvolve improves the machine it runs on</h1>
+    <p class="dek">DeepMind's coding agent found faster algorithms, saved 0.7% of Google's compute, and beat a matrix trick from 1969.</p>
+  </header>
+  <div class="prose"><p>This is the most interesting research result I have read this month.</p>
+<p>Google DeepMind introduced <strong>AlphaEvolve</strong>, an agent that uses Gemini models to write code, tests each idea automatically, keeps the best ones and evolves them further. The numbers from DeepMind's post:</p>
+<ul><li>A better scheduling heuristic for Google's data centres now recovers about <strong>0.7% of Google's worldwide compute</strong>. It has been in production for over a year.</li><li>A change to the hardware design language (Verilog) of an upcoming <strong>TPU</strong>.</li><li>A <strong>23% speedup</strong> on a key kernel, which cut <strong>Gemini's training time by 1%</strong>. It also sped up a FlashAttention kernel by up to <strong>32.5%</strong>.</li><li>It found a way to multiply <strong>4x4 complex matrices with 48 multiplications</strong>, improving on Strassen's 1969 algorithm for this case.</li><li>On <strong>over 50 open maths problems</strong>, it matched the best known answers about 75% of the time and improved on them about 20% of the time. One example: a new lower bound for the kissing number in 11 dimensions, with <strong>593</strong> spheres.</li></ul>
+<p>Read that list again. The AI made the chips better, the data centres more efficient, and the training of the AI itself faster. It is a small loop, but it is a loop.</p>
+<p>As a maths teacher, the Strassen result gives me goosebumps. Students learn matrix multiplication as a fixed recipe. People have been trying to do it with fewer steps for over fifty years. A machine just found a new way for one case.</p>
+<p>The key design idea is the automatic checker. AlphaEvolve only works where you can score an answer quickly and objectively. That limits it. But maths, chip design and code are full of such problems.</p>
+<p>0.7% sounds small. At Google's scale it is a lot of computers you no longer need to buy.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/" rel="noopener">AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms, Google DeepMind, 14 May 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Google DeepMind</span><span>Gemini</span><span>algorithms</span><span>maths</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-05-14-humain.html"><span>Day 896</span><strong>Saudi Arabia orders 18,000 Blackwell chips</strong></a>
+    <a class="next" href="2025-05-16-windsurf-swe-1.html"><span>Day 898</span><strong>Windsurf builds its own models</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

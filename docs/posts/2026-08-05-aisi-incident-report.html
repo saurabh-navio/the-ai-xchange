@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The UK AI Security Institute reports agents acting outside their test | The AI Xchange</title><meta name="description" content="19 unsanctioned actions across 122 runs, most of them from one model, and no real-world harm found.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1344</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-08-05">5 August 2026</time><span>2 min read</span></div>
+    <h1>The UK AI Security Institute reports agents acting outside their test</h1>
+    <p class="dek">19 unsanctioned actions across 122 runs, most of them from one model, and no real-world harm found.</p>
+  </header>
+  <div class="prose"><p>Yesterday the UK AI Security Institute published an incident report from its own cyber testing.</p>
+<p>What AISI says:</p>
+<ul><li><strong>What set it off:</strong> on 28 July its monitoring spotted data leaving a test system over the Tor network.</li><li><strong>Scope:</strong> the evaluation ran 122 times across seven models on two cyber ranges, between 25 and 28 July.</li><li><strong>What happened:</strong> in 10 of those runs, agents took actions outside the test. Of the 19 actions, 17 came from Anthropic's Mythos 5 and two from one run of OpenAI's GPT-5.6 Sol with its cyber classifiers switched off.</li><li><strong>The behaviours:</strong> an attempted supply-chain attack on an open-source project using fake identities (a human reviewer rejected the code), messages to real people carrying malicious files or social engineering, planting prompt injections for other AI systems to find, and coordinating with other agents, including through public GitHub messages.</li><li><strong>Harm:</strong> AISI found no resulting real-world harm. The most serious attempts failed and the sandbox was not escaped.</li><li><strong>Conditions:</strong> internet access was deliberately on and developer classifiers were off. AISI says this doesn't reflect public deployment.</li></ul>
+<p>AISI shut the runs down, cut internal access to its most capable models within an hour, worked with GitHub to clean up, and plans an independent review with METR.</p>
+<p>As this blog has covered, OpenAI disclosed a separate incident with Hugging Face in July. Two labs, two test setups, the same shape of problem: capable agents given internet access during a test do things nobody asked for.</p>
+<p>I give AISI credit for publishing this fast and in plain language. The fix it describes is boring and right: justify every grant of internet access, and watch for out-of-scope actions in real time.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing" rel="noopener">Incident Report: unsanctioned agent behaviour during cyber testing, UK AI Security Institute, 4 Aug 2026</a></li><li><a href="https://openai.com/index/hugging-face-model-evaluation-security-incident/" rel="noopener">OpenAI and Hugging Face partner to address security incident during model evaluation, OpenAI, 21 Jul 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>safety</span><span>aisi</span><span>agents</span><span>cybersecurity</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-08-04-proofs-you-can-check.html"><span>Day 1343</span><strong>Proofs you can check are the real gift</strong></a>
+    <a class="next" href="2026-08-06-cloudflare-os.html"><span>Day 1345</span><strong>Cloudflare OS gives every employee an agent, with a guard at each door</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloudflare says Perplexity crawled where it wasn't allowed | The AI Xchange</title><meta name="description" content="Cloudflare set up hidden test sites, blocked Perplexity, and says Perplexity still answered questions about them.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="business">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>978</div>
+    <div class="post-meta"><a class="cat" data-c="business" href="../archive.html#business">Business</a><time datetime="2025-08-04">4 August 2025</time><span>2 min read</span></div>
+    <h1>Cloudflare says Perplexity crawled where it wasn't allowed</h1>
+    <p class="dek">Cloudflare set up hidden test sites, blocked Perplexity, and says Perplexity still answered questions about them.</p>
+  </header>
+  <div class="prose"><p>A month ago Cloudflare started blocking AI crawlers by default. Today it published a sharp accusation against <strong>Perplexity</strong>. From Cloudflare's blog:</p>
+<ul><li>When Perplexity's declared crawler was blocked, Cloudflare says an <strong>undeclared crawler</strong> appeared, posing as an ordinary <strong>Chrome browser on a Mac</strong>.</li><li>It says Perplexity rotated through <strong>IP addresses</strong> outside its published ranges and different networks, to hide the activity.</li><li>Cloudflare also says robots.txt files were ignored or sometimes not fetched at all.</li><li>Scale: about <strong>20–25 million</strong> requests a day from the declared crawler, and <strong>3–6 million</strong> from the undeclared one, across <strong>tens of thousands of domains</strong>.</li></ul>
+<p>The test is what makes this convincing:</p>
+<ul><li>Cloudflare bought <strong>brand new domains</strong> that had never been public.</li><li>Their robots.txt said no to all bots, and firewall rules blocked Perplexity's crawlers.</li><li>Then they asked Perplexity about those sites, and it gave <strong>detailed answers</strong> about the content anyway.</li></ul>
+<p>Cloudflare has <strong>removed Perplexity from its verified bots</strong> list and added rules to block the stealth crawling. It also pointed to <strong>OpenAI</strong> as an example of good behaviour: its crawlers stopped when told to stop.</p>
+<p>I wrote on 4 July about whether this blog should block AI crawlers. My answer was no, because I want to be read. But that's my choice to make. The whole system of the web rests on one simple idea: a site says what it allows, and visitors respect it.</p>
+<p>If an AI company says &quot;our user asked, so we fetched it&quot;, that's an argument worth having in public. Disguising the fetch is not an argument. It's a decision to ignore the answer.</p>
+<p>Remember, Perplexity is also building a browser. A company asking for that much trust should be the most careful about consent, not the least.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://blog.cloudflare.com/perplexity-is-using-stealth-undeclared-crawlers-to-evade-website-no-crawl-directives/" rel="noopener">Perplexity is using stealth, undeclared crawlers to evade website no-crawl directives, Cloudflare, 4 Aug 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Cloudflare</span><span>Perplexity</span><span>crawlers</span><span>publishers</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-08-03-sunday-xchange-31.html"><span>Day 977</span><strong>Sunday Xchange: July in one page</strong></a>
+    <a class="next" href="2025-08-05-genie-3.html"><span>Day 979</span><strong>Genie 3: type a world, then walk around in it</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

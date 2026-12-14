@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vera Rubin's first MLPerf report card: about twice as fast as last year's chips | The AI Xchange</title><meta name="description" content="NVIDIA's new rack-scale system wins six of seven training benchmarks in MLPerf Training v6.1.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1448</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-11-17">17 November 2026</time><span>2 min read</span></div>
+    <h1>Vera Rubin's first MLPerf report card: about twice as fast as last year's chips</h1>
+    <p class="dek">NVIDIA's new rack-scale system wins six of seven training benchmarks in MLPerf Training v6.1.</p>
+  </header>
+  <div class="prose"><p>MLPerf Training works like a common exam for AI hardware: it measures how long systems take to train a fixed set of workloads, from large-model pretraining to image generation and recommendation. NVIDIA's Farshad Ghodsian and Sukru Burc Eryilmaz posted the company's results for round 6.1 yesterday.</p>
+<p><strong>The headline numbers:</strong></p>
+<ul><li><strong>Wins:</strong> Vera Rubin NVL72 had the fastest time to train on six of the seven benchmarks.</li><li><strong>DeepSeek-V3, 671 billion parameters, on 1,024 GPUs:</strong> 4.14 minutes on Vera Rubin, against 8.03 minutes on GB300 NVL72. Roughly twice as fast.</li><li><strong>Scaling:</strong> above 97% scaling efficiency going from 256 to 1,024 GPUs. In plain words, four times the chips gave almost four times the speed.</li><li><strong>Fastest overall:</strong> a cluster of 10,240 GB300 GPUs finished DeepSeek-V3 in 1.38 minutes, the round's best absolute time.</li><li><strong>Share:</strong> 80% of closed-division submissions ran on NVIDIA platforms, from 20 partner organisations.</li></ul>
+<p>A note of caution I'd give my students: this is NVIDIA reporting its own wins, and its blog post chooses what to highlight. The best absolute time, for instance, came from last year's chips at ten times the scale.</p>
+<p>The scaling number is the one I'd show a physics class. Adding more workers often doesn't give you a matching speed-up, because they spend time waiting on each other. Keeping 97% efficiency at four times the size means the network between the chips is doing its job.</p>
+<p>And the timing is strange. NVIDIA's best hardware news of the year arrived the same week its CEO left without explanation, as this blog covered on Friday. The machines don't care. The people running the company will have to.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-achieves-up-to-2x-blackwell-ultra-performance-in-mlperf-training-v6-1/" rel="noopener">NVIDIA Vera Rubin NVL72 Achieves up to 2x Blackwell Ultra Performance in MLPerf Training v6.1, NVIDIA Technical Blog, 16 Nov 2026</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm" rel="noopener">NVIDIA Announces CEO Transition, NVIDIA via SEC filing, 12 Nov 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>nvidia</span><span>hardware</span><span>benchmarks</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-11-16-local-is-the-new-open.html"><span>Day 1447</span><strong>For India, the question isn't open or closed. It's where the model runs.</strong></a>
+    <a class="next" href="2026-11-18-chatgpt-for-researchers.html"><span>Day 1449</span><strong>50,000 free ChatGPT Plus grants for researchers open on 23 November</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

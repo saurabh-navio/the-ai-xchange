@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qwen3-Coder: an open coding model, plus a familiar-looking CLI | The AI Xchange</title><meta name="description" content="Alibaba's Qwen team released a 480B coding model under Apache 2.0, with a terminal tool forked from Google's Gemini CLI.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>969</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2025-07-26">26 July 2025</time><span>2 min read</span></div>
+    <h1>Qwen3-Coder: an open coding model, plus a familiar-looking CLI</h1>
+    <p class="dek">Alibaba's Qwen team released a 480B coding model under Apache 2.0, with a terminal tool forked from Google's Gemini CLI.</p>
+  </header>
+  <div class="prose"><p>The Qwen team at Alibaba released <strong>Qwen3-Coder</strong>. In their words: &quot;Today, we're announcing Qwen3-Coder, our most agentic code model to date.&quot; From Simon Willison's notes:</p>
+<ul><li><strong>480 billion</strong> total parameters, <strong>35 billion</strong> active. Another mixture-of-experts model.</li><li>A context window of <strong>256K tokens</strong> natively, stretchable to <strong>1 million</strong>.</li><li>Released under <strong>Apache 2.0</strong>, a properly open licence.</li><li>Qwen claims state-of-the-art results among open models on <strong>SWE-Bench Verified</strong>, a test of fixing real GitHub issues.</li><li>They trained it with reinforcement learning across <strong>20,000 parallel environments</strong>, so it practised real multi-step coding tasks at scale.</li><li>They also released <strong>Qwen Code</strong>, a command-line tool &quot;Forked from Gemini Code&quot;. That's Google's open-source Gemini CLI, which I covered in June.</li></ul>
+<p>Two things make me smile here.</p>
+<p><strong>Open source doing its job.</strong> Google released Gemini CLI under an open licence. A month later, a competitor forked it and pointed it at their own model. That's not stealing. That's exactly what open source allows, and it's how tools spread fast.</p>
+<p><strong>Apache 2.0 versus &quot;modified MIT&quot;.</strong> Compare this with Kimi K2 two weeks ago, which asks very large products to display its name. Qwen3-Coder has no such condition. If you're a startup choosing a base model, that difference matters.</p>
+<p>The coding tool market this month: Kiro from Amazon, Windsurf changing owners, ChatGPT agent with a terminal, and now an open model with a free CLI. Students have never had more help writing code.</p>
+<p>Which makes the METR study from earlier this month more important, not less. Help is only help if it actually makes your work better.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://simonwillison.net/2025/Jul/22/qwen3-coder/" rel="noopener">Qwen3-Coder: Agentic Coding in the World, Simon Willison, 22 Jul 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Qwen</span><span>Alibaba</span><span>coding agents</span><span>open weights</span><span>China</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-07-25-ai-action-plan.html"><span>Day 968</span><strong>America's AI Action Plan, in plain words</strong></a>
+    <a class="next" href="2025-07-27-sunday-xchange-30.html"><span>Day 970</span><strong>Sunday Xchange: gold medals and gigawatts</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

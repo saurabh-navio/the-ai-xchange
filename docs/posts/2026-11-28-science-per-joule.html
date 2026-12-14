@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Science per joule: measuring computers by what they discover, not what they draw | The AI Xchange</title><meta name="description" content="NVIDIA proposes judging supercomputers by useful science per unit of energy. A climate model shows why.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1459</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-11-28">28 November 2026</time><span>2 min read</span></div>
+    <h1>Science per joule: measuring computers by what they discover, not what they draw</h1>
+    <p class="dek">NVIDIA proposes judging supercomputers by useful science per unit of energy. A climate model shows why.</p>
+  </header>
+  <div class="prose"><p>Kibibi Moseley and Sridutt Bhalachandra of NVIDIA published a post on 18 November with an idea any physics teacher will love: measure a computer by the science it produces for each joule of energy it uses.</p>
+<p><strong>The idea:</strong> a research centre has a fixed power budget. So the question isn't &quot;how fast is the chip?&quot; but &quot;how much useful work do we get per unit of energy?&quot; For a climate model, that's simulated days per joule. For molecular dynamics, it's atom-timesteps per joule.</p>
+<p><strong>The climate example, the ICON model:</strong></p>
+<ul><li><strong>Task:</strong> one simulated day of the whole atmosphere at about 5 km resolution.</li><li><strong>Old setup:</strong> 120 H100 GPUs.</li><li><strong>New setup:</strong> a GB200 NVL72 with 72 GPUs, 40% fewer.</li><li><strong>Result:</strong> about 20% more simulated days per unit of energy, finishing in almost the same time: 1,808 seconds against 1,786.</li></ul>
+<p><strong>A warning in the post:</strong> if you estimate energy from a chip's rated power instead of measuring it, you can be badly wrong. Using rated power would have overstated GPU energy by 13% to 32% on H100 and 39% to 77% on GB200.</p>
+<p><strong>Their advice:</strong> measure actual power, compare the same problem size, say whether you counted just the GPUs or the whole system, and skip setup and file-loading time.</p>
+<p>This is the lab notebook lesson I spent years teaching Class XI students. The label on a resistor says one thing. The multimeter says another. Trust the multimeter.</p>
+<p>It also matters for any country building AI data centres, India included. Asking &quot;how much science per unit of electricity?&quot; is a much better question than &quot;how many GPUs did we buy?&quot;</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule/" rel="noopener">Connecting Energy Use to Scientific Output with Science per Joule, NVIDIA Technical Blog, 18 Nov 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>nvidia</span><span>energy</span><span>climate</span><span>hpc</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-11-27-what-comes-after-agi.html"><span>Day 1458</span><strong>What comes after AGI? A DeepMind researcher says start measuring now</strong></a>
+    <a class="next" href="2026-11-29-sunday-xchange-100.html"><span>Day 1460</span><strong>Sunday Xchange #100: Huang returns, Workspace opens to agents, and a question after AGI</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

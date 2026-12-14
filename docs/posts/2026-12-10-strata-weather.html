@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>An AI weather model that simulates the whole planet at 5 km, using far less energy | The AI Xchange</title><meta name="description" content="NVIDIA and three US national labs built STRATA, an AI emulator of a storm-resolving model, with open code and weights.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1471</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2026-12-10">10 December 2026</time><span>2 min read</span></div>
+    <h1>An AI weather model that simulates the whole planet at 5 km, using far less energy</h1>
+    <p class="dek">NVIDIA and three US national labs built STRATA, an AI emulator of a storm-resolving model, with open code and weights.</p>
+  </header>
+  <div class="prose"><p>On 8 December, the NVIDIA Technical Blog described STRATA, built by NVIDIA Research with scientists at Lawrence Berkeley, Pacific Northwest and Lawrence Livermore National Laboratories. The paper is slated for NeurIPS 2026.</p>
+<p><strong>What it is:</strong> an AI model that learns to imitate SCREAM, a physics-based global model that resolves individual storms. STRATA is not a physics solver. It's an AI emulator.</p>
+<p><strong>The numbers, from the post's table:</strong></p>
+<ul><li><strong>Grid:</strong> 4.9 km, about 25 million columns and 128 vertical levels, in 10-minute steps.</li><li><strong>SCREAM on the Frontier supercomputer:</strong> 460 simulated days per real day, at 0.78 simulated days per megawatt-hour.</li><li><strong>STRATA on 512 H100 GPUs:</strong> 741 simulated days per real day, at 47.3 per megawatt-hour.</li><li><strong>Scaling:</strong> about 98.4% of ideal efficiency from 8 to 512 GPUs.</li><li><strong>Openness:</strong> code, weights and datasets are on GitHub and Hugging Face.</li></ul>
+<p>That's where the &quot;more than 50 times the energy efficiency&quot; headline comes from. Note that the two ran on different hardware.</p>
+<p><strong>The caveats the authors list, which I respect:</strong></p>
+<ul><li>Large weather patterns drift over long runs.</li><li>It inherits SCREAM's biases.</li><li>It wasn't trained as a forecast model.</li><li>Its storm detail hasn't been checked against real observations.</li></ul>
+<p>As this blog covered last month, NVIDIA has been pushing &quot;science per joule&quot; as the right way to judge computers. This is the strongest example yet.</p>
+<p>Why I care, living in a country that runs on the monsoon: the authors' stated goal is to make kilometre-scale global simulation practical for everyday science, not just rare &quot;hero runs.&quot; If that works, climate researchers everywhere, including here, could experiment far more often. But it's a research tool, not a forecast. The authors are clear about that, and so should we be.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/" rel="noopener">Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency, NVIDIA Technical Blog, 8 Dec 2026</a></li><li><a href="https://developer.nvidia.com/blog/connecting-energy-use-to-scientific-output-with-science-per-joule/" rel="noopener">Connecting Energy Use to Scientific Output with Science per Joule, NVIDIA Technical Blog, 18 Nov 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>nvidia</span><span>climate</span><span>weather</span><span>energy</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-12-09-nano-banana-3.html"><span>Day 1470</span><strong>Nano Banana 3: edit one thing in a picture and leave the rest alone</strong></a>
+    <a class="next" href="2026-12-11-anthropic-risk-report-update.html"><span>Day 1472</span><strong>Anthropic raises two of its own risk ratings and delays its next big training run</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kimi K2 Thinking: a trillion-parameter open model that keeps going | The AI Xchange</title><meta name="description" content="Moonshot AI's new reasoning model can make hundreds of tool calls in a row. The weights are downloadable.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1073</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2025-11-07">7 November 2025</time><span>2 min read</span></div>
+    <h1>Kimi K2 Thinking: a trillion-parameter open model that keeps going</h1>
+    <p class="dek">Moonshot AI's new reasoning model can make hundreds of tool calls in a row. The weights are downloadable.</p>
+  </header>
+  <div class="prose"><p>Yesterday the Chinese lab Moonshot AI released Kimi K2 Thinking, and the people who test models for a living got excited.</p>
+<p>The basics, as Simon Willison summarised them: one trillion parameters in total, in a mixture-of-experts design where 32 billion are active at a time. A 256k context window. The files on Hugging Face are 594GB, smaller than the original Kimi K2 because of a new INT4 quantization. The licence is a modified MIT licence, which Simon calls &quot;not quite open source&quot;.</p>
+<p>The headline feature is stamina. Moonshot says the model keeps &quot;stable tool-use across 200–300 sequential calls.&quot; That's the core skill for an agent that searches, reads, runs code and searches again.</p>
+<p>On Moonshot's own charts it beats GPT-5 and Claude Sonnet 4.5 Thinking on agentic reasoning and search tests, though not on coding. Artificial Analysis, an independent tester, measured 93% on one agent benchmark, which it called &quot;the highest score we have independently measured.&quot;</p>
+<p>Simon asked the question everyone was asking: &quot;Could this be the first open weight model that's competitive with the latest from OpenAI and Anthropic?&quot;</p>
+<p>I don't know yet. Benchmarks are a trailer, not the film. But I keep noticing a pattern this year on this blog: one strong open model from a Chinese lab after another, and now Kimi. The open models aren't just catching up on chat. They're catching up on agents, which was supposed to be the moat.</p>
+<p>For students and small teams, that means the ability to study how a frontier-class agent works, by downloading it, is no longer theoretical.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://simonwillison.net/2025/Nov/6/kimi-k2-thinking" rel="noopener">Kimi K2 Thinking, Simon Willison, 6 Nov 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Moonshot AI</span><span>Kimi</span><span>open weights</span><span>China</span><span>agents</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-11-06-india-ai-governance-guidelines.html"><span>Day 1072</span><strong>India's AI rulebook says: do no harm, and use the laws we have</strong></a>
+    <a class="next" href="2025-11-08-nested-learning.html"><span>Day 1074</span><strong>Google's Nested Learning tries to fix how AI forgets</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

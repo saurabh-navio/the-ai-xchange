@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Llama 4 herd | The AI Xchange</title><meta name="description" content="Meta released two open-weight models on a Saturday. Both use a mixture of experts, and one claims a 10 million token context.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>857</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2025-04-05">5 April 2025</time><span>2 min read</span></div>
+    <h1>The Llama 4 herd</h1>
+    <p class="dek">Meta released two open-weight models on a Saturday. Both use a mixture of experts, and one claims a 10 million token context.</p>
+  </header>
+  <div class="prose"><p>Meta released Llama 4 today, a Saturday. That alone tells you how hard the race feels.</p>
+<p>There are two models you can download now, and one you cannot:</p>
+<ul><li><strong>Llama 4 Scout.</strong> 17 billion active parameters, 16 experts, 109 billion in total. Meta says it fits on a single H100 GPU with Int4 quantisation and has a <strong>10 million token</strong> context window.</li><li><strong>Llama 4 Maverick.</strong> 17 billion active parameters, 128 routed experts plus a shared one, 400 billion in total. Meta says it beats GPT-4o and Gemini 2.0 Flash on a broad range of widely reported benchmarks.</li><li><strong>Llama 4 Behemoth.</strong> 288 billion active parameters and nearly two trillion in total. Still in training. Meta used it as a teacher to train Maverick.</li></ul>
+<p>All three are mixture-of-experts models. Only a slice of the model works on each word, which keeps the cost down. Llama has now moved to the design DeepSeek made famous.</p>
+<p>Both released models are natively multimodal, so they take images as well as text. Scout and Maverick are on llama.com and Hugging Face, and Meta AI now runs on Llama 4 inside WhatsApp, Messenger and Instagram.</p>
+<p>My take: 10 million tokens is a huge number. That is many books' worth of text in one go. A long window on paper and reliable reading across the whole window are different things, though. I will wait for independent tests.</p>
+<p>Open weights from Meta still matter. Every lab that cannot train its own frontier model gets a new base to build on today.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://ai.meta.com/blog/llama-4-multimodal-intelligence/" rel="noopener">The Llama 4 herd, Meta AI, 5 Apr 2025</a></li><li><a href="https://techcrunch.com/2025/04/05/meta-releases-llama-4-a-new-crop-of-flagship-ai-models" rel="noopener">Meta releases Llama 4, a new crop of flagship AI models, TechCrunch, 5 Apr 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Meta</span><span>Llama</span><span>open weights</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-04-04-microsoft-at-fifty.html"><span>Day 856</span><strong>Microsoft at fifty</strong></a>
+    <a class="next" href="2025-04-06-sunday-xchange-14.html"><span>Day 858</span><strong>Sunday Xchange: a tutor, a painter and a herd</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

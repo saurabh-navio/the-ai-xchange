@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenAI's Agents API hands developers the Codex harness | The AI Xchange</title><meta name="description" content="Context management, subagents and sandboxes, with no extra fee beyond tokens and tools.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="launches">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1381</div>
+    <div class="post-meta"><a class="cat" data-c="launches" href="../archive.html#launches">Launches</a><time datetime="2026-09-11">11 September 2026</time><span>2 min read</span></div>
+    <h1>OpenAI's Agents API hands developers the Codex harness</h1>
+    <p class="dek">Context management, subagents and sandboxes, with no extra fee beyond tokens and tools.</p>
+  </header>
+  <div class="prose"><p>Yesterday OpenAI released the Agents API in public beta for all developers.</p>
+<p>What OpenAI says:</p>
+<ul><li><strong>What it is:</strong> the same harness and infrastructure behind Codex, offered as an API for building cloud agents. The harness code is open source on GitHub.</li><li><strong>Context:</strong> sessions are compacted automatically as they near their limit. Tools load on demand, and agents can call tools in parallel.</li><li><strong>Subagents:</strong> a main agent can hand independent tasks to subagents, each with its own context, running side by side.</li><li><strong>Sandboxes:</strong> OpenAI's own, your infrastructure, or partners including Blaxel, Cloudflare, Daytona, Modal and Vercel.</li><li><strong>Standards:</strong> supports MCP, custom functions and built-in tools such as web search.</li><li><strong>Price:</strong> no extra fee. You pay for tokens and tools used.</li></ul>
+<p>The harness is where most agent projects quietly fail. The model is usually fine. What breaks is everything around it: running out of context halfway through a task, tools that clutter the prompt, losing track of what a helper agent did.</p>
+<p>OpenAI offering its own tested harness lowers the bar for small teams a lot. A two-person startup in Bangalore can now get the plumbing that OpenAI's own engineers use.</p>
+<p>The trade-off is lock-in. Building on a vendor's harness makes it harder to move to another model later. The open-source code and MCP support soften that. I'd still keep your prompts, tools and test cases in your own repository, in a form you could carry elsewhere.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://openai.com/index/introducing-the-agents-api/" rel="noopener">Introducing the Agents API, OpenAI, 10 Sep 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>openai</span><span>agents</span><span>developers</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-09-10-navier-stokes.html"><span>Day 1380</span><strong>OpenAI claims a Navier-Stokes Millennium Prize solution, from 10,000 agents</strong></a>
+    <a class="next" href="2026-09-12-iphone-18-siri-ai.html"><span>Day 1382</span><strong>iPhone 18 Pro arrives with Siri AI in beta, English first</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

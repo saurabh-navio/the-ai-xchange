@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Claude Opus 4.8: more honest about its own mistakes | The AI Xchange</title><meta name="description" content="Same price, a faster mode, and a model that flags its own code problems more often.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="launches">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1276</div>
+    <div class="post-meta"><a class="cat" data-c="launches" href="../archive.html#launches">Launches</a><time datetime="2026-05-29">29 May 2026</time><span>2 min read</span></div>
+    <h1>Claude Opus 4.8: more honest about its own mistakes</h1>
+    <p class="dek">Same price, a faster mode, and a model that flags its own code problems more often.</p>
+  </header>
+  <div class="prose"><p>Yesterday Anthropic released Claude Opus 4.8.</p>
+<p>What Anthropic says:</p>
+<ul><li><strong>Price:</strong> $5 per million input tokens and $25 per million output, the same as before. A fast mode costs $10 and $50 and runs about 2.5 times faster.</li><li><strong>Honesty about its own work:</strong> Anthropic says Opus 4.8 is about four times less likely than the previous model to let flaws in its own code go unremarked.</li><li><strong>Partner results:</strong> Browserbase reports 84% on its Online-Mind2Web browsing test. Harvey says it is the first model to pass 10% on its Legal Agent Benchmark's strictest all-pass standard. Databricks reports 61% lower token costs on its tasks.</li><li><strong>Controls:</strong> an effort setting in claude.ai, so you can choose how hard it thinks.</li><li><strong>Dynamic workflows:</strong> a new way for Claude Code to run many subagents in parallel on one big job. I'll write about that tomorrow.</li></ul>
+<p>The line I care about most is the one about flagging its own mistakes. Every teacher knows the difference between a student who hands in wrong work confidently and one who writes &quot;I'm not sure about step 3.&quot; The second student is much easier to help.</p>
+<p>For agents doing long jobs, this matters more than a few benchmark points. If an agent works for an hour and quietly hides a problem, I find it later, at a worse time. If it tells me, I fix it now.</p>
+<p>The Harvey number is also worth noticing. Passing 10% on an all-pass legal standard sounds low, and it is. It shows how strict real professional work is, and how far even the best models still have to go.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.anthropic.com/news/claude-opus-4-8" rel="noopener">Introducing Claude Opus 4.8, Anthropic, 28 May 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>anthropic</span><span>claude</span><span>models</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-05-28-daily-briefs-and-attention.html"><span>Day 1275</span><strong>Daily briefs and the fight for your first ten minutes</strong></a>
+    <a class="next" href="2026-05-30-dynamic-workflows-bun.html"><span>Day 1277</span><strong>Hundreds of agents, one codebase: the Bun port</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

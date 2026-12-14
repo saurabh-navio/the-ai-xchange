@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two big open models in one day: Amazon's Ergo for code and Google's CellGemma for cells | The AI Xchange</title><meta name="description" content="A 1.1-trillion-parameter coding model you can run yourself, and a model that predicts how cells respond to drugs.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1463</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-12-02">2 December 2026</time><span>2 min read</span></div>
+    <h1>Two big open models in one day: Amazon's Ergo for code and Google's CellGemma for cells</h1>
+    <p class="dek">A 1.1-trillion-parameter coding model you can run yourself, and a model that predicts how cells respond to drugs.</p>
+  </header>
+  <div class="prose"><p>Two open-weight releases on Hugging Face caught my eye this week, from two very different worlds.</p>
+<p><strong>Amazon Ergo</strong></p>
+<ul><li><strong>Who:</strong> Amazon's Frontier Model Research team. The model card dates it 1 December.</li><li><strong>What:</strong> an open-weights model for software engineering and agent work. Text only.</li><li><strong>Size:</strong> 1.1 trillion parameters in total, 55 billion active for each token, with a 1-million-token context window.</li><li><strong>Licence:</strong> Amazon's own open-weights licence, free to use, change and redistribute, including commercially, under an acceptable use policy.</li><li><strong>Scores:</strong> 74.2 on DeepSWE. Amazon's card notes Kimi K3.1 Pro scores higher on several benchmarks.</li><li><strong>Speed and price on Amazon Bedrock:</strong> over 400 output tokens per second, at $1 per million input tokens and $3 per million output.</li><li><strong>Honest limits:</strong> it always reasons, which wastes tokens on simple tasks, and it trails the strongest closed models on first-try accuracy. Amazon recommends letting the agent test its own changes.</li></ul>
+<p><strong>Google CellGemma</strong></p>
+<ul><li><strong>What:</strong> a research model from Google DeepMind that predicts how cells respond to things like drugs, gene knockdowns and immune signals.</li><li><strong>Built on:</strong> Gemma 4 E4B, with about 20,000 human gene names added as single tokens.</li><li><strong>Trained on:</strong> large public single-cell RNA datasets, then fine-tuned on 10 public perturbation datasets.</li><li><strong>Licence:</strong> Apache 2.0.</li><li><strong>Results:</strong> better than a simple baseline on every held-out split listed, sometimes by a lot (0.56 against 0.26 on one), sometimes barely.</li><li><strong>Limit:</strong> &quot;intended strictly for research purposes and must not be used for clinical diagnosis.&quot; Predictions need lab checks.</li></ul>
+<p>CellGemma is the one that excites the biotech student in me. Testing how a cell reacts to a drug costs time and money for every single experiment. A model that ranks which genes will likely change, before you touch a pipette, helps a lab choose which experiments are worth running.</p>
+<p>Ergo matters for a different reason: a trillion-parameter coding model with open weights means companies can run serious coding agents without sending their code anywhere.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/Amazon-FMR/Ergo" rel="noopener">Ergo, Amazon on Hugging Face</a></li><li><a href="https://huggingface.co/google/cellgemma-e4b" rel="noopener">CellGemma E4B, Google on Hugging Face</a></li></ul>
+</aside></div>
+  <p class="tags"><span>amazon</span><span>google</span><span>open-models</span><span>biology</span><span>coding</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-12-01-state-of-open-source-fall-2026.html"><span>Day 1462</span><strong>Hugging Face's state of open source: two to five months behind, and much cheaper</strong></a>
+    <a class="next" href="2026-12-03-post-quantum-now.html"><span>Day 1464</span><strong>The NSA says move to post-quantum cryptography now. Big Tech agrees.</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

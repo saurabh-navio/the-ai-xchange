@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NVIDIA's Nemotron 3.5 Lightning: 3 billion active parameters, a million-token context | The AI Xchange</title><meta name="description" content="A small hybrid mixture-of-experts model in 4-bit form, ready for one GPU.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1352</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2026-08-13">13 August 2026</time><span>2 min read</span></div>
+    <h1>NVIDIA's Nemotron 3.5 Lightning: 3 billion active parameters, a million-token context</h1>
+    <p class="dek">A small hybrid mixture-of-experts model in 4-bit form, ready for one GPU.</p>
+  </header>
+  <div class="prose"><p>On Tuesday NVIDIA published Nemotron 3.5 Lightning on Hugging Face, in an NVFP4 version that stores weights in 4 bits.</p>
+<p>From the model page:</p>
+<ul><li><strong>Design:</strong> a hybrid of Mamba-2, mixture-of-experts and attention layers, with multi-token prediction.</li><li><strong>Size:</strong> 30 billion parameters in total, 3 billion active per token.</li><li><strong>Context:</strong> up to one million tokens.</li><li><strong>Licence:</strong> OpenMDW-1.1, which NVIDIA says is ready for commercial use.</li><li><strong>Hardware:</strong> Blackwell (DGX Spark, GB200, RTX 5090), Hopper and Ampere. DGX Spark or a single H100 is enough.</li><li><strong>Languages:</strong> English and code, plus Spanish, French, German, Italian and Japanese.</li><li><strong>NVIDIA's own numbers for the 4-bit version:</strong> MMLU-Pro 81.62, GPQA Diamond 75.57, SWE-bench Verified 52.80. NVIDIA says these sit close to the full-precision version.</li></ul>
+<p>As this blog has covered, NVIDIA released the giant Nemotron 3 Ultra in June. Lightning is the other end of the range: small, quick and cheap to run.</p>
+<p>Two things stand out. First, 3 billion active parameters means each token costs about as much as a small model while drawing on a larger one. Second, NVIDIA ships it already in 4-bit form, tested, rather than leaving the community to squeeze it down and hope.</p>
+<p>One gap for us in India: no Indian languages in the list. For a model aimed at chatbots and agents, that's a real limit for the people I teach.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4" rel="noopener">NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4, NVIDIA on Hugging Face, 11 Aug 2026</a></li><li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16" rel="noopener">NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16, NVIDIA on Hugging Face, 4 Jun 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>nvidia</span><span>nemotron</span><span>open-weights</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-08-12-daybreak-cyber.html"><span>Day 1351</span><strong>OpenAI's GPT-5.6-Cyber is built to find zero-days, for vetted defenders only</strong></a>
+    <a class="next" href="2026-08-14-grok-4-6.html"><span>Day 1353</span><strong>Grok 4.6 arrives from a company with a new name</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

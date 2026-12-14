@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anthropic says it cut copied reasoning by 10 to 100 times | The AI Xchange</title><meta name="description" content="How distillation attacks work, and what Anthropic gave up to stop them.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="business">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1414</div>
+    <div class="post-meta"><a class="cat" data-c="business" href="../archive.html#business">Business</a><time datetime="2026-10-14">14 October 2026</time><span>2 min read</span></div>
+    <h1>Anthropic says it cut copied reasoning by 10 to 100 times</h1>
+    <p class="dek">How distillation attacks work, and what Anthropic gave up to stop them.</p>
+  </header>
+  <div class="prose"><p>Anthropic published a post on 12 October about &quot;distillation attacks&quot;: covert, large-scale efforts to copy one model's abilities into another without permission, often through networks of fake accounts.</p>
+<p><strong>What Anthropic reports:</strong></p>
+<ul><li><strong>Why reasoning matters:</strong> a model trained on Claude's summarised reasoning scored 71.8% on SWE-bench Verified. Trained on full reasoning, 80.4%. The full thinking is what's worth stealing.</li><li><strong>Scale:</strong> attackers used proxy networks with hundreds of thousands of accounts. One managed more than 20,000 at once.</li><li><strong>Defenses:</strong> reasoning is now visible only to the organisation that made the request; a classifier blocks extraction attempts with a false positive rate under 0.1%; and suspected distillers face stricter limits and bans.</li><li><strong>Result:</strong> Anthropic estimates the reasoning tokens extracted on its platform fell 10 to 100 times or more.</li></ul>
+<p>Anthropic names specific Chinese labs in the post. Those are its claims, and I can't check them, so I'll leave the accusations to the companies and courts.</p>
+<p>What I find honest is the cost. Anthropic says it turned away meaningful revenue and trillions of tokens of paying traffic, and some legitimate developers had to change their code.</p>
+<p>There's a teaching parallel. When I write a good practice paper, I don't mind students learning from it. I mind when a coaching centre photocopies it, removes my name and sells it. The line between learning from someone and copying them has always been blurry. Distillation is that fight at internet scale.</p>
+<p>Anthropic calls it a &quot;cat-and-mouse&quot; game, and says the whole industry needs to help. That's probably right.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://www.anthropic.com/news/distillation-defenses" rel="noopener">Strengthening our defenses against distillation attacks, Anthropic, 12 Oct 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>anthropic</span><span>security</span><span>distillation</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-10-13-muse-wonder.html"><span>Day 1413</span><strong>Meta's Muse Wonder models are built for agent work</strong></a>
+    <a class="next" href="2026-10-15-claude-google-workspace.html"><span>Day 1415</span><strong>Claude now works inside Google Docs, Sheets and Slides</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DeepSeek's odd idea: read text as pictures | The AI Xchange</title><meta name="description" content="DeepSeek-OCR compresses pages into images and gets most of the text back, using far fewer tokens. It could change how models handle long documents.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="research">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1056</div>
+    <div class="post-meta"><a class="cat" data-c="research" href="../archive.html#research">Research</a><time datetime="2025-10-21">21 October 2025</time><span>2 min read</span></div>
+    <h1>DeepSeek's odd idea: read text as pictures</h1>
+    <p class="dek">DeepSeek-OCR compresses pages into images and gets most of the text back, using far fewer tokens. It could change how models handle long documents.</p>
+  </header>
+  <div class="prose"><p>DeepSeek published a paper called <strong>&quot;DeepSeek-OCR: Contexts Optical Compression.&quot;</strong> OCR means reading text from images. But the interesting part isn't OCR. It's the question behind it.</p>
+<p>From the paper's abstract:</p>
+<ul><li>When the text is compressed by <strong>less than 10 times</strong> into &quot;vision tokens&quot;, the model recovers it with about <strong>97% precision</strong>.</li><li>At <strong>20 times</strong> compression, accuracy drops to about <strong>60%</strong>.</li><li>It beats an existing OCR model, GOT-OCR2.0, using <strong>only 100 vision tokens</strong> per page, and another, MinerU2.0, using <strong>fewer than 800</strong>, where MinerU uses over 6,000.</li><li>One A100 GPU can process <strong>more than 200,000 pages a day</strong>.</li></ul>
+<p>Here's why this is clever.</p>
+<p>A language model reads text as tokens, roughly pieces of words. A long document means a lot of tokens, and more tokens means more cost and more memory. DeepSeek's question: what if you turn the page into an image, and let the model &quot;see&quot; it instead? An image of a page can be represented with far fewer tokens than the words on it.</p>
+<p>It's like the difference between reading every word of a textbook page and glancing at it to remember what was there. The glance is cheaper. You lose some detail, but you keep most of it.</p>
+<p>The 10x and 20x numbers are the honest part. At 10x, you lose very little. At 20x, you lose a lot. The authors say the idea may help with &quot;historical long-context compression and memory forgetting mechanisms in LLMs.&quot; Imagine recent context kept sharp and older context kept as a blurrier picture, a bit like human memory.</p>
+<p>I don't know if this becomes standard. But it's the kind of idea I enjoy most. Not bigger. Smarter.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://arxiv.org/abs/2510.18234" rel="noopener">DeepSeek-OCR: Contexts Optical Compression, Haoran Wei et al., arXiv, 21 Oct 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>DeepSeek</span><span>OCR</span><span>vision</span><span>compression</span><span>papers</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-10-20-write-your-own-skills.html"><span>Day 1055</span><strong>Write down how you work. The AI will thank you.</strong></a>
+    <a class="next" href="2025-10-22-chatgpt-atlas.html"><span>Day 1057</span><strong>ChatGPT Atlas: OpenAI builds a web browser</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

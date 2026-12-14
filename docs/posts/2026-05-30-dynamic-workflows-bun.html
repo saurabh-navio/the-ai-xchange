@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hundreds of agents, one codebase: the Bun port | The AI Xchange</title><meta name="description" content="Claude Code's dynamic workflows and a rewrite of about 750,000 lines.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="launches">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1277</div>
+    <div class="post-meta"><a class="cat" data-c="launches" href="../archive.html#launches">Launches</a><time datetime="2026-05-30">30 May 2026</time><span>2 min read</span></div>
+    <h1>Hundreds of agents, one codebase: the Bun port</h1>
+    <p class="dek">Claude Code's dynamic workflows and a rewrite of about 750,000 lines.</p>
+  </header>
+  <div class="prose"><p>Alongside Opus 4.8, Anthropic introduced dynamic workflows in Claude Code.</p>
+<p>What Anthropic says:</p>
+<ul><li><strong>What it does:</strong> Claude plans a large job, then runs it across tens to hundreds of subagents working in parallel, checking and combining their work.</li><li><strong>The example:</strong> Jarred Sumner used it to port Bun, the JavaScript runtime, from the Zig language to Rust. About 750,000 lines of code. 99.8% of the existing tests passed. It took 11 days from first commit to merge.</li><li><strong>An honest note:</strong> the Rust version was not yet running in production at the time of the post.</li><li><strong>Who gets it:</strong> generally available on Pro, Max, Team and Enterprise plans.</li></ul>
+<p>Rewriting a large codebase in a different language is one of the most feared jobs in software. It's long, boring, risky, and nobody gets praised for it. Teams put it off for years.</p>
+<p>What makes this example convincing is the tests. The existing test suite is the referee. If 99.8% of tests pass, the new code behaves almost exactly like the old code. Without good tests, a port like this would be impossible to trust, by humans or agents.</p>
+<p>That's my lesson for anyone building with agents: write tests first. Tests are how you supervise work you didn't do yourself. They turn &quot;I hope this is right&quot; into &quot;I can check this is right.&quot;</p>
+<p>The &quot;not yet in production&quot; line deserves credit too. Passing tests is not the same as surviving real users. I'm glad the post says so.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://claude.com/blog/introducing-dynamic-workflows-in-claude-code" rel="noopener">Introducing dynamic workflows in Claude Code, Anthropic, 28 May 2026</a></li><li><a href="https://www.anthropic.com/news/claude-opus-4-8" rel="noopener">Introducing Claude Opus 4.8, Anthropic, 28 May 2026</a></li></ul>
+</aside></div>
+  <p class="tags"><span>anthropic</span><span>claude-code</span><span>agents</span><span>coding</span></p>
+  <nav class="pager">
+    <a class="prev" href="2026-05-29-claude-opus-4-8.html"><span>Day 1276</span><strong>Claude Opus 4.8: more honest about its own mistakes</strong></a>
+    <a class="next" href="2026-05-31-sunday-xchange-74.html"><span>Day 1278</span><strong>Sunday Xchange: Opus 4.8, a 750,000-line port and translation on a phone</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

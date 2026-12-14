@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gemma 3n: a big model in a small phone | The AI Xchange</title><meta name="description" content="Google's Gemma 3n runs on as little as 2GB of memory, handles images and audio, and covers 140 languages for text.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="open-source">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>939</div>
+    <div class="post-meta"><a class="cat" data-c="open-source" href="../archive.html#open-source">Open Source</a><time datetime="2025-06-26">26 June 2025</time><span>2 min read</span></div>
+    <h1>Gemma 3n: a big model in a small phone</h1>
+    <p class="dek">Google's Gemma 3n runs on as little as 2GB of memory, handles images and audio, and covers 140 languages for text.</p>
+  </header>
+  <div class="prose"><p>Two weeks ago I wrote that the real on-device story for India would come when good small models run on ordinary phones. Google's full release of <strong>Gemma 3n</strong> is a real step. From Google's developer guide:</p>
+<ul><li>Two sizes, <strong>E2B</strong> and <strong>E4B</strong>. Their raw parameter counts are 5B and 8B, but they run with as little as <strong>2GB</strong> and <strong>3GB</strong> of memory.</li><li><strong>E4B</strong> scores <strong>over 1300 on LMArena</strong>, which Google says makes it the first model under 10 billion parameters to do so.</li><li>It takes <strong>text, images, audio and video</strong> as input.</li><li><strong>140 languages</strong> for text, and <strong>35</strong> for multimodal understanding.</li><li>A new vision encoder, <strong>MobileNet-V5</strong>, runs at up to <strong>60 frames per second</strong> on a Pixel.</li><li>An audio encoder based on Google's <strong>Universal Speech Model</strong>.</li></ul>
+<p>The clever part is an architecture called <strong>MatFormer</strong>. Google compares it to Matryoshka dolls: &quot;a larger model contains smaller, fully functional versions of itself.&quot; As I understand it, the bigger model carries a working smaller one inside it, so developers can choose the size that suits the device.</p>
+<p>Why I'm excited:</p>
+<p><strong>Memory, not parameters, is what matters on a phone.</strong> A model that fits in 2GB can run on many mid-range Android phones, not just flagships.</p>
+<p><strong>Audio input matters for learning.</strong> A student can speak a question instead of typing it. For younger kids, or anyone more comfortable speaking than writing, that is huge.</p>
+<p><strong>140 languages is the right ambition.</strong> I'll want to test how well it handles Hindi and Kannada before I recommend it to anyone. But the starting point is promising.</p>
+<p>It's open, so developers can build with it today. The offline tutor I wished for two weeks ago just got a lot more realistic. Someone please build it.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/" rel="noopener">Introducing Gemma 3n: The developer guide, Google Developers Blog, 26 Jun 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>Google</span><span>Gemma</span><span>on-device</span><span>open models</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-06-25-gemini-cli.html"><span>Day 938</span><strong>Gemini CLI, free in your terminal</strong></a>
+    <a class="next" href="2025-06-27-two-copyright-rulings.html"><span>Day 940</span><strong>Two judges, two AI copyright rulings</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

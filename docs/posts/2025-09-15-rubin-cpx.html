@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rubin CPX: a chip just for reading long inputs | The AI Xchange</title><meta name="description" content="NVIDIA is building a GPU for the first half of every AI answer: taking in the whole codebase or video before generating a word.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="The AI Xchange" href="../feed.xml">
+</head>
+<body class="is-post" data-cat="launches">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap nav-in">
+  <a class="mark" href="../index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <nav><a href="../archive.html">Archive</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+</div></header>
+<main id="main"><div class="progress"></div>
+<article class="post wrap">
+  <header class="post-head">
+    <div class="dayno" aria-hidden="true"><span>Day</span>1020</div>
+    <div class="post-meta"><a class="cat" data-c="launches" href="../archive.html#launches">Launches</a><time datetime="2025-09-15">15 September 2025</time><span>2 min read</span></div>
+    <h1>Rubin CPX: a chip just for reading long inputs</h1>
+    <p class="dek">NVIDIA is building a GPU for the first half of every AI answer: taking in the whole codebase or video before generating a word.</p>
+  </header>
+  <div class="prose"><p>Last week NVIDIA announced <strong>Rubin CPX</strong>, &quot;a new class of GPU designed for massive-context inference.&quot; From NVIDIA:</p>
+<ul><li>It's built for AI that has to handle <strong>million-token</strong> inputs, such as large software projects and <strong>generative video</strong>. NVIDIA says an hour of video can need up to a million tokens.</li><li>Up to <strong>30 petaflops</strong> of compute at NVFP4 precision, with <strong>128GB of GDDR7</strong> memory.</li><li>A full <strong>Vera Rubin NVL144 CPX</strong> rack delivers <strong>8 exaflops</strong> of AI compute, which NVIDIA says is 7.5x its current GB300 NVL72 systems.</li><li>NVIDIA claims companies could earn <strong>$5 billion in token revenue for every $100 million</strong> invested.</li><li>Expected availability: <strong>end of 2026</strong>.</li><li>Early names include <strong>Cursor</strong>, <strong>Runway</strong> and <strong>Magic</strong>, which says it works with a 100-million-token context window.</li></ul>
+<p>Here's the idea in plain words.</p>
+<p>When you ask an AI model something, it does two kinds of work. First it <strong>reads</strong> everything you gave it: your question, the documents, the code, the video. Then it <strong>writes</strong> the answer, one token at a time.</p>
+<p>Those two jobs stress a chip differently. Reading a huge input needs lots of raw compute. Writing the answer needs fast memory. Rubin CPX is designed for the reading part, so other chips can focus on the writing part.</p>
+<p>It's like a restaurant kitchen. One station does all the prep, chopping a mountain of vegetables. Another does the final cooking, plate by plate. A kitchen with separate stations serves more people than one where every cook does everything.</p>
+<p>Why build this now? Because inputs are getting enormous. Coding agents read whole repositories. Video models deal with hours of footage. Long context used to be a nice feature. It's becoming the main workload.</p>
+<p>The revenue claim is NVIDIA's own marketing, so treat it carefully. But the direction is clear: AI hardware is specialising, just as the software has.</p>
+<aside class="sources">
+<h2>Sources</h2>
+<ul><li><a href="https://nvidianews.nvidia.com/news/nvidia-unveils-rubin-cpx-a-new-class-of-gpu-designed-for-massive-context-inference" rel="noopener">NVIDIA Unveils Rubin CPX: A New Class of GPU Designed for Massive-Context Inference, NVIDIA, 9 Sep 2025</a></li></ul>
+</aside></div>
+  <p class="tags"><span>NVIDIA</span><span>chips</span><span>context windows</span><span>inference</span></p>
+  <nav class="pager">
+    <a class="prev" href="2025-09-14-sunday-xchange-37.html"><span>Day 1019</span><strong>Sunday Xchange: money, chips and children</strong></a>
+    <a class="next" href="2025-09-16-gpt-5-codex.html"><span>Day 1021</span><strong>GPT-5-Codex worked for seven hours on its own</strong></a>
+  </nav>
+</article></main>
+<footer class="foot"><div class="wrap foot-in">
+  <p class="foot-big">One note on AI, every day.</p>
+  <p>Written by Saurabh in Bangalore. Every news line links to the page it came from.</p>
+  <p><a href="../archive.html">Archive</a> <a href="../about.html">About</a> <a href="../feed.xml">RSS</a></p>
+</div></footer>
+<script src="../assets/posts.js"></script>
+<script src="../assets/app.js"></script>
+</body>
+</html>

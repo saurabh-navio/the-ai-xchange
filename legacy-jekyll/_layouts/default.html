@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ page.subtitle | default: site.description | strip_html | truncate: 160 }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% feed_meta %}
+</head>
+<body>
+<header class="site-head">
+  <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-name">The AI Xchange</span><span class="brand-sep">/</span><span class="brand-tag">a daily note on AI</span></a>
+  <nav>
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/archive/' | relative_url }}">Archive</a>
+    <a href="{{ '/categories/' | relative_url }}">Categories</a>
+    <a href="{{ '/about/' | relative_url }}">About</a>
+  </nav>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="site-foot">
+  <p>{{ site.description }}</p>
+  <nav>
+    <a href="{{ '/archive/' | relative_url }}">Archive</a>
+    <a href="{{ '/categories/' | relative_url }}">Categories</a>
+    <a href="{{ '/about/' | relative_url }}">About</a>
+    <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+  </nav>
+  <p class="small">© {{ site.time | date: "%Y" }} Saurabh. Every news line links to its source.</p>
+</footer>
+</body>
+</html>
