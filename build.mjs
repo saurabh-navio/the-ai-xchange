@@ -195,17 +195,24 @@ const ROOTS = [
   ['Vani Board', 'A voice-first maths and physics board I built at the Wispr Flow x Scaler hackathon. A teacher speaks in English, Hindi, Bengali, Gujarati or Punjabi, and the maths lands on the board.'],
   ['AI research', 'Where I am heading. The question I keep coming back to is how a system comes to learn what it learns.'],
 ];
-const WHY = [
-  'Fermentation and machine learning have more in common than either industry admits. In both, you set the conditions, feed the system and wait for something you cannot see to do its work. Then you learn, carefully, to read what it did.',
-  'The AI Xchange is me doing that reading, in public. One note every day from 1 January 2025, and a few longer pieces on how we got here from the night ChatGPT launched in November 2022.',
-  'I write as a teacher and as someone who runs small businesses, so my test for any launch is a plain one: what changes in a classroom, a kitchen or a small company on Monday morning?',
+const STORY = [
+  'The order went out at two in the morning. A small program I had written at a hackathon a few days earlier, and then forgotten, sent a message to one of our suppliers on WhatsApp, in a mix of Kannada and English. Flour. Sugar. The usual. Nobody on my team saw it go. We found out the next morning, when the stock was already sitting in the cafe: the right quantities, from the right vendor, and nobody had approved a thing.',
+  'I stood there longer than I needed to. It was not the cleverness that held me. It was how little cleverness it had taken. The model was the easy part. The real work was everything I had done, without quite noticing, to make my small corner of the world readable to a machine: suppliers in a list, reorder levels in code, a phone number it could talk through.',
+  'I should not have been surprised. I trained first as a biotechnologist, and biotechnology is mostly the patience of waiting for something invisible to do its work. You set the conditions. You feed the culture. You wait. Then you learn, slowly, to read what it did.',
+  'For my first decade after that, the invisible things I worked with were yeast and bread improvers. I sold them for Rich Products, AB Mauri and Bakels, on a map that ran from Pune to Punjab to the Northeast, and I learnt how a bakery owner decides, at five in the morning, whether your product earns a second order. Then I crossed the counter and started my own: Federal Ingredients in Delhi, and Edible Titans in Bengaluru, which runs food outlets on office campuses and in housing communities. BRWeNA, the kombucha company I co-founded, is where the training finally caught up with the career. A living culture, starter cultures and pH strips, and a great deal of measuring.',
+  'All this while, I taught. Physics, maths and applied maths, to students from Class VII to the JEE and NEET years. Teaching shows you where understanding breaks, and it is almost never at the answer. It is at a step: the sign that flipped, the unit that went missing, the line a student skipped because it looked obvious. So when I founded ClayTex AI Labs to build AI tools for classrooms, the first one was Step Marks. It marks an answer sheet step by step, the way a board examiner does, so a student can see exactly where each mark was won and where it was lost.',
+  "It is also why I built Vani Board. Every minute a teacher spends writing on the board is a minute with their back to the class. In the five-hour finale of the Wispr Flow x Scaler hackathon, on Scaler's campus in Electronic City, I made a board that listens instead. The teacher says a circuit, and the wiring draws itself and the current is worked out. The teacher asks for benzene, and it arrives as a 3D model you can turn. The teacher speaks an equation in English, Hindi, Bengali, Gujarati or Punjabi, even all of them in one sentence, and it is typeset and solved, line by line.",
+  'Somewhere in all of this, my question changed. I stopped asking only what these systems can do, and started asking how they come to know what they know. What happens inside a model, between the question and the answer, is the work I want to spend the next part of my life on.',
+  'This blog is how I am getting there. One note every day from 1 January 2025, counting from the night ChatGPT launched on 30 November 2022. I read the news where it was made, and I write down what it means for a classroom, a kitchen or a small company. Some days it is a model launch. Some days it is a strike, or a lawsuit, or a quiet paper that will matter in five years.',
+  'A culture in a jar. A sheet of answers with one step missing. A machine that orders flour at two in the morning. I have spent my working life learning to read things that cannot explain themselves. This is me, still reading.',
 ];
+
 const first = posts[0];
 const about = `<section class="ab-hero"><div class="wrap ab-in">
   <div class="ab-copy">
     <p class="ab-kicker">Day <strong>${lead.day}</strong> of reading the AI era</p>
     <h1 class="split">${words("Hi, I'm Saurabh.")}</h1>
-    <p class="ab-lede">Biotechnologist by degree, food man by trade, physics teacher by habit. I build things that ferment and things that learn, from Bengaluru. Since the night ChatGPT launched, I have been reading the AI era one day at a time, and this is where I write it down.</p>
+    <p class="ab-lede">Biotechnologist, food entrepreneur, physics teacher, builder of small AI tools. I have spent my life learning to read things that cannot explain themselves: dough, a living culture in a jar, a student&#39;s answer sheet. Now I am learning to read machines that learn.</p>
     <p class="ab-cta"><a class="btn inv" href="posts/${lead.file}">Read today's note</a><a class="btn inv ghost" href="posts/${first.file}">Start from day one</a></p>
   </div>
   <figure class="ab-photo" data-dots="assets/img/saurabh-dots.png">
@@ -214,12 +221,12 @@ const about = `<section class="ab-hero"><div class="wrap ab-in">
     <figcaption><button type="button" class="ab-toggle" aria-pressed="false">Show the photo</button><span>Drawn in dots, like every screen you read this on.</span></figcaption>
   </figure>
 </div></section>
+<section class="ab-story wrap"><h2 class="ab-h" data-reveal><span>The long version</span></h2>
+  <div class="prose">${STORY.map((t, i) => `<p${i === 0 ? ' class="first"' : i === STORY.length - 1 ? ' class="last"' : ''}>${t}</p>`).join('')}</div></section>
 <section class="ab-roots dark"><div class="wrap">
-  <h2 class="ab-h" data-reveal><span>Where I'm coming from</span></h2>
+  <h2 class="ab-h" data-reveal><span>The short version</span></h2>
   <ol class="ab-rows" data-reveal>${ROOTS.map(([k, v]) => `<li><span class="ab-k">${k}</span><span class="ab-v">${v}</span></li>`).join('')}</ol>
 </div></section>
-<section class="ab-why wrap"><h2 class="ab-h" data-reveal><span>Why a note every day</span></h2>
-  <div class="prose" data-reveal>${WHY.map(t => `<p>${t}</p>`).join('')}</div></section>
 <section class="ab-rules wrap" data-reveal><div class="prose">${md(fs.readFileSync('content/about.md', 'utf8'))}</div>
   <p class="ab-count"><b>${posts.length}</b> notes so far, and one more tomorrow.</p></section>
 <section class="ab-shelves wrap"><h2 class="ab-h" data-reveal><span>The six shelves</span></h2>

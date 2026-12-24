@@ -335,3 +335,8 @@ a { color: inherit; }
   .cursor { display: none; }
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
+.ab-story { padding: 104px 0 96px; }
+.ab-story .prose p { font-size: 22px; line-height: 1.75; }
+.ab-story .prose p.first::first-letter { float: left; font: 900 5.4em/.78 var(--display); font-stretch: 70%; margin: .06em .1em 0 0; }
+.ab-story .prose p.last { font-style: italic; font-size: 26px; line-height: 1.55; margin-top: 2em; padding-top: 1.2em; border-top: 1.5px solid var(--black); }
+@media (max-width: 640px) { .ab-story { padding: 64px 0; } .ab-story .prose p { font-size: 19px; } .ab-story .prose p.last { font-size: 22px; } }
