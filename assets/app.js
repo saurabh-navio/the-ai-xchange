@@ -157,6 +157,62 @@
   }), { rootMargin: '0px 0px -12% 0px' });
   document.querySelectorAll('[data-reveal]').forEach(el => (io && !reduce ? io.observe(el) : el.classList.add('in')));
 
+  // About page: the portrait redrawn as halftone dots, which grow in from the face.
+  const fig = document.querySelector('[data-dots]');
+  if (fig) {
+    const img = new Image(), cv = fig.querySelector('canvas'), btn = fig.querySelector('.ab-toggle');
+    const ctx = cv.getContext('2d');
+    let dots = [], t0 = 0, px = -1e4, py = -1e4, raf = 0;
+    const build = () => {
+      const w = fig.clientWidth, h = fig.clientHeight, dpr = Math.min(devicePixelRatio || 1, 2);
+      cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      const cols = w < 420 ? 64 : 96, step = w / cols, rows = Math.ceil(h / step);
+      const o = document.createElement('canvas'); o.width = cols; o.height = rows;
+      const oc = o.getContext('2d'); oc.drawImage(img, 0, 0, cols, rows);
+      const d = oc.getImageData(0, 0, cols, rows).data;
+      dots = [];
+      for (let y = 0; y < rows; y++) for (let x = 0; x < cols; x++) {
+        const l = d[(y * cols + x) * 4] / 255;
+        if (l > .94) continue;
+        const cx = (x + .5) * step, cy = (y + .5) * step;
+        dots.push({ cx, cy, r: Math.pow(1 - l, .85) * step * .6, delay: Math.hypot(cx / w - .5, cy / h - .36) * 1400 });
+      }
+    };
+    const draw = now => {
+      const t = reduce ? 1e9 : now - t0;
+      ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, cv.width, cv.height);
+      ctx.fillStyle = '#000'; ctx.beginPath();
+      let busy = false;
+      for (const p of dots) {
+        let k = Math.min(1, Math.max(0, (t - p.delay) / 700));
+        if (k < 1) busy = true;
+        k = 1 - Math.pow(1 - k, 3);
+        const near = Math.hypot(p.cx - px, p.cy - py);
+        const lens = near < 90 ? 1 + .55 * (1 - near / 90) : 1;
+        const r = p.r * k * lens;
+        if (r > .2) { ctx.moveTo(p.cx + r, p.cy); ctx.arc(p.cx, p.cy, r, 0, 6.2832); }
+      }
+      ctx.fill();
+      raf = busy ? requestAnimationFrame(draw) : 0;
+    };
+    const kick = () => { if (!raf) raf = requestAnimationFrame(draw); };
+    const start = () => {
+      try { build(); } catch (e) { return; }
+      fig.classList.add('dots'); t0 = performance.now(); kick();
+    };
+    img.onload = start; img.src = fig.dataset.dots;
+    btn.addEventListener('click', () => {
+      const on = fig.classList.toggle('photo');
+      btn.setAttribute('aria-pressed', on);
+      btn.textContent = on ? 'Show the dots' : 'Show the photo';
+    });
+    if (!reduce) cv.addEventListener('pointermove', e => {
+      const b = cv.getBoundingClientRect(); px = e.clientX - b.left; py = e.clientY - b.top; kick();
+    });
+    cv.addEventListener('pointerleave', () => { px = py = -1e4; kick(); });
+    let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (fig.classList.contains('dots')) { build(); t0 = -1e9; kick(); } }, 150); });
+  }
+
   // Cursor that inverts what it passes over, for mouse users.
   if (!reduce && matchMedia('(hover: hover) and (pointer: fine)').matches) {
     const c = document.createElement('div');

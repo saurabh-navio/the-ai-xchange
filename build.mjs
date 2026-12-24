@@ -177,7 +177,44 @@ const archive = `<section class="page-head wrap"><h1 class="split">${words('Ever
 fs.writeFileSync(`${OUT}/archive.html`, page({ title: `Archive | ${SITE.title}`, desc: 'Every note on The AI Xchange.', root: '', body: archive, cls: 'is-archive' }));
 
 // About
-const about = `<article class="post wrap about"><div class="prose">${md(fs.readFileSync('content/about.md', 'utf8'))}</div></article>`;
+const SHELF_LINES = {
+  Launches: 'New models and products, the day they ship.',
+  Research: 'Papers and studies, in plain words.',
+  'Open Source': 'What you can download and run yourself.',
+  People: 'The people building AI, using it, and pushing back.',
+  Business: 'Money, chips, law and policy.',
+  Xchange: 'My own takes, and the Sunday roundup.',
+};
+const ROOTS = [
+  ['Teaching', 'Physics, maths and applied maths, from Class VII to the JEE and NEET years.'],
+  ['Biotechnology', 'What I studied first, before teaching and business.'],
+  ['Food business', 'More than a decade of working in food businesses.'],
+  ['AI research', 'Where I am heading next.'],
+];
+const first = posts[0];
+const about = `<section class="ab-hero"><div class="wrap ab-in">
+  <div class="ab-copy">
+    <p class="ab-kicker">Day <strong>${lead.day}</strong> of reading the AI era</p>
+    <h1 class="split">${words("Hi, I'm Saurabh.")}</h1>
+    <p class="ab-lede">I teach physics and maths in Bangalore. Since the night ChatGPT launched, I have been reading the AI era one day at a time and writing down what I learn, in public, so you can learn it with me.</p>
+    <p class="ab-cta"><a class="btn inv" href="posts/${lead.file}">Read today's note</a><a class="btn inv ghost" href="posts/${first.file}">Start from day one</a></p>
+  </div>
+  <figure class="ab-photo" data-dots="assets/img/saurabh-dots.png">
+    <img src="assets/img/saurabh.jpg" srcset="assets/img/saurabh-600.jpg 600w, assets/img/saurabh.jpg 900w" sizes="(max-width: 900px) 90vw, 460px" width="900" height="1107" alt="Portrait of Saurabh, in black and white">
+    <canvas aria-hidden="true"></canvas>
+    <figcaption><button type="button" class="ab-toggle" aria-pressed="false">Show the photo</button><span>Drawn in dots, like every screen you read this on.</span></figcaption>
+  </figure>
+</div></section>
+<section class="ab-roots dark"><div class="wrap">
+  <h2 class="ab-h" data-reveal><span>Where I'm coming from</span></h2>
+  <ol class="ab-rows" data-reveal>${ROOTS.map(([k, v]) => `<li><span class="ab-k">${k}</span><span class="ab-v">${v}</span></li>`).join('')}</ol>
+</div></section>
+<section class="ab-rules wrap" data-reveal><div class="prose">${md(fs.readFileSync('content/about.md', 'utf8'))}</div>
+  <p class="ab-count"><b>${posts.length}</b> notes so far, and one more tomorrow.</p></section>
+<section class="ab-shelves wrap"><h2 class="ab-h" data-reveal><span>The six shelves</span></h2>
+  <ul class="ab-shelf-list" data-reveal>${CATS.map(c => `<li><a href="archive.html#${slugify(c)}" data-c="${slugify(c)}"><i aria-hidden="true"></i><strong>${c}</strong><span>${SHELF_LINES[c] || ''}</span><em>${counts.find(x => x[0] === c)?.[1] || 0} notes</em></a></li>`).join('')}</ul>
+</section>
+`;
 fs.writeFileSync(`${OUT}/about.html`, page({ title: `About | ${SITE.title}`, desc: 'About Saurabh and The AI Xchange.', root: '', body: about, cls: 'is-about' }));
 
 // Data for the day grids and search
