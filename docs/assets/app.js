@@ -8,12 +8,13 @@
   // Day grid: one row per month, one square per day.
   function buildGrid(el) {
     if (!POSTS.length) return;
-    const first = POSTS[0].d, last = POSTS[POSTS.length - 1].d;
+    // Grids start at the first daily note (1 Jan 2025); the older essays live in the lists.
+    const first = (POSTS.find(p => p.d >= '2025-01-01') || POSTS[0]).d, last = POSTS[POSTS.length - 1].d;
     let y = +first.slice(0, 4), m = +first.slice(5, 7);
     const endY = +last.slice(0, 4), endM = +last.slice(5, 7);
     const rows = [];
     while (y < endY || (y === endY && m <= endM)) { rows.push([y, m]); if (++m > 12) { m = 1; y++; } }
-    if (el.dataset.grid === 'hero') rows.reverse();
+    rows.reverse();
     let i = 0;
     const frag = document.createDocumentFragment();
     rows.forEach(([yy, mm]) => {
@@ -21,7 +22,7 @@
       row.className = 'dg-row';
       const label = document.createElement('span');
       label.className = 'dg-m';
-      label.textContent = MONTHS[mm - 1] + (mm === 1 || rows.length < 4 ? ` ’${String(yy).slice(2)}` : '');
+      label.textContent = MONTHS[mm - 1] + (mm === 1 || (yy === rows[0][0] && mm === rows[0][1]) ? ` ’${String(yy).slice(2)}` : '');
       row.appendChild(label);
       const days = new Date(yy, mm, 0).getDate();
       for (let d = 1; d <= 31; d++) {
@@ -36,6 +37,7 @@
           cell.style.setProperty('--i', i++);
           cell.setAttribute('aria-label', `Day ${p.n}: ${p.t}`);
           cell._post = p;
+          if (p === POSTS[POSTS.length - 1]) cell.classList.add('now');
         }
         row.appendChild(cell);
       }
@@ -125,5 +127,53 @@
     addEventListener('scroll', update, { passive: true });
     addEventListener('resize', update);
     update();
+  }
+  // Odometer: the day number rolls up to today.
+  document.querySelectorAll('[data-odo]').forEach(el => {
+    if (reduce) return;
+    const n = el.textContent.trim();
+    el.textContent = '';
+    const sr = document.createElement('span');
+    sr.className = 'sr';
+    sr.textContent = n;
+    el.appendChild(sr);
+    [...n].forEach((d, i) => {
+      const col = document.createElement('span');
+      col.className = 'odo-d';
+      col.setAttribute('aria-hidden', 'true');
+      const strip = document.createElement('span');
+      strip.className = 'odo-s';
+      strip.style.setProperty('--i', i);
+      for (let k = 0; k <= 9; k++) strip.appendChild(document.createElement('span')).textContent = k;
+      col.appendChild(strip);
+      el.appendChild(col);
+      requestAnimationFrame(() => requestAnimationFrame(() => { strip.style.transform = `translateY(${-d}em)`; }));
+    });
+  });
+
+  // Sections draw in as they scroll into view.
+  const io = 'IntersectionObserver' in window && new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { rootMargin: '0px 0px -12% 0px' });
+  document.querySelectorAll('[data-reveal]').forEach(el => (io && !reduce ? io.observe(el) : el.classList.add('in')));
+
+  // Cursor that inverts what it passes over, for mouse users.
+  if (!reduce && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    const c = document.createElement('div');
+    c.className = 'cursor';
+    c.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(c);
+    let x = 0, y = 0, cx = 0, cy = 0, moving = false;
+    addEventListener('pointermove', e => {
+      x = e.clientX; y = e.clientY; c.classList.add('on');
+      c.classList.toggle('big', !!e.target.closest('a, button, input'));
+      if (!moving) { moving = true; requestAnimationFrame(follow); }
+    }, { passive: true });
+    document.addEventListener('pointerleave', () => c.classList.remove('on'));
+    function follow() {
+      cx += (x - cx) * .22; cy += (y - cy) * .22;
+      c.style.transform = `translate(${cx}px, ${cy}px)`;
+      if (Math.abs(x - cx) + Math.abs(y - cy) > .3) requestAnimationFrame(follow); else moving = false;
+    }
   }
 })();

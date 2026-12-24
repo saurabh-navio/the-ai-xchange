@@ -70,7 +70,8 @@ const posts = fs.readdirSync('posts').filter(f => f.endsWith('.md')).sort().map(
   };
 });
 
-const fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Literata:ital,opsz,wght@0,7..72,400..600;1,7..72,400&display=swap" rel="stylesheet">';
+const fonts = root => ['archivo', 'newsreader'].map(f => `<link rel="preload" href="${root}assets/fonts/${f}.woff2" as="font" type="font/woff2" crossorigin>`).join('');
+const words = s => esc(s).split(' ').map((w, i) => `<span class="w"><span style="--i:${i}">${w}</span></span>`).join(' ');
 
 function page({ title, desc, root, body, cls = '', cat = '' }) {
   return `<!doctype html>
@@ -78,18 +79,20 @@ function page({ title, desc, root, body, cls = '', cat = '' }) {
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title><meta name="description" content="${esc(desc)}">
-${fonts}
+${fonts(root)}
+<meta name="theme-color" content="#000000">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="stylesheet" href="${root}assets/style.css">
 <link rel="alternate" type="application/rss+xml" title="${SITE.title}" href="${root}feed.xml">
 </head>
 <body class="${cls}"${cat ? ` data-cat="${cat}"` : ''}>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap nav-in">
-  <a class="mark" href="${root}index.html"><span class="mark-x">X</span><span>The AI Xchange</span></a>
+  <a class="mark" href="${root}index.html"><span class="mark-x" aria-hidden="true">X</span><span>The AI Xchange</span></a>
   <nav><a href="${root}archive.html">Archive</a><a href="${root}about.html">About</a><a href="${root}feed.xml">RSS</a></nav>
 </div></header>
 <main id="main">${body}</main>
-<footer class="foot"><div class="wrap foot-in">
+<footer class="foot dark"><div class="wrap foot-in">
   <p class="foot-big">One note on AI, every day.</p>
   <p>Written by ${SITE.author} in Bangalore. Every news line links to the page it came from.</p>
   <p><a href="${root}archive.html">Archive</a> <a href="${root}about.html">About</a> <a href="${root}feed.xml">RSS</a></p>
@@ -117,9 +120,9 @@ posts.forEach((p, i) => {
   const body = `<div class="progress"></div>
 <article class="post wrap">
   <header class="post-head">
-    <div class="dayno" aria-hidden="true"><span>Day</span>${p.day}</div>
+    <div class="dayno" aria-hidden="true"><span>Day</span><b data-n="${p.day}">${p.day}</b></div>
     <div class="post-meta">${catTag(p, '../')}<time datetime="${p.date}">${p.nice}</time><span>${p.mins} min read</span></div>
-    <h1>${esc(p.title)}</h1>
+    <h1 class="split">${words(p.title)}</h1>
     <p class="dek">${esc(p.subtitle || '')}</p>
   </header>
   <div class="prose">${p.html}</div>
@@ -134,29 +137,31 @@ const latest = [...posts].reverse();
 const lead = latest[0];
 const counts = CATS.map(c => [c, posts.filter(p => p.cat === c).length]);
 const max = Math.max(...counts.map(c => c[1]));
-const home = `<section class="hero"><div class="wrap hero-in">
+const home = `<section class="hero dark"><div class="wrap hero-in">
   <div class="hero-copy">
-    <p class="hero-day">Day <strong>${lead.day}</strong></p>
-    <h1>One short note on AI and tech, every day.</h1>
+    <p class="hero-day">Day <strong data-odo>${lead.day}</strong></p>
+    <h1 class="split">${words('One short note on AI and tech, every day.')}</h1>
     <p class="hero-sub">I'm Saurabh, a physics and maths teacher in Bangalore. I'm reading the AI era one day at a time, counting from the night ChatGPT launched on 30 November 2022.</p>
     <p class="hero-cta"><a class="btn" href="posts/${lead.file}">Read today's note</a><a class="btn ghost" href="archive.html">See every day</a></p>
   </div>
-  <figure class="grid-wrap"><div class="daygrid" data-grid="hero"></div><figcaption>Each square is one day's note, coloured by shelf. Point at one to see it.</figcaption></figure>
+  <figure class="grid-wrap"><div class="daygrid" data-grid="hero"></div><figcaption><span>Each square is one day. Its shape is the shelf.</span><span class="legend">${CATS.map(c => `<i data-c="${slugify(c)}">${c}</i>`).join('')}</span></figcaption></figure>
 </div></section>
-<section class="lead wrap">
+<div class="ticker" role="region" aria-label="Latest notes"><div class="ticker-in">${[0, 1].map(k => `<p${k ? ' aria-hidden="true"' : ''}>${latest.slice(0, 10).map(p => `<a href="posts/${p.file}"${k ? ' tabindex="-1"' : ''}><b>${p.day}</b>${esc(p.title)}</a>`).join('')}</p>`).join('')}</div></div>
+<section class="lead wrap" data-reveal>
   <div class="lead-meta">${catTag(lead, '')}<time datetime="${lead.date}">${lead.nice}</time></div>
   <h2><a href="posts/${lead.file}">${esc(lead.title)}</a></h2>
   <p class="dek">${esc(lead.subtitle || '')}</p>
   <p class="lead-ex">${esc(lead.excerpt)}</p>
   <a class="more" href="posts/${lead.file}">Keep reading</a>
 </section>
-<section class="recent wrap">
+<section class="recent wrap" data-reveal>
   <h2 class="sec">Earlier notes</h2>
   <ol class="rows">${latest.slice(1, 9).map(p => `<li data-c="${p.catSlug}"><a href="posts/${p.file}"><span class="r-day">${p.day}</span><span class="r-t"><strong>${esc(p.title)}</strong><em>${esc(p.subtitle || '')}</em></span><span class="r-c" data-c="${p.catSlug}">${p.cat}</span></a></li>`).join('')}</ol>
   <a class="more" href="archive.html">All ${posts.length} notes</a>
 </section>
-<section class="shelves wrap">
+<section class="shelves wrap" data-reveal>
   <h2 class="sec">Six shelves</h2>
+  <p class="sec-sub">Notes per shelf, all ${posts.length} days.</p>
   <ul class="bars">${counts.map(([c, n]) => `<li><a href="archive.html#${slugify(c)}" data-c="${slugify(c)}"><span class="b-name">${c}</span><span class="b-bar" style="--w:${(n / max * 100).toFixed(1)}%"></span><span class="b-n">${n}</span></a></li>`).join('')}</ul>
 </section>`;
 fs.writeFileSync(`${OUT}/index.html`, page({ title: `${SITE.title}: one note on AI, every day`, desc: 'A daily note on AI and technology by Saurabh, from Bangalore.', root: '', body: home, cls: 'is-home' }));
@@ -164,7 +169,7 @@ fs.writeFileSync(`${OUT}/index.html`, page({ title: `${SITE.title}: one note on 
 // Archive
 const byMonth = {};
 latest.forEach(p => (byMonth[`${MONTHS[p.mo - 1]} ${p.y}`] ||= []).push(p));
-const archive = `<section class="page-head wrap"><h1>Every day so far</h1><p class="dek">${posts.length} notes, newest first. Filter by shelf or search by any word.</p>
+const archive = `<section class="page-head wrap"><h1 class="split">${words('Every day so far')}</h1><p class="dek">${posts.length} notes, newest first. Filter by shelf or search by any word.</p>
   <div class="filters"><button class="on" data-f="all">All</button>${CATS.map(c => `<button data-f="${slugify(c)}" data-c="${slugify(c)}">${c}</button>`).join('')}<input type="search" placeholder="Search notes" aria-label="Search notes"></div>
   <div class="daygrid big" data-grid="archive"></div>
 </section>
