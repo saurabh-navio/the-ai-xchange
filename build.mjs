@@ -94,7 +94,7 @@ ${fonts(root)}
 <main id="main">${body}</main>
 <footer class="foot dark"><div class="wrap foot-in">
   <p class="foot-big">One note on AI, every day.</p>
-  <p>Written by ${SITE.author} in Bangalore. Every news line links to the page it came from.</p>
+  <p>Written by ${SITE.author} in Bengaluru. Every news line links to the page it came from.</p>
   <p><a href="${root}archive.html">Archive</a> <a href="${root}about.html">About</a> <a href="${root}feed.xml">RSS</a></p>
 </div></footer>
 <script src="${root}assets/posts.js"></script>
@@ -141,7 +141,7 @@ const home = `<section class="hero dark"><div class="wrap hero-in">
   <div class="hero-copy">
     <p class="hero-day">Day <strong data-odo>${lead.day}</strong></p>
     <h1 class="split">${words('One short note on AI and tech, every day.')}</h1>
-    <p class="hero-sub">I'm Saurabh, a physics and maths teacher in Bangalore. I'm reading the AI era one day at a time, counting from the night ChatGPT launched on 30 November 2022.</p>
+    <p class="hero-sub">I'm Saurabh: biotechnologist, food entrepreneur and physics teacher in Bengaluru. I'm reading the AI era one day at a time, counting from the night ChatGPT launched on 30 November 2022.</p>
     <p class="hero-cta"><a class="btn" href="posts/${lead.file}">Read today's note</a><a class="btn ghost" href="archive.html">See every day</a></p>
   </div>
   <figure class="grid-wrap"><div class="daygrid" data-grid="hero"></div><figcaption><span>Each square is one day. Its shape is the shelf.</span><span class="legend">${CATS.map(c => `<i data-c="${slugify(c)}">${c}</i>`).join('')}</span></figcaption></figure>
@@ -164,7 +164,7 @@ const home = `<section class="hero dark"><div class="wrap hero-in">
   <p class="sec-sub">Notes per shelf, all ${posts.length} days.</p>
   <ul class="bars">${counts.map(([c, n]) => `<li><a href="archive.html#${slugify(c)}" data-c="${slugify(c)}"><span class="b-name">${c}</span><span class="b-bar" style="--w:${(n / max * 100).toFixed(1)}%"></span><span class="b-n">${n}</span></a></li>`).join('')}</ul>
 </section>`;
-fs.writeFileSync(`${OUT}/index.html`, page({ title: `${SITE.title}: one note on AI, every day`, desc: 'A daily note on AI and technology by Saurabh, from Bangalore.', root: '', body: home, cls: 'is-home' }));
+fs.writeFileSync(`${OUT}/index.html`, page({ title: `${SITE.title}: one note on AI, every day`, desc: 'A daily note on AI and technology by Saurabh, from Bengaluru.', root: '', body: home, cls: 'is-home' }));
 
 // Archive
 const byMonth = {};
@@ -186,17 +186,26 @@ const SHELF_LINES = {
   Xchange: 'My own takes, and the Sunday roundup.',
 };
 const ROOTS = [
-  ['Teaching', 'Physics, maths and applied maths, from Class VII to the JEE and NEET years.'],
-  ['Biotechnology', 'What I studied first, before teaching and business.'],
-  ['Food business', 'More than a decade of working in food businesses.'],
-  ['AI research', 'Where I am heading next.'],
+  ['Biotechnology', 'My first degree. Living systems, and the habit of measuring them carefully.'],
+  ['Indian baking', 'A first decade spent selling yeast, improvers, creams and fillings for Rich Products, AB Mauri and Bakels, from Pune to Punjab to the Northeast. And an MBA in marketing from IMT Ghaziabad.'],
+  ['My own food companies', "Federal Ingredients and Solutions, a bakery ingredients business I started in Delhi. Edible Titans, which runs food outlets in Bengaluru's corporate campuses and residential communities, with our own brands Freshly Desi, Jonetsu Coffee Roasters and ARKA filter coffee decoction."],
+  ['BRWeNA', 'The kombucha company I co-founded in Bengaluru. Kombucha is applied microbiology in a bottle, which is where my training finally caught up with my career.'],
+  ['Teaching', 'Physics, maths and applied maths, Class VII to XII, for CBSE boards, JEE and NEET.'],
+  ['ClayTex AI Labs', 'AI tools for Indian classrooms. Our first, Step Marks, marks answer sheets step by step, the way a board examiner does, so a student can see where each mark was won or lost.'],
+  ['Vani Board', 'A voice-first maths and physics board I built at the Wispr Flow x Scaler hackathon. A teacher speaks in English, Hindi, Bengali, Gujarati or Punjabi, and the maths lands on the board.'],
+  ['AI research', 'Where I am heading. The question I keep coming back to is how a system comes to learn what it learns.'],
+];
+const WHY = [
+  'Fermentation and machine learning have more in common than either industry admits. In both, you set the conditions, feed the system and wait for something you cannot see to do its work. Then you learn, carefully, to read what it did.',
+  'The AI Xchange is me doing that reading, in public. One note every day from 1 January 2025, and a few longer pieces on how we got here from the night ChatGPT launched in November 2022.',
+  'I write as a teacher and as someone who runs small businesses, so my test for any launch is a plain one: what changes in a classroom, a kitchen or a small company on Monday morning?',
 ];
 const first = posts[0];
 const about = `<section class="ab-hero"><div class="wrap ab-in">
   <div class="ab-copy">
     <p class="ab-kicker">Day <strong>${lead.day}</strong> of reading the AI era</p>
     <h1 class="split">${words("Hi, I'm Saurabh.")}</h1>
-    <p class="ab-lede">I teach physics and maths in Bangalore. Since the night ChatGPT launched, I have been reading the AI era one day at a time and writing down what I learn, in public, so you can learn it with me.</p>
+    <p class="ab-lede">Biotechnologist by degree, food man by trade, physics teacher by habit. I build things that ferment and things that learn, from Bengaluru. Since the night ChatGPT launched, I have been reading the AI era one day at a time, and this is where I write it down.</p>
     <p class="ab-cta"><a class="btn inv" href="posts/${lead.file}">Read today's note</a><a class="btn inv ghost" href="posts/${first.file}">Start from day one</a></p>
   </div>
   <figure class="ab-photo" data-dots="assets/img/saurabh-dots.png">
@@ -209,11 +218,17 @@ const about = `<section class="ab-hero"><div class="wrap ab-in">
   <h2 class="ab-h" data-reveal><span>Where I'm coming from</span></h2>
   <ol class="ab-rows" data-reveal>${ROOTS.map(([k, v]) => `<li><span class="ab-k">${k}</span><span class="ab-v">${v}</span></li>`).join('')}</ol>
 </div></section>
+<section class="ab-why wrap"><h2 class="ab-h" data-reveal><span>Why a note every day</span></h2>
+  <div class="prose" data-reveal>${WHY.map(t => `<p>${t}</p>`).join('')}</div></section>
 <section class="ab-rules wrap" data-reveal><div class="prose">${md(fs.readFileSync('content/about.md', 'utf8'))}</div>
   <p class="ab-count"><b>${posts.length}</b> notes so far, and one more tomorrow.</p></section>
 <section class="ab-shelves wrap"><h2 class="ab-h" data-reveal><span>The six shelves</span></h2>
   <ul class="ab-shelf-list" data-reveal>${CATS.map(c => `<li><a href="archive.html#${slugify(c)}" data-c="${slugify(c)}"><i aria-hidden="true"></i><strong>${c}</strong><span>${SHELF_LINES[c] || ''}</span><em>${counts.find(x => x[0] === c)?.[1] || 0} notes</em></a></li>`).join('')}</ul>
 </section>
+<section class="ab-end dark"><div class="wrap">
+  <p class="ab-end-big" data-reveal><span>If you work in food, in AI, or in the unlikely space where the two meet, I would be glad to hear from you.</span></p>
+  <p class="ab-links"><a class="btn" href="https://www.linkedin.com/in/saurabh-kr-singh/">Find me on LinkedIn</a><a class="btn ghost" href="https://vaniboard.pages.dev/">Try Vani Board</a><a class="btn ghost" href="feed.xml">Follow by RSS</a></p>
+</div></section>
 `;
 fs.writeFileSync(`${OUT}/about.html`, page({ title: `About | ${SITE.title}`, desc: 'About Saurabh and The AI Xchange.', root: '', body: about, cls: 'is-about' }));
 
